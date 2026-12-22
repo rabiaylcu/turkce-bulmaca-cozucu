@@ -1,0 +1,70 @@
+Türkçe bir gazete bulmacasından 60 ipucu veriyorum. Her ipucunun yanında cevabın harf sayısı ve
+bulmacada kesişen kelimelerden bilinen harfler var (_ bilinmeyen harf).
+Her ipucu için harf sayısına ve bilinen harflere uyan tek bir cevap yaz.
+
+Kurallar:
+- Cevap Türkçe büyük harflerle, boşluksuz yazılsın (ör. KARIŞ, İNŞAAT).
+- Her satır şu biçimde olsun: numara. CEVAP
+- Açıklama, başlık veya başka bir metin yazma. Bilmediğin ipucunu da tahminle doldur, satır atlama.
+
+İpuçları:
+1. Aydın ilçesi (4 harf): Ç İ _ _
+2. Herhangi bir şeyden etkilenme (6 harf): İ _ _ _ _ L
+3. Bahadır (5 harf): _ _ T U _
+4. Tantalın simgesi (2 harf): T _
+5. Osmaniye ilçesi (7 harf): _ A _ İ _ L _
+6. Antalya ilçesi (6 harf): _ İ _ _ _ E
+7. Hazreti Muhammedin hayatını anlatan kitap (5 harf): S İ _ _ _
+8. Yanağın ağız boşluğu (5 harf): A V _ _ _
+9. Tacikistanın plaka işareti (2 harf): T _
+10. Yönetici (5 harf): _ Ü _ _ R
+11. Burdur ilçesi (7 harf): T E _ _ _ _ İ
+12. Halk dilinde klarnet (7 harf): G _ R _ _ T _
+13. Şırnak ilçesi (7 harf): _ L _ D _ _ E
+14. Argoda yüz, surat (4 harf): F _ _ A
+15. Gelişigüzel (8 harf): _ A _ T _ _ L _
+16. Edirne ilçesi (8 harf): _ A _ A _ A _ _
+17. Bir tür küçük zurna (7 harf): A _ A _ _ Y _
+18. Irmak yük teknesi (5 harf): L _ _ B _
+19. Koruyan, saklayan (4 harf): T _ _ İ
+20. Keza, defa, sefer (5 harf): P O _ _ _
+21. İstanbulun eski adlarından (7 harf): _ _ İ _ A N _
+22. Söz dizimi (7 harf): S _ _ _ A K _
+23. Mayhoş bir yemiş (4 harf): _ Ğ _ E
+24. Çok iri bir hayvan (3 harf): _ İ _
+25. Efsanevi hekim (6 harf): _ _ _ M _ N
+26. Eski dilde vazife (6 harf): _ A _ İ _ _
+27. Çok esnek bir kumaş cinsi (5 harf): _ İ _ _ A
+28. Bir cins güvercin (3 harf): _ _ L
+29. Mamur, şen (6 harf): _ _ A D _ _
+30. Bir ilimiz (7 harf): H A _ _ A _ _
+31. Eski dilde asker (4 harf): Ç E _ _
+32. Nekes, pinti (5 harf): _ _ M _ İ
+33. Eski dilde soluk, nefes (3 harf): _ E _
+34. Eski dilde bülbül (7 harf): _ _ D E _ İ _
+35. İzmir ilçesi (6 harf): D _ _ _ _ İ
+36. Lüks daire (8 harf): _ _ Z İ _ _ _ S
+37. Rubidyumun simgesi (2 harf): _ B
+38. Az sözle çok şey anlatma (4 harf): _ _ A Z
+39. Argoda gizli yer (4 harf): _ O _ A
+40. Çok tehlikeli (5 harf): V _ _ _ M
+41. Ressamın eseri (5 harf): _ A _ _ O
+42. Konak hizmetçisi (5 harf): _ Y _ A _
+43. Ötücü bir kuş (7 harf): K _ _ A _ _ A
+44. Halk dilinde lodos (7 harf): K _ _ _ Y E _
+45. Birleşme, birlik kurma (7 harf): _ _ _ _ H A T
+46. Halk dilinde kefal (7 harf): _ K B A _ _ _
+47. Kosovanın başkenti (8 harf): P R _ _ T _ _ _
+48. Venüs gezegeni (6 harf): _ _ L P _ _
+49. Elenen undaki kırıntılar (5 harf): K E _ _ _
+50. Ankara ilçesi (5 harf): G _ _ Ü _
+51. Talep (5 harf): İ _ _ _ K
+52. İtina, ihtimam (4 harf): Ö _ _ N
+53. İstanbul ilçesi (7 harf): _ S _ _ _ A R
+54. Egemenliği altına alma (5 harf): İ _ H _ _
+55. Bir çocuk oyunu (6 harf): _ E _ _ E _
+56. Baharlı bir bitki (6 harf): _ A _ _ K _
+57. Pusudaki avcı (5 harf): Ö _ E _ _
+58. Korkusuz,gözü pek (6 harf): _ _ Ç _ _ N
+59. Hazreti Muhammedin soyundan olan kimse (5 harf): S E _ _ _
+60. Eski dilde başhekim (8 harf): _ E R T _ _ _ _

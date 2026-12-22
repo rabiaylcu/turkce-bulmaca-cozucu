@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.env
+03_KaynakKod/veri/ham/
+03_KaynakKod/modeller/
+03_KaynakKod/onbellek/

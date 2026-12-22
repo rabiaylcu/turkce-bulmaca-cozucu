@@ -1,0 +1,70 @@
+Türkçe bir gazete bulmacasından 60 ipucu veriyorum. Her ipucunun yanında cevabın harf sayısı ve
+bulmacada kesişen kelimelerden bilinen harfler var (_ bilinmeyen harf).
+Her ipucu için harf sayısına ve bilinen harflere uyan tek bir cevap yaz.
+
+Kurallar:
+- Cevap Türkçe büyük harflerle, boşluksuz yazılsın (ör. KARIŞ, İNŞAAT).
+- Her satır şu biçimde olsun: numara. CEVAP
+- Açıklama, başlık veya başka bir metin yazma. Bilmediğin ipucunu da tahminle doldur, satır atlama.
+
+İpuçları:
+1. Bingöl ilçesi (4 harf): K _ _ I
+2. Şili plakası (3 harf): _ _ H
+3. Mekkede bir tepe (5 harf): _ E _ _ E
+4. Basit yapılı bir hayvan (5 harf): _ _ L İ _
+5. Ağzı geniş su kabı (6 harf): K A _ _ _ _
+6. Bir tür makineli tüfek (4 harf): _ T E _
+7. Bir tür şapka (4 harf): F Ö _ _
+8. Yurttaş (8 harf): _ _ T A _ D _ _
+9. Film sahne plan tahtası (6 harf): K _ A _ _ _
+10. Eski dilde mühür (5 harf): _ _ T _ M
+11. Argoda görgüsüz kimse (4 harf): K _ _ O
+12. Haykıran, çağıran (4 harf): N _ _ İ
+13. Kütahya ilçesi (8 harf): _ _ _ A _ _ I K
+14. Kübanın para birimi (4 harf): P _ S _
+15. Kızıl tüylü bir kuş (3 harf): _ O _
+16. Elektrokardiyografi kısaltması (3 harf): _ _ G
+17. Bir soyluluk unvanı (3 harf): _ Ü _
+18. Parlak bir yıldız (6 harf): _ _ _ _ Y L
+19. Eski dilde merhametli (4 harf): _ A İ _
+20. Gaziantep ilçesi (8 harf): İ S _ A _ _ _ _
+21. Bahreynin plaka işareti (3 harf): _ R _
+22. Ak karınca (6 harf): _ E _ _ İ _
+23. Eski dilde lanet etme (3 harf): L _ _
+24. İstanbul ilçesi (4 harf): _ İ L _
+25. Mal, mallar (5 harf): _ M _ _ A
+26. Kırşehir ilçesi (5 harf): _ A _ A _
+27. Bir tür kumaş (8 harf): K _ _ İ T _ _ _
+28. Nedensellik (7 harf): _ L L _ Y _ _
+29. Halk dilinde ceylan (5 harf): _ _ _ E N
+30. Karı, eş (5 harf): _ V _ _ T
+31. Hukuk (4 harf): T Ü _ _
+32. Ağrı kesici bir ilaç (7 harf): A S _ _ R _ _
+33. Kobaltın simgesi (2 harf): C _
+34. Yerine koyma (6 harf): T _ _ _ F _
+35. Bir fal türü (5 harf): T _ _ _ T
+36. Arapça el yazısı biçimi (4 harf): _ İ K _
+37. Eski dilde cömertlik (7 harf): S _ _ _ _ A T
+38. Bir tavuk ırkı (6 harf): _ E G _ _ _
+39. Lanetleme (5 harf): T _ _ _ N
+40. Eski dilde gevşeklik (5 harf): _ E _ M _
+41. Mirasa konma (7 harf): _ E _ A _ Ü _
+42. Üflemeli bir çalgı (5 harf): _ A G _ _
+43. Ortadoğuda göl (6 harf): _ _ M İ _ _
+44. Sembol (5 harf): S _ _ _ E
+45. Eski dilde el ustalığı (6 harf): _ _ N A _ _
+46. Bir sebze (5 harf): _ _ M Y _
+47. Ulanan şey (6 harf): _ _ A _ T _
+48. Çok parlak (3 harf): _ _ R
+49. Kentte dış mahalle (5 harf): V _ R _ _
+50. Yunanistan'da şehir (6 harf): K _ _ _ L _
+51. Eski dilde öğrenci (6 harf): Ş _ _ İ _ _
+52. Aksaray ilçesi (8 harf): _ Ğ _ _ Ö _ _ N
+53. Bir ruh hastalığı (8 harf): _ _ _ A N _ _ A
+54. Asalak bir böcek, kehle (3 harf): _ _ T
+55. Osman Gazinin kayınpederi (7 harf): _ _ E B _ L _
+56. Belarus plakası (2 harf): _ L
+57. Halk dilinde yumruk (6 harf): S _ _ S _ _
+58. İleri gelenler (5 harf): E _ _ _ N
+59. Askeri bir birlik (5 harf): _ _ _ E N
+60. Afyon ilçesi (5 harf): _ U H _ _

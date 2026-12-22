@@ -1,0 +1,70 @@
+Türkçe bir gazete bulmacasından 60 ipucu veriyorum. Her ipucunun yanında cevabın harf sayısı ve
+bulmacada kesişen kelimelerden bilinen harfler var (_ bilinmeyen harf).
+Her ipucu için harf sayısına ve bilinen harflere uyan tek bir cevap yaz.
+
+Kurallar:
+- Cevap Türkçe büyük harflerle, boşluksuz yazılsın (ör. KARIŞ, İNŞAAT).
+- Her satır şu biçimde olsun: numara. CEVAP
+- Açıklama, başlık veya başka bir metin yazma. Bilmediğin ipucunu da tahminle doldur, satır atlama.
+
+İpuçları:
+1. Argoda para cüzdanı (5 harf): Ç _ _ I _
+2. Etüt (7 harf): M _ _ A L _ _
+3. Hırvatistanın para birimi (4 harf): _ U N _
+4. Sömürge (6 harf): K _ _ _ N _
+5. Öğretici (8 harf): D _ _ _ K _ _ K
+6. Bir et yemeği (4 harf): S _ T _
+7. Eski dilde kapı önü, eşik (6 harf): A S _ _ _ _
+8. Rüzgar (3 harf): _ E _
+9. Avrupada bir ülke (6 harf): _ _ A L _ _
+10. Üflemeli bir çalgı (5 harf): K _ V _ _
+11. Güç, takat (5 harf): _ _ _ A N
+12. Güldeki sert çıkıntı (5 harf): _ İ _ E _
+13. Hoşgörü (8 harf): _ Ü S _ _ A _ _
+14. Kayıp ada (8 harf): _ _ _ A N T _ _
+15. Bir tür ardıç ağacı (5 harf): A _ _ _ Z
+16. Bir kümes hayvanı (5 harf): _ İ N _ _
+17. Öldürme (5 harf): _ T _ _ F
+18. Mübalağa (6 harf): _ _ A _ _ I
+19. Eleştiri (6 harf): _ _ N _ _ T
+20. Neptünyum simgesi (2 harf): _ P
+21. Herkesçe tanınan (7 harf): _ _ P Ü _ E _
+22. Görmez, ama (3 harf): _ Ö _
+23. Malik, iye (5 harf): _ A _ İ _
+24. Sürekli olarak, daima (3 harf): H _ _
+25. Çanakkale ilçesi (5 harf): E _ İ _ _
+26. Bir kalenin teslimi (4 harf): _ _ R E
+27. Bıkma, usanma (4 harf): G I _ _
+28. Tedbirli davranma (6 harf): _ _ M _ İ _
+29. Eski dilde gayri, başka (4 harf): _ İ V _
+30. Suyu, nemi olmayan (4 harf): _ U R _
+31. Bir tür füze (5 harf): R _ _ E _
+32. Araçlarda taşıma kapasitesi (5 harf): T _ N _ _
+33. Erzurum ilçesi (4 harf): _ _ T U
+34. Köşk (5 harf): _ A S _ _
+35. Bir balık türü (6 harf): _ R _ _ _ A
+36. Türk müziğinde bir oyun havası (5 harf): _ İ _ T _
+37. İstanbul ilçesi (7 harf): K _ _ I _ _ Y
+38. İngilizcede yağ (3 harf): _ _ L
+39. Avustralyanın başkenti (8 harf): C _ _ B _ R _ _
+40. Kesici araç kabı (3 harf): _ İ _
+41. İzmir ilçesi (6 harf): A _ _ _ _ A
+42. Küçük (6 harf): _ _ S _ _ A
+43. Bulgaristanın plaka işareti (2 harf): _ G
+44. Eski dilde gazete (6 harf): _ _ R _ D _
+45. Eski dilde güneş (4 harf): Ş _ _ S
+46. Meneviş (4 harf): H _ _ E
+47. Bir göz hastalığı (6 harf): G L _ _ _ _
+48. Solunumun bir süre durması (4 harf): _ P _ E
+49. Jinekoloji (7 harf): N _ _ A İ _ _
+50. Argoda vurgun (4 harf): V _ L _
+51. Yok etme (5 harf): İ _ _ _ E
+52. Bir yıldız kümesi, Süreyya (5 harf): _ _ K E _
+53. Bir tür baykuş (7 harf): K U _ _ _ _ V
+54. Eskiden top mermisi (5 harf): _ _ L L _
+55. Vücuda konulan eczalı bez (4 harf): _ _ K I
+56. Bir cins börülce (3 harf): M _ _
+57. Seçkin (6 harf): _ _ _ _ A Z
+58. Eski dilde giysi (4 harf): _ U _ A
+59. Bir enerji türü (8 harf): _ L _ K T _ _ _
+60. Yazgıcı (8 harf): _ A T _ L _ _ _

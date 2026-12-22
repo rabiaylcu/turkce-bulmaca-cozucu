@@ -1,0 +1,301 @@
+kimlik,ipucu,cevap,tur_kural,tur_elle,degisti
+10774,Aydın ilçesi,ÇİNE,ozel_ad,ozel_ad,False
+10316,Herhangi bir şeyden etkilenme,İNFİAL,kategori,tanim,True
+11052,Bahadır,BATUR,es_anlam,es_anlam,False
+8676,Tantalın simgesi,TA,kisaltma_simge,kisaltma_simge,False
+11080,Osmaniye ilçesi,KADİRLİ,ozel_ad,ozel_ad,False
+9962,Antalya ilçesi,FİNİKE,ozel_ad,ozel_ad,False
+9203,Hazreti Muhammedin hayatını anlatan kitap,SİYER,ozel_ad,ozel_ad,False
+10545,Yanağın ağız boşluğu,AVURT,tanim,tanim,False
+9303,Tacikistanın plaka işareti,TJ,kisaltma_simge,kisaltma_simge,False
+9398,Yönetici,MÜDÜR,es_anlam,es_anlam,False
+10899,Burdur ilçesi,TEFENNİ,ozel_ad,ozel_ad,False
+10980,Halk dilinde klarnet,GIRNATA,argo_halk,argo_halk,False
+10177,Şırnak ilçesi,ULUDERE,ozel_ad,ozel_ad,False
+10954,"Argoda yüz, surat",FAÇA,argo_halk,argo_halk,False
+10131,Gelişigüzel,RASTGELE,es_anlam,es_anlam,False
+9636,Edirne ilçesi,LALAPAŞA,ozel_ad,ozel_ad,False
+11072,Bir tür küçük zurna,ARAKIYE,kategori,kategori,False
+9565,Irmak yük teknesi,LİMBO,ozel_ad,tanim,True
+9567,"Koruyan, saklayan",TAKİ,es_anlam,es_anlam,False
+10857,"Keza, defa, sefer",POSTA,es_anlam,es_anlam,False
+10031,İstanbulun eski adlarından,ASİTANE,tanim,ozel_ad,True
+10917,Söz dizimi,SENTAKS,tanim,tanim,False
+9036,Mayhoş bir yemiş,İĞDE,kategori,kategori,False
+10397,Çok iri bir hayvan,FİL,kategori,kategori,False
+10865,Efsanevi hekim,LOKMAN,tanim,ozel_ad,True
+9496,Eski dilde vazife,RATİBE,eski_dil,eski_dil,False
+8771,Çok esnek bir kumaş cinsi,LİKRA,kategori,kategori,False
+8765,Bir cins güvercin,PAL,kategori,kategori,False
+9226,"Mamur, şen",ABADAN,es_anlam,es_anlam,False
+11118,Bir ilimiz,HAKKARİ,ozel_ad,ozel_ad,False
+9470,Eski dilde asker,ÇERİ,eski_dil,eski_dil,False
+9438,"Nekes, pinti",CİMRİ,es_anlam,es_anlam,False
+10282,"Eski dilde soluk, nefes",DEM,eski_dil,eski_dil,False
+10845,Eski dilde bülbül,ANDELİB,eski_dil,eski_dil,False
+10584,İzmir ilçesi,DİKİLİ,ozel_ad,ozel_ad,False
+11208,Lüks daire,REZİDANS,tanim,tanim,False
+8578,Rubidyumun simgesi,RB,kisaltma_simge,kisaltma_simge,False
+9160,Az sözle çok şey anlatma,İCAZ,tanim,tanim,False
+9237,Argoda gizli yer,SOTA,argo_halk,argo_halk,False
+9538,Çok tehlikeli,VAHİM,tanim,tanim,False
+8436,Ressamın eseri,TABLO,tanim,tanim,False
+11212,Konak hizmetçisi,AYVAZ,tanim,tanim,False
+10477,Ötücü bir kuş,KANARYA,kategori,kategori,False
+10995,Halk dilinde lodos,KABAYEL,argo_halk,argo_halk,False
+8629,"Birleşme, birlik kurma",İTTİHAT,tanim,tanim,False
+9327,Halk dilinde kefal,AKBALIK,argo_halk,argo_halk,False
+10233,Kosovanın başkenti,PRİSTİNA,ozel_ad,ozel_ad,False
+10794,Venüs gezegeni,ÇOLPAN,ozel_ad,ozel_ad,False
+11224,Elenen undaki kırıntılar,KEPEK,tanim,tanim,False
+8592,Ankara ilçesi,GÜDÜL,ozel_ad,ozel_ad,False
+9169,Talep,İSTEK,es_anlam,es_anlam,False
+8660,"İtina, ihtimam",ÖZEN,es_anlam,es_anlam,False
+9137,İstanbul ilçesi,ÜSKÜDAR,ozel_ad,ozel_ad,False
+8986,Egemenliği altına alma,İLHAK,tanim,tanim,False
+9679,Bir çocuk oyunu,SEKSEK,kategori,kategori,False
+10726,Baharlı bir bitki,RADİKA,kategori,kategori,False
+11311,Pusudaki avcı,ÖNEZE,tanim,tanim,False
+10597,"Korkusuz,gözü pek",BIÇKIN,tanim,tanim,False
+9409,Hazreti Muhammedin soyundan olan kimse,SEYİT,ozel_ad,tanim,True
+9902,Eski dilde başhekim,SERTABİP,eski_dil,eski_dil,False
+9253,Van ilçesi,ÖZALP,ozel_ad,ozel_ad,False
+9298,Halk dilinde saksağan,ALAKARGA,argo_halk,argo_halk,False
+8772,Hafniyumun simgesi,HF,kisaltma_simge,kisaltma_simge,False
+10410,Gürcistanın para birimi,LARİ,ozel_ad,ozel_ad,False
+11004,Üzüntü,DERT,es_anlam,es_anlam,False
+8583,Eski dilde boylam,TUL,eski_dil,eski_dil,False
+8673,Eskiden lise düzeyinde okul,İDADİ,eski_dil,eski_dil,False
+10932,Bir haber ajansı,AA,kategori,kategori,False
+11144,Yöresel bir yemek,MANTI,argo_halk,kategori,True
+8414,Kur'anda 13. sure,RAD,ozel_ad,ozel_ad,False
+9321,Yıllık zaman çizelgesi,TAKVİM,tanim,tanim,False
+8650,"Tür, çeşit",CİNS,es_anlam,es_anlam,False
+11190,Konya ilçesi,AKÖREN,ozel_ad,ozel_ad,False
+9385,Kongoda bir ırmak,NİARİ,ozel_ad,ozel_ad,False
+9014,Parafin,ALKAN,es_anlam,es_anlam,False
+10730,Bir balık türü,KELER,kategori,kategori,False
+10204,Bir şeyin içindeki öz,EVİN,tanim,tanim,False
+10437,Namaza çağrı,EZAN,tanim,tanim,False
+9367,Küçük limon,LİM,tanim,tanim,False
+11102,Bir balık türü,ISKARMOZ,kategori,kategori,False
+10421,"Değer, kıymet, itibar",KADİR,es_anlam,es_anlam,False
+8510,Yivaçar,PAFTA,es_anlam,es_anlam,False
+9477,"Eski dilde mum, balmumu",ŞEM,eski_dil,eski_dil,False
+10341,Gerçekliği kesinleşmiş,MUHAKKAK,tanim,tanim,False
+8834,Aklama belgesi,İBRANAME,tanim,tanim,False
+10668,Orta uç oyuncu,SANTRFOR,tanim,tanim,False
+9182,Zevk düşkünü,HARABATİ,tanim,tanim,False
+10876,Sinir hücresi,NÖRON,tanim,tanim,False
+8813,Eski dilde belediye,URAY,eski_dil,eski_dil,False
+8554,Fermiyumun simgesi,FM,kisaltma_simge,kisaltma_simge,False
+10102,İspanyanın başkenti,MADRİD,ozel_ad,ozel_ad,False
+8468,Patlayıcı madde,BARUT,tanim,tanim,False
+9753,Öne doğru eğilme,RÜKU,tanim,tanim,False
+9374,Fransada bir kent,LYON,ozel_ad,ozel_ad,False
+8451,Eskiden nikahsız cariye,ODALIK,eski_dil,eski_dil,False
+10552,Eski dilde tarak,ŞANE,eski_dil,eski_dil,False
+8384,"Tarz, stil",ÜSLUP,es_anlam,es_anlam,False
+9400,"Tür, çeşit",TİP,es_anlam,es_anlam,False
+10713,Askeri bir birlik,TABUR,kategori,kategori,False
+8720,Kısa çizgi,TİRE,tanim,tanim,False
+10910,İngiliz para birimi,POUND,ozel_ad,ozel_ad,False
+10175,İçe dert olan şey,UKDE,tanim,tanim,False
+9764,Eski dilde sancak,LİVA,eski_dil,eski_dil,False
+10295,Bağımsızlık,İSTİKLAL,es_anlam,es_anlam,False
+11114,Bir deri hastalığı,TEMRE,kategori,kategori,False
+11060,Sinop’un bir ilçesi,GERZE,ozel_ad,ozel_ad,False
+10738,Voleybol,UÇANTOP,es_anlam,es_anlam,False
+8744,"Eski dilde rüzgar, esinti",RİH,eski_dil,eski_dil,False
+9388,Ulus,MİLLET,es_anlam,es_anlam,False
+10693,Çok zayıf,KADİT,tanim,tanim,False
+10220,Zeka,ANLAK,es_anlam,es_anlam,False
+8668,Bir mevsim,BAHAR,kategori,kategori,False
+10890,Saldırmak için saklanılan yer,PUSU,tanim,tanim,False
+9377,İri taneli bir kiraz cinsi,NAPOLYON,kategori,kategori,False
+10376,"İnce, sık bir tür yün",KAŞMİR,kategori,kategori,False
+9678,En yüksek askeri rütbe,MAREŞAL,tanim,tanim,False
+10264,Sevda,AŞK,es_anlam,es_anlam,False
+9537,Yenilebilen bir bitki,ENGİNAR,kategori,kategori,False
+11149,Tayland’ın eski adı,SİYAM,ozel_ad,ozel_ad,False
+8953,Ortadoğuda yarımada,SİNA,ozel_ad,ozel_ad,False
+10717,Argoda para cüzdanı,ÇARIK,argo_halk,argo_halk,False
+9914,Etüt,MÜTALAA,es_anlam,es_anlam,False
+9903,Hırvatistanın para birimi,KUNA,ozel_ad,ozel_ad,False
+8586,Sömürge,KOLONİ,es_anlam,es_anlam,False
+11090,Öğretici,DİDAKTİK,es_anlam,es_anlam,False
+10707,Bir et yemeği,SOTE,kategori,kategori,False
+10644,"Eski dilde kapı önü, eşik",ASİTAN,eski_dil,eski_dil,False
+8454,Rüzgar,YEL,es_anlam,es_anlam,False
+8789,Avrupada bir ülke,İTALYA,ozel_ad,ozel_ad,False
+10221,Üflemeli bir çalgı,KAVAL,kategori,kategori,False
+10444,"Güç, takat",TÜVAN,es_anlam,es_anlam,False
+10027,Güldeki sert çıkıntı,DİKEN,tanim,tanim,False
+8741,Hoşgörü,MÜSAMAHA,es_anlam,es_anlam,False
+10223,Kayıp ada,ATLANTİS,tanim,ozel_ad,True
+10348,Bir tür ardıç ağacı,ANDIZ,kategori,kategori,False
+9782,Bir kümes hayvanı,HİNDİ,kategori,kategori,False
+10140,Öldürme,İTLAF,es_anlam,es_anlam,False
+9111,Mübalağa,ABARTI,es_anlam,es_anlam,False
+10515,Eleştiri,TENKİT,es_anlam,es_anlam,False
+9064,Neptünyum simgesi,NP,kisaltma_simge,kisaltma_simge,False
+10894,Herkesçe tanınan,POPÜLER,tanim,tanim,False
+8996,"Görmez, ama",KÖR,es_anlam,es_anlam,False
+9937,"Malik, iye",SAHİP,es_anlam,es_anlam,False
+8521,"Sürekli olarak, daima",HEP,tanim,tanim,False
+9319,Çanakkale ilçesi,EZİNE,ozel_ad,ozel_ad,False
+8593,Bir kalenin teslimi,VERE,kategori,tanim,True
+9879,"Bıkma, usanma",GINA,es_anlam,es_anlam,False
+10382,Tedbirli davranma,TEMKİN,tanim,tanim,False
+11048,"Eski dilde gayri, başka",SİVA,eski_dil,eski_dil,False
+9516,"Suyu, nemi olmayan",KURU,tanim,tanim,False
+11031,Bir tür füze,ROKET,kategori,kategori,False
+8402,Araçlarda taşıma kapasitesi,TONAJ,tanim,tanim,False
+8633,Erzurum ilçesi,OLTU,ozel_ad,ozel_ad,False
+10832,Köşk,KASIR,es_anlam,es_anlam,False
+9713,Bir balık türü,TRANÇA,kategori,kategori,False
+8950,Türk müziğinde bir oyun havası,SİRTO,kategori,kategori,False
+9750,İstanbul ilçesi,KADIKÖY,ozel_ad,ozel_ad,False
+8795,İngilizcede yağ,OİL,yabanci_dil,yabanci_dil,False
+10575,Avustralyanın başkenti,CANBERRA,ozel_ad,ozel_ad,False
+10666,Kesici araç kabı,KİN,tanim,tanim,False
+10293,İzmir ilçesi,ALİAĞA,ozel_ad,ozel_ad,False
+9951,Küçük,MASARA,es_anlam,es_anlam,False
+8431,Bulgaristanın plaka işareti,BG,kisaltma_simge,kisaltma_simge,False
+9174,Eski dilde gazete,CERİDE,eski_dil,eski_dil,False
+8479,Eski dilde güneş,ŞEMS,eski_dil,eski_dil,False
+9396,Meneviş,HARE,es_anlam,es_anlam,False
+9245,Bir göz hastalığı,GLOKOM,kategori,kategori,False
+8524,Solunumun bir süre durması,APNE,kategori,tanim,True
+9371,Jinekoloji,NİSAİYE,es_anlam,es_anlam,False
+10720,Argoda vurgun,VOLİ,argo_halk,argo_halk,False
+8913,Yok etme,İZALE,tanim,tanim,False
+8689,"Bir yıldız kümesi, Süreyya",ÜLKER,ozel_ad,ozel_ad,False
+9234,Bir tür baykuş,KUKUMAV,kategori,kategori,False
+9716,Eskiden top mermisi,GÜLLE,eski_dil,eski_dil,False
+9644,Vücuda konulan eczalı bez,YAKI,tanim,tanim,False
+8444,Bir cins börülce,MAŞ,kategori,kategori,False
+11309,Seçkin,MÜMTAZ,es_anlam,es_anlam,False
+8539,Eski dilde giysi,RUBA,eski_dil,eski_dil,False
+9074,Bir enerji türü,ELEKTRİK,kategori,kategori,False
+11194,Yazgıcı,FATALİST,es_anlam,es_anlam,False
+9548,Bingöl ilçesi,KİĞI,ozel_ad,ozel_ad,False
+11276,Şili plakası,RCH,kisaltma_simge,kisaltma_simge,False
+9381,Mekkede bir tepe,MERVE,kategori,ozel_ad,True
+9652,Basit yapılı bir hayvan,POLİP,kategori,kategori,False
+9179,Ağzı geniş su kabı,KANATA,tanim,tanim,False
+8712,Bir tür makineli tüfek,STEN,kategori,kategori,False
+8971,Bir tür şapka,FÖTR,kategori,kategori,False
+8441,Yurttaş,VATANDAŞ,es_anlam,es_anlam,False
+11125,Film sahne plan tahtası,KLAKET,tanim,tanim,False
+10029,Eski dilde mühür,HATEM,eski_dil,eski_dil,False
+11021,Argoda görgüsüz kimse,KIRO,argo_halk,argo_halk,False
+9722,"Haykıran, çağıran",NADİ,es_anlam,es_anlam,False
+11219,Kütahya ilçesi,HİSARCIK,ozel_ad,ozel_ad,False
+8790,Kübanın para birimi,PESO,ozel_ad,ozel_ad,False
+10836,Kızıl tüylü bir kuş,TOY,kategori,kategori,False
+9117,Elektrokardiyografi kısaltması,EKG,kisaltma_simge,kisaltma_simge,False
+9979,Bir soyluluk unvanı,DÜK,kategori,kategori,False
+9352,Parlak bir yıldız,SÜHEYL,kategori,kategori,False
+9941,Eski dilde merhametli,RAİF,eski_dil,eski_dil,False
+10854,Gaziantep ilçesi,İSLAHİYE,ozel_ad,ozel_ad,False
+8675,Bahreynin plaka işareti,BRN,kisaltma_simge,kisaltma_simge,False
+11003,Ak karınca,TERMİT,tanim,tanim,False
+9152,Eski dilde lanet etme,LAN,eski_dil,eski_dil,False
+11069,İstanbul ilçesi,ŞİLE,ozel_ad,ozel_ad,False
+8651,"Mal, mallar",EMTİA,es_anlam,es_anlam,False
+10163,Kırşehir ilçesi,KAMAN,ozel_ad,ozel_ad,False
+11120,Bir tür kumaş,KAPİTONE,kategori,kategori,False
+10834,Nedensellik,İLLİYET,es_anlam,es_anlam,False
+9673,Halk dilinde ceylan,CEREN,argo_halk,argo_halk,False
+9844,"Karı, eş",AVRAT,es_anlam,es_anlam,False
+8909,Hukuk,TÜZE,es_anlam,es_anlam,False
+11198,Ağrı kesici bir ilaç,ASPİRİN,kategori,kategori,False
+8522,Kobaltın simgesi,CO,kisaltma_simge,kisaltma_simge,False
+10941,Yerine koyma,TELAFİ,tanim,tanim,False
+10747,Bir fal türü,TAROT,kategori,kategori,False
+10352,Arapça el yazısı biçimi,RİKA,yabanci_dil,tanim,True
+11302,Eski dilde cömertlik,SEMAHAT,eski_dil,eski_dil,False
+10043,Bir tavuk ırkı,LEGORN,kategori,kategori,False
+9271,Lanetleme,TELİN,es_anlam,es_anlam,False
+11157,Eski dilde gevşeklik,NERMİ,eski_dil,eski_dil,False
+10937,Mirasa konma,TEVARÜS,tanim,tanim,False
+8926,Üflemeli bir çalgı,FAGOT,kategori,kategori,False
+9287,Ortadoğuda göl,URMİYE,ozel_ad,ozel_ad,False
+11301,Sembol,SİMGE,es_anlam,es_anlam,False
+9318,Eski dilde el ustalığı,ZANAAT,eski_dil,eski_dil,False
+11175,Bir sebze,BAMYA,kategori,kategori,False
+9148,Ulanan şey,ULANTI,tanim,tanim,False
+9613,Çok parlak,BER,tanim,tanim,False
+8499,Kentte dış mahalle,VAROŞ,ozel_ad,tanim,True
+10984,Yunanistan'da şehir,KAVALA,ozel_ad,ozel_ad,False
+9218,Eski dilde öğrenci,ŞAKİRT,eski_dil,eski_dil,False
+9803,Aksaray ilçesi,AĞAÇÖREN,ozel_ad,ozel_ad,False
+8842,Bir ruh hastalığı,PARANOYA,kategori,kategori,False
+9758,"Asalak bir böcek, kehle",BİT,kategori,kategori,False
+8775,Osman Gazinin kayınpederi,EDEBALİ,ozel_ad,ozel_ad,False
+8705,Belarus plakası,BL,kisaltma_simge,kisaltma_simge,False
+8541,Halk dilinde yumruk,SUMSUK,argo_halk,argo_halk,False
+9527,İleri gelenler,ERKAN,tanim,tanim,False
+8525,Askeri bir birlik,TÜMEN,kategori,kategori,False
+10279,Afyon ilçesi,ŞUHUT,ozel_ad,ozel_ad,False
+8470,Bir süs bitkisi,NERGİS,kategori,kategori,False
+9294,Sivas ilçesi,ULAŞ,ozel_ad,ozel_ad,False
+10974,"Yiğit, kabadayı",KOSTAK,es_anlam,es_anlam,False
+10438,Eski dilde dördüncü,RABİA,eski_dil,eski_dil,False
+11165,Siirt ilçesi,KURTALAN,ozel_ad,ozel_ad,False
+8907,Asalak,EKTİ,es_anlam,es_anlam,False
+8483,Kur'anda 6. sûre,ENAM,ozel_ad,ozel_ad,False
+10313,Avrupada Çin devlet memuru,MANDARİN,ozel_ad,tanim,True
+10831,Bir tür mersin balığı türü,ŞİP,kategori,kategori,False
+9221,Fransiyumun simgesi,FR,kisaltma_simge,kisaltma_simge,False
+11103,Tahıl ölçeği,ŞİNİK,tanim,tanim,False
+10342,Argoda peşin para,TİKO,argo_halk,argo_halk,False
+9738,"Takım, çeşit",MAKULE,es_anlam,es_anlam,False
+8647,Prometyumun simgesi,PM,kisaltma_simge,kisaltma_simge,False
+9515,Döneç,ROTOR,es_anlam,es_anlam,False
+8894,Sıtma mikrobu yayan sivrisinek,ANOFEL,tanim,tanim,False
+10791,Halk dilinde merdiven,BASAK,argo_halk,argo_halk,False
+8643,Eşi ölmüş kimse,DUL,tanim,tanim,False
+9993,"Merih, kızıl gezegen",MARS,ozel_ad,ozel_ad,False
+10792,Eski dilde hastalık,MARAZ,eski_dil,eski_dil,False
+10241,Harmanda ürün kalıntısı,AFARA,tanim,tanim,False
+8681,Halk dilinde ilmek,DİN,argo_halk,argo_halk,False
+9454,Mersin ilçesi,TOROSLAR,ozel_ad,ozel_ad,False
+9818,Amerika Birleşik Devletleri plakası,USA,kisaltma_simge,kisaltma_simge,False
+10916,Krem rengine yakın beyaz,EKRU,tanim,tanim,False
+10818,"Çirkin, kaba",SAKİL,es_anlam,es_anlam,False
+8818,Bir izolasyon malzemesi,SİLİKON,kategori,kategori,False
+10430,Koleksiyon,DERLEM,es_anlam,es_anlam,False
+10518,Uçucu bir böcek,KELEBEK,kategori,kategori,False
+9984,Kötü bir durumdan kurtuluş,ONUM,kategori,tanim,True
+10112,Argoda yakın arkadaş,KANKA,argo_halk,argo_halk,False
+9418,Argoda şapşal,İBİŞ,argo_halk,argo_halk,False
+9930,Antlaşma,PAKT,es_anlam,es_anlam,False
+9370,Kuranda 20. sure,TAHA,ozel_ad,ozel_ad,False
+8456,Güreşte bir oyun,ELENSE,kategori,kategori,False
+8861,Azerbaycanın başkenti,BAKÜ,ozel_ad,ozel_ad,False
+11132,"Aksiyon, devinim",HAREKET,es_anlam,es_anlam,False
+11186,Halk dilinde katarakt,AKBASMA,argo_halk,argo_halk,False
+8723,"Argoda alay, istihza",SARAKA,argo_halk,argo_halk,False
+10247,Balıkesir ilçesi,MARMARA,ozel_ad,ozel_ad,False
+8706,Yavaş bir biçimde,USUL,kategori,tanim,True
+10212,Eski dilde mürettebat,TAİFE,eski_dil,eski_dil,False
+8561,Sevgili,CANAN,es_anlam,es_anlam,False
+10301,Bir yola giren,SALİK,kategori,tanim,True
+9665,Romanyanın başkenti,BÜKREŞ,ozel_ad,ozel_ad,False
+8447,Bir mantık oyunu,DAMA,kategori,kategori,False
+10416,Satıcı,BAYİ,es_anlam,es_anlam,False
+9558,Sanal,FARAZİ,es_anlam,es_anlam,False
+9579,Büyü,EFSUN,es_anlam,es_anlam,False
+9097,Anahtarla açılır,KİLİT,tanim,tanim,False
+10291,Kendinden geçme,MEST,tanim,tanim,False
+9911,Basketbolda hücum oyuncusu,PİVOT,ozel_ad,tanim,True
+10667,Kararından dönmeme,SEBAT,tanim,tanim,False
+9872,Bir işi üstlenme,TAAHHÜT,kategori,tanim,True
+8934,Eski dilde giysi,LİBAS,eski_dil,eski_dil,False
+9704,Avrupada nehir,TUNA,ozel_ad,ozel_ad,False
+10624,"Asma, yukarı kaldırma",TALİK,tanim,tanim,False
+9212,"Banka, postane aracılığıyla gönderilen para",HAVALE,tanim,tanim,False
+8671,Bir kedi cinsi,TEKİR,kategori,kategori,False
+11248,Yol sulama aracı,ARAZÖZ,tanim,tanim,False

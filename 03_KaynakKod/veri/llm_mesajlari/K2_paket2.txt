@@ -1,0 +1,70 @@
+Türkçe bir gazete bulmacasından 60 ipucu veriyorum. Her ipucunun yanında cevabın harf sayısı ve
+bulmacada kesişen kelimelerden bilinen harfler var (_ bilinmeyen harf).
+Her ipucu için harf sayısına ve bilinen harflere uyan tek bir cevap yaz.
+
+Kurallar:
+- Cevap Türkçe büyük harflerle, boşluksuz yazılsın (ör. KARIŞ, İNŞAAT).
+- Her satır şu biçimde olsun: numara. CEVAP
+- Açıklama, başlık veya başka bir metin yazma. Bilmediğin ipucunu da tahminle doldur, satır atlama.
+
+İpuçları:
+1. Van ilçesi (5 harf): _ Z A _ _
+2. Halk dilinde saksağan (8 harf): _ L _ K A _ _ _
+3. Hafniyumun simgesi (2 harf): H _
+4. Gürcistanın para birimi (4 harf): _ _ R İ
+5. Üzüntü (4 harf): D _ R _
+6. Eski dilde boylam (3 harf): _ U _
+7. Eskiden lise düzeyinde okul (5 harf): _ _ A _ İ
+8. Bir haber ajansı (2 harf): A _
+9. Yöresel bir yemek (5 harf): _ A _ _ I
+10. Kur'anda 13. sure (3 harf): _ A _
+11. Yıllık zaman çizelgesi (6 harf): _ A K _ _ _
+12. Tür, çeşit (4 harf): C _ N _
+13. Konya ilçesi (6 harf): _ K _ R _ _
+14. Kongoda bir ırmak (5 harf): _ _ A _ İ
+15. Parafin (5 harf): _ L _ A _
+16. Bir balık türü (5 harf): K E _ _ _
+17. Bir şeyin içindeki öz (4 harf): _ V İ _
+18. Namaza çağrı (4 harf): _ Z A _
+19. Küçük limon (3 harf): _ _ M
+20. Bir balık türü (8 harf): _ _ K _ _ M O _
+21. Değer, kıymet, itibar (5 harf): _ _ _ İ R
+22. Yivaçar (5 harf): _ _ F T _
+23. Eski dilde mum, balmumu (3 harf): _ _ M
+24. Gerçekliği kesinleşmiş (8 harf): _ U _ A _ K _ _
+25. Aklama belgesi (8 harf): _ _ _ A _ A M _
+26. Orta uç oyuncu (8 harf): _ A _ T _ F _ _
+27. Zevk düşkünü (8 harf): _ A R _ _ A _ _
+28. Sinir hücresi (5 harf): N _ _ O _
+29. Eski dilde belediye (4 harf): U _ _ Y
+30. Fermiyumun simgesi (2 harf): _ M
+31. İspanyanın başkenti (6 harf): M _ _ _ _ D
+32. Patlayıcı madde (5 harf): B _ _ U _
+33. Öne doğru eğilme (4 harf): _ Ü K _
+34. Fransada bir kent (4 harf): L _ _ N
+35. Eskiden nikahsız cariye (6 harf): _ D _ _ I _
+36. Eski dilde tarak (4 harf): Ş _ _ E
+37. Tarz, stil (5 harf): Ü S _ _ _
+38. Tür, çeşit (3 harf): _ _ P
+39. Askeri bir birlik (5 harf): _ _ B U _
+40. Kısa çizgi (4 harf): _ _ R E
+41. İngiliz para birimi (5 harf): P _ _ N _
+42. İçe dert olan şey (4 harf): U _ _ E
+43. Eski dilde sancak (4 harf): L _ _ A
+44. Bağımsızlık (8 harf): İ S T _ _ _ _ _
+45. Bir deri hastalığı (5 harf): _ _ M R _
+46. Sinop’un bir ilçesi (5 harf): _ _ R Z _
+47. Voleybol (7 harf): _ Ç A _ _ _ P
+48. Eski dilde rüzgar, esinti (3 harf): R _ _
+49. Ulus (6 harf): _ _ _ L E _
+50. Çok zayıf (5 harf): _ _ D İ _
+51. Zeka (5 harf): A _ _ A _
+52. Bir mevsim (5 harf): _ A _ _ R
+53. Saldırmak için saklanılan yer (4 harf): P _ _ U
+54. İri taneli bir kiraz cinsi (8 harf): _ _ P O L _ _ _
+55. İnce, sık bir tür yün (6 harf): _ _ Ş _ İ _
+56. En yüksek askeri rütbe (7 harf): _ _ R _ Ş A _
+57. Sevda (3 harf): A _ _
+58. Yenilebilen bir bitki (7 harf): E N _ _ N _ _
+59. Tayland’ın eski adı (5 harf): _ _ Y _ M
+60. Ortadoğuda yarımada (4 harf): S _ _ A

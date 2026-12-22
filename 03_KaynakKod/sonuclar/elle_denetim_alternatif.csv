@@ -1,0 +1,51 @@
+no,id,ipucu,veri_setindeki_cevap,tahmin,claude,rabia
+1,205,İstanbul ilçesi,KADIKÖY,ÜSKÜDAR,E,E
+2,286,Eski dilde dördüncü,RABİA,SALİS,H,H
+3,420,Seçkin,MÜMTAZ,SEÇKİN,H,H
+4,165,Döneç,ROTOR,VİRAJ,H,E
+5,312,Bir et yemeği,SOTE,PATE,E,?
+6,305,Kararından dönmeme,SEBAT,KARAR,H,H
+7,277,Argoda peşin para,TİKO,KAŞE,H,H
+8,44,Bir kedi cinsi,TEKİR,MASTI,H,H
+9,215,"Bıkma, usanma",GINA,SIKI,H,H
+10,62,Avrupada bir ülke,İTALYA,MONAKO,E,E
+11,57,Hoşgörü,MÜSAMAHA,TOLERANS,E,E
+12,274,Gerçekliği kesinleşmiş,MUHAKKAK,MÜSELLEM,E,E
+13,112,"Mamur, şen",ABADAN,HANDAN,H,?
+14,296,Avustralyanın başkenti,CANBERRA,KANBERRA,E,E
+15,180,"Koruyan, saklayan",TAKİ,HAMİ,E,E
+16,297,İzmir ilçesi,DİKİLİ,SELÇUK,E,E
+17,374,"Eski dilde gayri, başka",SİVA,AYRI,H,?
+18,173,Bingöl ilçesi,KİĞI,ADLI,H,H
+19,27,Halk dilinde yumruk,SUMSUK,TOKMAK,H,H
+20,104,Ağzı geniş su kabı,KANATA,BAKRAÇ,E,E
+21,395,Yöresel bir yemek,MANTI,MIKLA,E,E
+22,393,Bir tür kumaş,KAPİTONE,SİLEZYEN,E,E
+23,107,Zevk düşkünü,HARABATİ,HEDONİST,E,E
+24,272,Herhangi bir şeyden etkilenme,İNFİAL,YARDIM,H,?
+25,268,Bir yola giren,SALİK,SAPIK,H,H
+26,417,Sembol,SİMGE,REMİZ,E,E
+27,154,Argoda şapşal,İBİŞ,ŞAŞI,H,H
+28,344,Bir tür mersin balığı türü,ŞİP,ÇİP,H,H
+29,10,Eskiden nikahsız cariye,ODALIK,SURİYE,H,H
+30,101,Talep,İSTEK,DİLEK,E,E
+31,319,Argoda vurgun,VOLİ,OLTA,H,H
+32,251,Kosovanın başkenti,PRİSTİNA,PRİŞTİNE,E,E
+33,327,Bir balık türü,KELER,LEVRE,H,H
+34,322,Baharlı bir bitki,RADİKA,KAKULE,E,E
+35,64,Kübanın para birimi,PESO,PEZO,E,E
+36,375,"Eski dilde gayri, başka",SİVA,SAİR,E,E
+37,340,Venüs gezegeni,ÇOLPAN,ÇOBANY,H,H
+38,36,Bir kalenin teslimi,VERE,TESL,H,H
+39,33,Ankara ilçesi,GÜDÜL,MAMAK,E,E
+40,311,Çok zayıf,KADİT,ZAYIF,H,H
+41,67,Bir izolasyon malzemesi,SİLİKON,CAMYÜNÜ,E,E
+42,41,"Mal, mallar",EMTİA,EMVAL,E,E
+43,290,Eleştiri,TENKİT,KRİTİK,E,E
+44,275,Gerçekliği kesinleşmiş,MUHAKKAK,TAHKİKLİ,H,E
+45,223,Küçük,MASARA,UFACIK,E,E
+46,170,Yenilebilen bir bitki,ENGİNAR,ISPANAK,E,E
+47,7,Bir mantık oyunu,DAMA,OYUN,H,H
+48,83,Türk müziğinde bir oyun havası,SİRTO,HORON,E,E
+49,281,Çok iri bir hayvan,FİL,DEV,H,H
+50,308,Orta uç oyuncu,SANTRFOR,FORVETİM,H,H

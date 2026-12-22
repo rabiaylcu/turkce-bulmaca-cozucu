@@ -1,0 +1,5 @@
+kume,kosul,sistem,ilk1,ilk3,ilk5,ilk1_ayni_ipucu,ilk1_cevap_goruldu,ilk1_gorulmemis
+dogrulama,K1,cozucu_ters_hgb,73.27,86.69,89.43,92.17,71.84,35.89
+dogrulama,K1,cozucu_iki_asama,78.75,89.59,91.48,96.38,77.1,45.64
+dogrulama,K2,cozucu_ters_hgb,93.06,96.07,96.76,98.99,93.19,78.05
+dogrulama,K2,cozucu_iki_asama,93.41,95.91,96.53,99.42,93.44,78.75

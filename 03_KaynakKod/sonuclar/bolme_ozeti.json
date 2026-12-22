@@ -1,0 +1,29 @@
+{
+  "dogrulama_cikarilan_resim_cevap_kisa": 2,
+  "dogrulama_cikarilan_kume_ici_tekrar": 10,
+  "test_cikarilan_resim_cevap_kisa": 1,
+  "test_cikarilan_kume_ici_tekrar": 25,
+  "egitim_satir": 127352,
+  "dogrulama_satir": 2593,
+  "test_satir": 2907,
+  "dogrulama_gorulme": {
+    "cevap_goruldu": 1616,
+    "ayni_ipucu": 690,
+    "gorulmemis": 287
+  },
+  "dogrulama_ayni_ipucu_kaynagi": {
+    "bs_bc": 508,
+    "ht_onceki": 182
+  },
+  "dogrulama_ipucu_baska_cevapla": 625,
+  "test_gorulme": {
+    "cevap_goruldu": 1767,
+    "ayni_ipucu": 732,
+    "gorulmemis": 408
+  },
+  "test_ayni_ipucu_kaynagi": {
+    "bs_bc": 621,
+    "ht_onceki": 111
+  },
+  "test_ipucu_baska_cevapla": 785
+}

@@ -1,0 +1,212 @@
+{
+  "chatgpt/K1_paket1": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K1_paket2": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K1_paket3": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K1_paket4": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K1_paket5": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K2_paket1": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K2_paket2": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K2_paket3": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K2_paket4": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "chatgpt/K2_paket5": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K1_paket1": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K1_paket2": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K1_paket3": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K1_paket4": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K1_paket5": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K2_paket1": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K2_paket2": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K2_paket3": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K2_paket4": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "gemini/K2_paket5": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K1_paket1": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K1_paket2": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K1_paket3": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K1_paket4": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K1_paket5": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K2_paket1": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K2_paket2": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K2_paket3": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K2_paket4": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  },
+  "claude/K2_paket5": {
+    "satir": 60,
+    "eksik": [],
+    "fazla": [],
+    "bos_cevap": [],
+    "okunamayan": []
+  }
+}

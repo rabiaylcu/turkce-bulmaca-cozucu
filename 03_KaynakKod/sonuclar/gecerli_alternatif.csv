@@ -1,0 +1,605 @@
+id,kosul,kimlik,ipucu,altin,maske,tahmin,gecerli,sozluk,tac
+1,K1,8384,"Tarz, stil",ÜSLUP,ÜS___,SOLUK,0,"akciğerlere çekilen, akciğerlerden atılan hava, nefes, dem / ciğerlere hava alıp verme",Rengi atmış olan | Tarz | Nefes
+2,K1,8402,Araçlarda taşıma kapasitesi,TONAJ,T_N__,DURAK,0,"(ulaşım, yapılar) tren, tramvay, otobüs, minibüs vb. genel taşıtların durmak zorunda olduğu veya durabileceği ","Bir ölçü uzunluğunda susma | Konuşmada, anlamın gerektirdiği biçimde kelimeler arasındaki ses kesintisi | Diya"
+3,K1,8402,Araçlarda taşıma kapasitesi,TONAJ,T_N__,HACMİ,0,-,-
+4,K1,8441,Yurttaş,VATANDAŞ,__TA_D__,MALİKANE,0,"geniş bir alana kurulmuş, büyük ve gösterişli ev, yurtluk",Yurtluk | Büyük ve gösterişli ev | Büyük ve gösterişli köşk
+5,K1,8444,Bir cins börülce,MAŞ,M__,CİN,0,"(İslam, din) İslam inancında ve antik birçok din ve inanışta bulunan bir tür ruhani mitolojik yaratık. / (edeb","Bir İçki | Kur'an-ı kerimin 72. suresi, kur'an-ı kerimde bir sure, kur'an'da bir sure | Pamuklu, kalın kumaşta"
+6,K1,8444,Bir cins börülce,MAŞ,M__,FİL,0,"(hortumlular) filgillerin hortumlular takımından, sıcak bölgelerde yaşayan, çok iri, kalın derili hayvan / (sa","Antarktika açıklarında, güney shetland adaları'nın dış kısmında yer alan buzlarla kaplı ada | Kur'an-ı kerimin"
+7,K1,8447,Bir mantık oyunu,DAMA,__MA,OYUN,0,"(oyun) Yetenek ve zekâ geliştirici, belli kuralları olan, iyi vakit geçirmeye yarayan eğlence; baziçe. / (tiya","Pelin Esmer’in ödüllü bir filmi | Eski türkler'de şaman, baksı, kam, ozan gibi adlar verilen büyücü-şairler iç"
+8,K1,8447,Bir mantık oyunu,DAMA,__MA,SUDO,0,-,-
+9,K1,8447,Bir mantık oyunu,DAMA,__MA,TURA,0,erkek adı / tuğra,Halat gibi örülmüş iplik çilesi | Madeni paranın resimli yüzü | Çatı
+10,K1,8451,Eskiden nikahsız cariye,ODALIK,_D__I_,SURİYE,0,"(ülkeler) Ortadoğu'da Irak, İsrail, Lübnan, Türkiye ve Ürdün ile komşu ülke","Şehzadelerin sünnet düğünlerini,padişahın kızlarının,kız kardeşlerinin düğünlerini konu alan kaside | Türkiye "
+11,K1,8456,Güreşte bir oyun,ELENSE,E_E___,KASNAK,0,"enli çember / yer sofrası kurulurken sininin altına, siniyi yükseltmek için koyulan daire biçimli nesne","Bir mimari yapıda kubbenin oturduğu ve yapının üslubuna, türüne göre çokgen yada yuvarlak olan kaide | Bir mim"
+12,K1,8456,Güreşte bir oyun,ELENSE,E_E___,SİLKME,0,"Silkmek işi / İri doğranmış kabak, patlıcan gibi sebzelerle yapılan et yemeği",Çeşitli parçaların birleştirilmesiyle değişik şekillerin elde edildiği bir | Çeşitli sebzeler ve etle pişirile
+13,K1,8456,Güreşte bir oyun,ELENSE,E_E___,ÇIRPMA,0,"(halk ağzı, yiyecekler) Kuru mercimek ve ince kıyılmış pancardan yapılan bir yemek / pıttırma",Kuru mercimek ve ince kıyılmış pancardan yapılan bir yemek
+14,K1,8468,Patlayıcı madde,BARUT,B__U_,BOMBA,0,"(silahlar) Canlı veya cansız hedeflere atılan, içi yakıcı ve yıkıcı maddelerle doldurulmuş, türlü büyüklükte p",Su Bidonu | Yan yelkenlerin alt yakasını gerip açmak için kullanılan yatay seren | Büyük fıçı veya varil
+15,K1,8468,Patlayıcı madde,BARUT,B__U_,DİNAM,0,-,-
+16,K1,8470,Bir süs bitkisi,NERGİS,N___İ_,MİMOZA,1,"(çiçekler) Baklagillerden, çiçekleri sarı ve bazı türlerine beyaz veya menekşe renginde, yaprakları akasya yap",Baklagillerden çiçekleri sarı ve kimi türlerinde beyaz ya da menekşerengind | Baklagillerden çiçekleri sarı ve
+17,K1,8470,Bir süs bitkisi,NERGİS,N___İ_,ORKİDE,1,"Salepgillerden, çiçeklerinin güzelliği dolayısıyla camekânlarda yetiştirilen, birtakım bitki türlerinin ortak ",Salep Çiçeği | Kökleri sahlep yapımında kullanılan bitki | Özel günlerde gönderilen bir çiçek
+18,K1,8470,Bir süs bitkisi,NERGİS,N___İ_,SÜMBÜL,1,"(zambakgiller, çiçekler) zambakgillerden, 15–20&nbsp;cm boylarında, parlak yeşil yaprakları ince ve uzun olan,",Çiçekleri kuvvetli kokulu ve türlü renkli çok yıllık bir süs bitkisi
+19,K1,8479,Eski dilde güneş,ŞEMS,Ş__S,MİHR,1,-,"Güneş(esk.dl.) | İslam hukukunda, kadının nikah ile kocasından hak ettiği mal | Kadının nikah ile kocasından h"
+20,K1,8510,Yivaçar,PAFTA,__FT_,BURGU,0,"tahtada belirli delik açmaya yarayan delgiye takılı sarma, yivli, keskin, çelik alet / tıpa çekmeye yarayan, u","Ağaca delik açmaya yarayan dişli demir | Telli sazlarda, telleri germeye yarayan mandal | Ucu kıvrık ve keskin"
+21,K1,8510,Yivaçar,PAFTA,__FT_,LOKMA,0,(yiyecek) Ağza bir defada alınıp götürülen yiyecek parçası. / (tatlılar) Mayalı hamuru yuvarlak lokmalar durum,"Ağza bir defada alınıp götürülen yiyecek parçası, sokum | Bir tatlı ismi | Zincirin baklalarının ortasına takv"
+22,K1,8510,Yivaçar,PAFTA,__FT_,RAYBA,0,(aletler) pürüzalır.,Pürüz Alır | Boru ağzındaki çapakları temizleyen alet | Pürüz alır
+23,K1,8525,Askeri bir birlik,TÜMEN,___EN,BÖLÜK,1,(köyler) Hakkari ili Yüksekova ilçesine bağlı bir köy. / (iskân) Bir binanın belli bir hizmete veya bir kimsen,Bir yapıda bir kişinin veya bir ailenin oturması için ayrılan parçanın tümü
+24,K1,8525,Askeri bir birlik,TÜMEN,___EN,MANGA,1,On kişilik asker birliği / Savaş gemilerinde deniz erlerinin yattığı koğuş,"Bir askeri birlik | Gemi personelinin oturduğu, yemek yediği ve yattığı güverte alt bölümleri | On kişilik ask"
+25,K1,8525,Askeri bir birlik,TÜMEN,___EN,TABUR,1,"(mahalleler) Adana ili Karataş ilçesine bağlı bir mahalle. / (askeriye) dört bölükten kurulan, bir binbaşının ","Dört bölükten kurulan, bir binbaşının komutasında bulunan asker birliği"
+26,K1,8539,Eski dilde giysi,RUBA,_U_A,URBA,0,"(halk ağzı, giyim) giysi",Düğünden önce geline alınan elbiseler
+27,K1,8541,Halk dilinde yumruk,SUMSUK,S__S__,TOKMAK,0,(şehirler) Ukrayna'nın Zaporijya iline bağlı bir şehir. / (mahalleler) Kayseri ili Pınarbaşı ilçesine bağlı bi,"Ağaçtan yapılmış havan | Ağaçtan yapılmış iri çekiç | Davul, bu alet ile çalınır"
+28,K1,8541,Halk dilinde yumruk,SUMSUK,S__S__,YUMRUK,0,(anatomi) parmakların kapanmasıyla elin aldığı biçim / elin bu biçimiyle yapılan vuruş,Parmakların kapanmasıyla elin aldığı biçim
+29,K1,8561,Sevgili,CANAN,__N_N,AFTOS,0,"(argo) Gönül eğlendirilen kimse; metres, oynaş. / Sevgili.",Argoda Oynaş | Gönül eğlendiren kimse | Oynaş
+30,K1,8561,Sevgili,CANAN,__N_N,DOSTU,0,-,-
+31,K1,8561,Sevgili,CANAN,__N_N,MAŞUK,1,"(eskimiş) âşık olunan, sevilen (erkek). / Âşık olunan, sevilen; sevgili",-
+32,K1,8592,Ankara ilçesi,GÜDÜL,G__Ü_,KAZAN,1,(köyler) Ağrı ili Doğubayazıt ilçesine bağlı köy / (köyler) Hakkâri ili Çukurca ilçesine bağlı köy.,Tataristan başkenti | Ankara'nın bir ilçesi | Mutfak eşyası
+33,K1,8592,Ankara ilçesi,GÜDÜL,G__Ü_,MAMAK,1,(ilçeler) Ankara'nın ilçesi / (köyler) Bartın ili Merkez ilçesine bağlı köy,Ankara’nın bir ilçesi | Başkentimizin bir ilçesi | Ankara da bir ilçe
+34,K1,8592,Ankara ilçesi,GÜDÜL,G__Ü_,ÇUBUK,1,(ilçeler) Ankara'nın bir ilçesi. / (mahalleler) Gaziantep ili İslahiye ilçesine bağlı bir mahalle.,Ankara’nın bir ilçesi | Ana direklerin üzerine konulan ekleme direkler | Ankara ilçesi
+35,K1,8593,Bir kalenin teslimi,VERE,__RE,AMAN,0,yardım istenildiğini anlatan bir söz / bir suçun bağışlanmasının istenildiğini anlatır,Usanç ve öfke anlatan bir sözcük | Bağışlanma Dileme | Dikkat çekmek için kullanılan bir söz
+36,K1,8593,Bir kalenin teslimi,VERE,__RE,TESL,0,-,-
+37,K1,8629,"Birleşme, birlik kurma",İTTİHAT,____HAT,İTTİFAK,0,"anlaşma, bağlaşma, uyuşma / belirli bir amaca ve hedefe ulaşmak için çıkarların uyuşması sonucunda belirli kes",Alemdar Mustafa Paşa ile Rumeli ve Anadolu âyanı arasında 1808'de imzalanan SENEDİ | Oy Birliği | Sadrazam Ale
+38,K1,8633,Erzurum ilçesi,OLTU,__TU,OLUR,1,"(ilçeler) Erzurum ilinin bir ilçesi / onay, tasdik, yapabilme izni","Onay, tasdik | Erzurum İlçesi | Erzurum'un bir ilçesi"
+39,K1,8650,"Tür, çeşit",CİNS,C_N_,ÇEŞİ,0,-,-
+40,K1,8651,"Mal, mallar",EMTİA,_M__A,EMTEA,0,-,-
+41,K1,8651,"Mal, mallar",EMTİA,_M__A,EMVAL,1,"emval, mallar","Mallar, para ile alınan şeyler | Mallar"
+42,K1,8668,Bir mevsim,BAHAR,_A__R,KIŞIN,0,"Kış mevsiminde, kış süresince.",-
+43,K1,8668,Bir mevsim,BAHAR,_A__R,YILIN,0,-,Mevsim
+44,K1,8671,Bir kedi cinsi,TEKİR,T__İ_,MASTI,0,"(hayvan bilimi) Kulakları uzun ve düşük, bacakları kısa, bodur bir köpek cinsi","Kulakları uzun ve düşük, bacakları kısa, bodur bir köpek cinsi | Av Köpeği | Çoban çadırlarının üzerine örtüle"
+45,K1,8671,Bir kedi cinsi,TEKİR,T__İ_,SİYAM,1,-,Tayland'ın eski adı | Oruçlar | Oruç
+46,K1,8671,Bir kedi cinsi,TEKİR,T__İ_,VANKE,0,-,-
+47,K1,8681,Halk dilinde ilmek,DİN,__N,GÖZ,0,"(organlar) Görme organı. / (görme) Bazı deyimlerde, görme ve bakma.","Ağacın tomurcuk veren yerlerinden her biri | Suyun kaynağı | Çürük, temelsiz"
+48,K1,8681,Halk dilinde ilmek,DİN,__N,İLM,0,-,-
+49,K1,8705,Belarus plakası,BL,_L,BH,0,-,Belize Plakası | Bohriyum simgesi | Bahreyn alan adı
+50,K1,8705,Belarus plakası,BL,_L,BY,1,-,Beyaz rusya'nın plaka işareti | İngilizce Tarafından | Beyaz Rusya (Belarus) alan adı
+51,K1,8706,Yavaş bir biçimde,USUL,_S_L,AĞIR,0,"Tartıda çok çeken. / Çapı, boyutu büyük.",Hafif karşıtı | Pahalı | Ağırbaşlı
+52,K1,8706,Yavaş bir biçimde,USUL,_S_L,İĞNE,0,"(aletler, dikiş) dikiş dikmeye yarayan, ince, ucu sivri, bir ucunda iplik geçecek deliği bulunan çelik araç / ",Botanikte bitkilerde yumurtacıkla tepecik arasındaki sapçık
+53,K1,8723,"Argoda alay, istihza",SARAKA,_AR___,ALAYCI,0,"alay etme huyu olan, müstehzi / alay eden, küçümseyen",-
+54,K1,8723,"Argoda alay, istihza",SARAKA,_AR___,GİYBET,0,-,-
+55,K1,8723,"Argoda alay, istihza",SARAKA,_AR___,MAKARA,0,"(aletler) Üzerine iplik, tel, şerit vb. sarılan, kenarları çıkıntılı, ekseni boyunca delik silindir. / Sürme k","Bir yükün yukarıya kaldırılmasını sağlayan araç | Bobin | Üzerine iplik, tel, şerit gibi şeyler sarılan, kenar"
+56,K1,8741,Hoşgörü,MÜSAMAHA,_ÜS__A__,TAHAMMÜL,0,"nesnenin, güçlü, zorlayıcı dış etkenlere karşı koyabilmesi, dayanması / insanın kötü, güç durumlara karşı koya",-
+57,K1,8741,Hoşgörü,MÜSAMAHA,_ÜS__A__,TOLERANS,1,"Hoşgörü, müsamaha / Oynama payı","Hoşgörü, müsamaha | Bir ilacın ilk alındığı zamanki etkilerini gösterebilmesi için gittikçe art | Hoşgörü"
+58,K1,8744,"Eski dilde rüzgar, esinti",RİH,R__,SAB,0,-,Bir acı otun suyu | Sahip | Parmakla işaret etmek
+59,K1,8744,"Eski dilde rüzgar, esinti",RİH,R__,YEL,0,(meteoroloji) rüzgâr,Rüzgâr | Romatizma ağrısı (halk dilinde) | Romatizma ağrısı
+60,K1,8765,Bir cins güvercin,PAL,__L,KUŞ,0,"(kuşlar, yiyecekler) Yumurtlayan omurgalılardan, akciğerli, sıcakkanlı, vücudu tüylerle örtülü, gagalı, iki ay",-
+61,K1,8765,Bir cins güvercin,PAL,__L,PAV,0,"şahin, köpek vb. hayvanları avcılığa alıştırma işi",-
+62,K1,8789,Avrupada bir ülke,İTALYA,__AL__,MONAKO,1,(ülkeler) Güney Avrupa'da bir ülke,Avrupa'da büyük bir yarımada | Avrupa'da küçük bir ülke | Avrupa'nın Akdeniz kıyısındaki şehir devleti
+63,K1,8789,Avrupada bir ülke,İTALYA,__AL__,NORVEÇ,1,(ülkeler) İskandinav Yarımadası'nda yer alan bir ülke.,Avrupa’da bir ülke
+64,K1,8790,Kübanın para birimi,PESO,P_S_,PEZO,1,(argo) pezevenk / Birçok Güney Amerika devletinde kullanılan para birimi,Kolombiya para birimi | Kolombiya'nın para birimi | Küba para birimi
+65,K1,8795,İngilizcede yağ,OİL,__L,FAT,0,-,-
+66,K1,8813,Eski dilde belediye,URAY,U__Y,BELD,0,-,-
+67,K1,8818,Bir izolasyon malzemesi,SİLİKON,SİL____,CAMYÜNÜ,1,"çok ince, bükülebilir cam liflerinin oluşturduğu ısı ve ses yalıtımında kullanılan madde",-
+68,K1,8818,Bir izolasyon malzemesi,SİLİKON,SİL____,STROPOR,0,-,-
+69,K1,8818,Bir izolasyon malzemesi,SİLİKON,SİL____,YALITIM,0,"(fizik) elektrik akımının olumsuz etkilerini önlemek için iletkeni kauçuk, lastik, porselen vb. ile kaplama, y","İzolasyon | Elektrik akımının olumsuz etkilerini önlemek için, iletkeni kauçuk, löstik, porselen vb. ile kapla"
+70,K1,8842,Bir ruh hastalığı,PARANOYA,___AN__A,PSİKOPAT,0,"(ruh bilimi, patoloji) Topluma karşıt davranışlar sergileyen kişi","Ruh hastası | Davranışı bozuk olan, ruh sağlığı yerinde olmayan | Mazhar Alanson ve Cem Yılmaz'ın söylediği şa"
+71,K1,8842,Bir ruh hastalığı,PARANOYA,___AN__A,ŞİZOFREN,0,(tıp) Şizofreniye tutulmuş kimse / usyarılımlı,Şizofreniye tutulmuş kimse
+72,K1,8907,Asalak,EKTİ,_K_İ,BENZ,0,-,-
+73,K1,8907,Asalak,EKTİ,_K_İ,PİRE,1,"(böcekler) pireler takımında, insanın ve bazı hayvanların kanını emerek yaşayan, iyi sıçradığı için kolay yaka","Asalak bir böcek | Memelilerde asalak olarak yaşayan küçük bir böcek | Zoolojide, Pulex olarak tanımlanan, ins"
+74,K1,8909,Hukuk,TÜZE,TÜ__,HAKK,0,(hukuk) hak,Maden üzerine yazı işlemek
+75,K1,8909,Hukuk,TÜZE,TÜ__,TÖRE,0,"bir toplulukta benimsenmiş, yerleşmiş davranış ve yaşama biçimlerinin, kuralların, görenek ve geleneklerin, or","Bir toplumdaki ahlakla ilgili davranış biçimleri | Gelenek, görenek"
+76,K1,8909,Hukuk,TÜZE,TÜ__,YASA,0,"erkek ismi yasa. / (felsefe) Olayların gidişinde olağan dışına yer vermeyen, değişmezlik ve mecburiyet göstere",Kanun | Doğru | Asya kelimesinin harflerini içeren kelime; Kanun
+77,K1,8913,Yok etme,İZALE,İ___E,SİLME,0,"(mimarlık) Duvar, tavan, pencere kenarı, kemer vb. yerlerde yapılan, düz veya yuvarlak şekillerden meydana gel",Baskı tasaramında görsel malzemenin sayfa kenarlarında hiç boşluk kalmayacak şekilde sayfanın tamamına yerleşt
+78,K1,8913,Yok etme,İZALE,İ___E,ZEVAL,0,"yok edilme, yok olma / suç, kabahat, sorumluluk","Suç, kabahat | Yok olma, yok edilme | Yok olma hali"
+79,K1,8926,Üflemeli bir çalgı,FAGOT,_AG__,KAVAL,1,"(müzik aletleri) Genellikle kamıştan yapılan, daha çok çobanların çaldığı, yumuşak sesli, üflemeli bir çalgı.",Çoban Çalgısı | Saçma atan av tüfeği | Çoban düdüğü
+80,K1,8926,Üflemeli bir çalgı,FAGOT,_AG__,ZURNA,1,"Adıyaman ili Samsat ilçesine bağlı Bayırlı köyünün eski adı. / (müzik aletleri) Ağaçtan yapılan, iki karış boy",Keskin bir ses çıkaran ve çoğu zaman davulla veya dümbelekle birlikte çalınan nefesli çalgı. Üflemeli bir çalg
+81,K1,8934,Eski dilde giysi,LİBAS,Lİ___,ESBAP,0,sebepler,-
+82,K1,8950,Türk müziğinde bir oyun havası,SİRTO,_İ_T_,HALAY,1,Anadolu'nun çeşitli bölgelerinde davul ve zurna eşliğinde toplu olarak oynanan bir halk oyunu.,Toplu halde oynanan bir halk oyunu
+83,K1,8950,Türk müziğinde bir oyun havası,SİRTO,_İ_T_,HORON,1,Karadeniz bölgesinde kemençe ile oynanan halk oyunu,Karadeniz bölgesinde kemençe ile oynanan halk oyunu | Karadeniz halk oyunu | Karadeniz yöresine ait halk oyunu
+84,K1,8953,Ortadoğuda yarımada,SİNA,S__A,ARAP,0,(milliyetler) Orta Doğu ile Kuzey Afrika'nın büyük bir bölümünde yaşayan halktan veya bu halkın soyundan olan ,Negatif Fotoğraf | Para kelimesinin harfleriyle bu da yazılır; fellah | Orta Doğu bölgesinde eskiden beri yaşa
+85,K1,8953,Ortadoğuda yarımada,SİNA,S__A,IRAK,0,(ülkeler) Ortadoğu'da bir ülke / (müzik) klasik Türk müziğinde aynı adla anılan ve kalın fa diyez notasını and,Ortadoğu’da bir ülke | Uzak
+86,K1,8953,Ortadoğuda yarımada,SİNA,S__A,KORE,0,"(coğrafya, tarih) Kore Yarımadası'ndaki tarihi ülke. Hâlen bu yarımadadaki iki ülkeden bahsederken kullanılmak","Antik Yunan mimarlığının üç biçeminden biri | Asya’da, ikiye bölünmüş bir ülke | Başlangıçta, önce"
+87,K1,8971,Bir tür şapka,FÖTR,FÖ__,BERE,1,"(patoloji) bir yere çarpma, incitme veya vurma sonucu vücudun herhangi bir yerinde oluşan çürük, ezik / (tıp) ","Yuvarlak, yassı ve sipersiz şapka | Yuvarlak, yassı ve sipersiz başlık | Koyun sağım yeri"
+88,K1,8971,Bir tür şapka,FÖTR,FÖ__,FESİ,0,-,-
+89,K1,8986,Egemenliği altına alma,İLHAK,İ_H__,İŞGAL,0,bir yeri ele geçirme / bir yeri geçici bir süre için ele geçirme,-
+90,K1,8996,"Görmez, ama",KÖR,_Ö_,AMA,0,"çelişkili ve tutarsız iki cümleyi birbirine bağlamaya yarayan bir söz, amma, lakin, velakin / uyarma veya şart","Fakat, lakin | Gözleri görmeyen, kör | Lakin, fakat"
+91,K1,9014,Parafin,ALKAN,_L_A_,MUMDA,0,-,-
+92,K1,9014,Parafin,ALKAN,_L_A_,MUMYA,0,Özel ilaç ve teknikler kullanılarak bozulmayacak duruma getirilmiş olan ve kazılarla ortaya çıkarılan cansız v,"(Mecazi) Çok zayıf kimse | Birtakım özel ilaçlar kullanılarak sarılmış, bozulmayacak duruma getirilmiş olan ve"
+93,K1,9036,Mayhoş bir yemiş,İĞDE,_Ğ_E,ALIÇ,1,(köyler) Bilecik ili Gölpazarı ilçesine bağlı bir köy / (köyler) Çankırı ili Ilgaz ilçesine bağlı bir köy,Ekşi muşmula | Gülgillerden yabani bir ağaç ve bu ağacın mayhoş yemişi | Gülgillerden; kırlarda yabani olarak 
+94,K1,9036,Mayhoş bir yemiş,İĞDE,_Ğ_E,ERİK,0,"(köyler) Kastamonu ili Taşköprü ilçesine bağlı bir köy. / erkek adı, kız adı","Bir meyve | Botanikte (Grunus domestica) olarak tanımlanan,gülgillerden,beyaz çiçekli bir ağaç ve aynı adı taş"
+95,K1,9111,Mübalağa,ABARTI,__A__I,ALAVIŞ,0,-,Mübalağâ
+96,K1,9137,İstanbul ilçesi,ÜSKÜDAR,_S___AR,BEYOĞLU,1,(ilçeler) İstanbul ilinin bir ilçesi. / (köyler) Iğdır ili Tuzluca ilçesine bağlı bir köy.,-
+97,K1,9137,İstanbul ilçesi,ÜSKÜDAR,_S___AR,ESENLER,1,(ilçeler) İstanbul ilinin bir ilçesi. / (köyler) Adana ili Yüreğir ilçesine bağlı bir köy.,İstanbul'un bir ilçesi | İstanbul ilçesi
+98,K1,9148,Ulanan şey,ULANTI,__A_T_,BAĞLAÇ,0,"(dil bilimi) eş görevli sözcükleri veya önermeleri birbirine bağlayan sözcük türü, rabıt, rabıt edatı, anlam b",-
+99,K1,9148,Ulanan şey,ULANTI,__A_T_,EKLEME,0,eklemek işi / eklenmiş,"İlave etme, katma | Ayakkabı kalıbının çapı | Ayakkabı Pençesi"
+100,K1,9152,Eski dilde lanet etme,LAN,L__,LEN,0,-,"Avrupa yüzme birliğinin simgesi | Ulan, oğlan | ""hitap"" oğlan"
+101,K1,9169,Talep,İSTEK,İ___K,DİLEK,1,kız adı dilek. / (köyler) Kastamonu ili Taşköprü ilçesine bağlı köy,"İstek, rica, murat | Aydın ilinde, doğal zenginliğinden dolayı 'ulusal park' kapsamına alınmış yarımada | Kam"
+102,K1,9169,Talep,İSTEK,İ___K,TALİP,0,"İsteyen, istekli / erkek adı","İstekli, isteyen, talep eden | İstekli, isteyen"
+103,K1,9174,Eski dilde gazete,CERİDE,__R_D_,GAZETE,0,"(basın-yayın) Politika, ekonomi, kültür ve daha başka konularda haber ve bilgi vermek için yorumlu veya yorums",Yazılı Basın
+104,K1,9179,Ağzı geniş su kabı,KANATA,KA____,BAKRAÇ,1,(beldeler) Kahramanmaraş ili Afşin ilçesine bağlı bir belde. / (kaplar) Çoğunlukla bakırdan yapılan küçük kova,"Bakırdan yapılmış, kulplu küçük kova | Bakır küçük kova | Çoğunlukla bakırdan yapılan küçük kova"
+105,K1,9179,Ağzı geniş su kabı,KANATA,KA____,TASLAK,0,"bir şeyi, bir sanat veya edebiyat eserini ana çizgileriyle, türlü bölümleriyle belirten ön çalışma / (mimarlık",-
+106,K1,9182,Zevk düşkünü,HARABATİ,_AR__A__,DÜŞAZMAK,0,"(cinsellik, ruh bilimi) rüyalanmak. / ıslak rüya görmek, ‎ihtilam olmak, kamyonu devirmek‎, rüyalanmak",-
+107,K1,9182,Zevk düşkünü,HARABATİ,_AR__A__,HEDONİST,1,Hazcı,Hazcı | Hazcılık öğretisini yaşam biçimine dönüştüren kişi
+108,K1,9182,Zevk düşkünü,HARABATİ,_AR__A__,MEYHANEC,0,-,-
+109,K1,9218,Eski dilde öğrenci,ŞAKİRT,Ş__İ__,TALEBE,1,(eğitim) öğrenci,Öğrenci
+110,K1,9218,Eski dilde öğrenci,ŞAKİRT,Ş__İ__,TALİBE,0,-,-
+111,K1,9218,Eski dilde öğrenci,ŞAKİRT,Ş__İ__,TİLMİZ,1,"(eskimiş, eğitim) öğrenci.","Eski dilde öğrenci | Öğrenci | Eski dilde tahsil için derslere giren kişi, talebe"
+112,K1,9226,"Mamur, şen",ABADAN,__AD__,HANDAN,0,"(eskimiş) neşeli, şen / kız ismi, Neşeli]], şen kız","Gülen, Şen | Gülen | gülücü"
+113,K1,9226,"Mamur, şen",ABADAN,__AD__,ŞENLİK,0,(mahalleler) Diyarbakır ili Lice ilçesine bağlı bir mahalle. / (mahalleler) Gaziantep ili Kargamış ilçesine ba,"Evin önünde yemeklik sebze yetiştirilen küçük bahçe | Özel günlerde düzenlenen eğlenceler, festival | Belli gü"
+114,K1,9234,Bir tür baykuş,KUKUMAV,KU____V,KULAKLI,0,(mahalleler) Sakarya ili Kaynarca ilçesine bağlı bir mahalle. / Kulağı herhangi bir biçimde olan.,İki kulplu tava
+115,K1,9234,Bir tür baykuş,KUKUMAV,KU____V,YAPALAK,1,(köyler) Tokat ili Zile ilçesine bağlı bir köy. / (köyler) Yozgat ili Boğazlıyan ilçesine bağlı bir köy.,Bir cins baykuş | Baykuş için halk arasında kullanılan bir ad
+116,K1,9234,Bir tür baykuş,KUKUMAV,KU____V,İSPİNOZ,0,"(kuşlar) ispinozgiller familyasının Fringilla cinsinden kuş türlerinin ortak adı / (hayvan bilimi, kuşlar) isp","Güzel sesli bir kuş | Serçe iriliğinde ötücü bir kuş | Güzel sesli, çok renkli bir kuş"
+117,K1,9237,Argoda gizli yer,SOTA,_O_A,ZULA,1,Kaçak ve yasak şeylerin saklandığı gizli yer. / (argo) Rağbet gören ve sayısı az olan şeylerin zamanı geldiğin,Kaçak ve yasak şeylerin saklandığı gizli yer | Kaçak ya da yasak şeylerin saklandığı gizli yer | Bir şeyler sa
+118,K1,9237,Argoda gizli yer,SOTA,_O_A,İNİN,0,-,-
+119,K1,9245,Bir göz hastalığı,GLOKOM,GL____,TRAHOM,1,"(hastalık) Göz kapaklarının altında birtakım kabarcıkların belirmesiyle başlayan, tedavi edilmezse kirpiklerin",Bir göz hastalığı | Göz kapaklarındaki belirtilerle başlayan hastalık | Bir bakterinin neden olduğu bulaşıcı g
+120,K1,9253,Van ilçesi,ÖZALP,_ZA__,ERCİŞ,1,(ilçeler) Van ilinin bir ilçesi,-
+121,K1,9253,Van ilçesi,ÖZALP,_ZA__,GEVAŞ,1,(ilçeler) Van ilinin bir ilçesi.,-
+122,K1,9253,Van ilçesi,ÖZALP,_ZA__,SARAY,0,"(devlet, mimarlık) hükümdarların veya devlet başkanlarının oturduğu büyük bina / (kamu, mimarlık) kamu işlerin",Kamu işlerinin yürütüldüğü büyük yapı | Devlet başkanı ve çevresi | Tekirdağ’ın bir ilçesi
+123,K1,9253,Van ilçesi,ÖZALP,_ZA__,ÇATAK,1,(ilçeler) Van ilinin bir ilçesi. / (mahalleler) Adana ili Saimbeyli ilçesine bağlı bir mahalle.,İki dağ yamacının kesişmesi ile oluşmuş dere yatağı | İki dağ yamacının kesişmesiyle oluşan dere yatağı | Kavg
+124,K1,9271,Lanetleme,TELİN,T___N,LANET,0,"Tanrı'nın sevgi ve ilgisinden mahrum olma, beddua","Berbat, sinir bozucu, çok kötü | Beddua | Kargış"
+125,K1,9271,Lanetleme,TELİN,T___N,İLENÇ,0,"beddua / (halk ağzı) lanet, kargış","Beddua, lanet"
+126,K1,9294,Sivas ilçesi,ULAŞ,_LA_,SUŞE,0,-,-
+127,K1,9294,Sivas ilçesi,ULAŞ,_LA_,ZARA,1,(ilçeler) Sivas ilinin bir ilçesi.,Sivas’a bağlı bir ilçe | Sivas’a bağı bir ilçe | Sivas da bir ilçe
+128,K1,9298,Halk dilinde saksağan,ALAKARGA,_L_KA___,AĞAÇAKAN,0,-,-
+129,K1,9318,Eski dilde el ustalığı,ZANAAT,__NA__,BECERİ,0,"elinden iş gelme durumu, ustalık, maharet / kişinin yatkınlık ve öğrenime bağlı olarak işi başarma ve işlemi a","Ustalık, Maharet | Zihinsel ya da fiziksel bir işi yapma yetisi"
+130,K1,9318,Eski dilde el ustalığı,ZANAAT,__NA__,HÜNERİ,0,-,-
+131,K1,9321,Yıllık zaman çizelgesi,TAKVİM,_AK___,SENEVİ,0,Yıllık,-
+132,K1,9321,Yıllık zaman çizelgesi,TAKVİM,_AK___,YILLIK,0,Bir yıl için. / Yılda bir kez yapılan.,Yılda bir çıkarılan ve yılın olaylarını göstermek üzere düzenlenen kitap
+133,K1,9327,Halk dilinde kefal,AKBALIK,_KBA___,AKKEFAL,0,"ak kefal / (sazangiller, balıklar) sazangiller familyasına ait bir balık türü, ak balık",Sazan balığı familyasından bir tatlı su balığı
+134,K1,9327,Halk dilinde kefal,AKBALIK,_KBA___,KEFALLI,0,-,-
+135,K1,9327,Halk dilinde kefal,AKBALIK,_KBA___,KEFALOZ,0,-,-
+136,K1,9352,Parlak bir yıldız,SÜHEYL,____YL,ALTAİR,1,-,Kartal burcunun en parlak yıldızı | Kartal burcunun en büyük yıldızı
+137,K1,9352,Parlak bir yıldız,SÜHEYL,____YL,SİRİUS,1,-,-
+138,K1,9374,Fransada bir kent,LYON,L__N,LİON,0,-,-
+139,K1,9374,Fransada bir kent,LYON,L__N,NİCE,1,"Kaç, ne kadar","Uzun süreden beri | Fransa’da bir şehir | Kaç, ne kadar anlamında bir belirteç"
+140,K1,9377,İri taneli bir kiraz cinsi,NAPOLYON,__POL___,DALBASTI,1,"(mahalleler) Van ili Çatak ilçesine bağlı bir mahalle. / (halk ağzı) Bir tür iri, aşılı kiraz","Bir çeşit iri, aşılı kiraz | Bir tür iri, aşılı kiraz | İri ve aşılı bir kiraz cinsi"
+141,K1,9381,Mekkede bir tepe,MERVE,_E__E,SAFAV,0,-,-
+142,K1,9385,Kongoda bir ırmak,NİARİ,__A_İ,KASAİ,1,-,"Uzunluğu 4600km.olan, Kongo ırmağının kollarından biri"
+143,K1,9385,Kongoda bir ırmak,NİARİ,__A_İ,KONGO,1,"(coğrafya, Kongo) Kongo Nehri / (coğrafya, Kongo, politika) Kongo Cumhuriyeti",Orta batı afrika'nın en uzun nehri | Kene kaynaklı bir hastalıkla anılan Afrika ülkesi
+144,K1,9388,Ulus,MİLLET,___LE_,HALHAL,0,kadınların ayak bileklerine taktıkları bilezik,Ayak bileği kemiği | Ayak bilekliği | Kadınlaraın ayak bileklerine taktıkları bilezik
+145,K1,9396,Meneviş,HARE,H__E,ERİM,0,(köyler) Ardahan ili Posof ilçesine bağlı bir köy. / menzil.,"Bir şeyin erebileceği uzaklık, menzil | Aydın ilindeki Afrodisyas antik kentinde yaptığı kazılarla tanınmış ar"
+146,K1,9396,Meneviş,HARE,H__E,İŞVE,0,"kadınların ilgi çekmek, gönül çelmek için takındıkları hoş, aldatıcı tavır, kırıtma, naz, cilve, eda","Naz cilve, kırıtma"
+147,K1,9398,Yönetici,MÜDÜR,_Ü__R,BEYİN,0,"(organlar) Kafatasının içinde beyin zarları ile örtülü, iki yarım küre biçiminde sinir kütlesinden oluşan, duy","Muhakeme, usa vurma | Akıl | Akıl, anlayış"
+148,K1,9398,Yönetici,MÜDÜR,_Ü__R,İDARE,0,"Yönetme, çekip çevirme; güdüm, yönetim / (kamu yönetimi) Ülke işlerinin yürütülmesi, kamuya ilişkin hizmetleri","Yönetim | Yönetme, yönetim, çekip çevirme | Hoş görme, göz yumma"
+149,K1,9400,"Tür, çeşit",TİP,__P,NEV,1,"çeşit, cins, tür","Yeni,taze | Yeni' anlamında eski sözcük | Yeni, taze"
+150,K1,9400,"Tür, çeşit",TİP,__P,TÜR,0,Aynı çeşit varlıklar veya nesneler içinde ortak özellikleri bulunanların her biri. / (biyoloji) Ortak özellikl,"Çeşit, cins | Kendi içinde bir birim olan ve üzerinde cins kavramının bulunduğu mantıksal kavram | Ortak özell"
+151,K1,9409,Hazreti Muhammedin soyundan olan kimse,SEYİT,SE___,ŞERİF,1,"Büyük Britanya'da kendi bölgesi içinde kralı temsil eden, yasalara saygı gösterilmesini sağlamakla görevli yön","Kutsal, Şerefli | Şerefli | Vahşi batıdaki kasaba polisi"
+152,K1,9418,Argoda şapşal,İBİŞ,İ_İ_,AVAN,0,soyadı,Moğollar da vergi toplamakla görevli memur | Moğollarda vergi toplamakla görevli devlet memuru | Öntasarı
+153,K1,9418,Argoda şapşal,İBİŞ,İ_İ_,SAFA,0,"erkek adı saflık, berraklık / (köyler) Kütahya ili Domaniç ilçesine bağlı köy",Eğlence | Gönül şenliği | Yüzü beyaz olan düz taş
+154,K1,9418,Argoda şapşal,İBİŞ,İ_İ_,ŞAŞI,0,gözlerini çarpıtarak / birbirine paralel görme ekseni olmayan (göz veya kimse),Argoda Şaşkın | Gözleri paralel olarak durmayan kişi | Birbirine paralel görme ekseni olmayan
+155,K1,9438,"Nekes, pinti",CİMRİ,__M_İ,HASİS,1,"Cimri, pinti, kısmık / Bayağı, insanı küçülten, alçak","Parasını ve malını harcamamak için her türlü sıkıntıya, eziyete katlanan, paraya, mala aşırı düşkün olan | Pin"
+156,K1,9454,Mersin ilçesi,TOROSLAR,____S_AR,TARSUSLU,0,-,-
+157,K1,9470,Eski dilde asker,ÇERİ,ÇE__,ERAT,0,"(askeriye) er, onbaşı ve çavuşlara verilen genel ad",Rütbesiz askerlerin tümü | Rütbesiz askerler | Rütbesiz askerlerin tümü
+158,K1,9470,Eski dilde asker,ÇERİ,ÇE__,ORDU,0,(şehirler) Türkiye'nin Karadeniz Bölgesi'nde yer alan illerinden biri. / soyadı,Bir devletin silahlı kuvvelerinin tümü
+159,K1,9496,Eski dilde vazife,RATİBE,_A_İ__,EVAMİR,0,"Emirler, kanunlar.","Emirler, beyler anlamında eski sözcük | Emirler | emredilenler"
+160,K1,9496,Eski dilde vazife,RATİBE,_A_İ__,FARİZA,0,"(din) Tanrı buyruğu / (din) İslami açıdan yapılması zorunlu olan şey, farz olan şey",Şeriata uygun bir biçimde mirasçılara düşen pay | Tanrı buyruğu
+161,K1,9496,Eski dilde vazife,RATİBE,_A_İ__,HİZMET,0,"(ekonomi) birinin işini görme veya birine yarayan işi yapma / görev, iş, vazife",-
+162,K1,9496,Eski dilde vazife,RATİBE,_A_İ__,VAZİFE,0,"görev / günlük ücret, yevmiye","Görev | İnsanın yerine getirmesi gereken görev | Görev, yapılacak iş anlamındaki söz"
+163,K1,9515,Döneç,ROTOR,___OR,DÖNEÇ,0,"(elektrik mühendisliği, makine mühendisliği) dalgalı akımlı elektrik motoru veya dinamolarında hareketli bölüm","Dalgalı akımlı elektrik motor veya dinamolarında hareketli bölüme verilen ad, rotor"
+164,K1,9515,Döneç,ROTOR,___OR,EKUAT,0,-,-
+165,K1,9515,Döneç,ROTOR,___OR,VİRAJ,0,(kara ulaşımı) dönemeç,Dönemeç
+166,K1,9527,İleri gelenler,ERKAN,E___N,ESRAF,0,-,-
+167,K1,9527,İleri gelenler,ERKAN,E___N,EŞRAF,1,"ileri gelenler / Bir yerin zenginleri, sözü geçenler","Derebeyi konumuna ulaşan taşra ileri gelenlerine verilen ad | İleri gelenler, zenginler | Zenginler"
+168,K1,9527,İleri gelenler,ERKAN,E___N,ÜMERA,0,"buyurucular, beyler, amirler / Üstsubaylar.","Eski dilde amirler | Amirler, buyurucular | Buyurucular"
+169,K1,9537,Yenilebilen bir bitki,ENGİNAR,EN__N__,DOBALAN,0,-,"Asklı mantarlardan, toprak içinde yumru biçiminde yetişen, yenilebilen bir bitki, yer mantarı, karakeme | Askl"
+170,K1,9537,Yenilebilen bir bitki,ENGİNAR,EN__N__,ISPANAK,1,"(ispanakgiller, sebzeler) ispanakgillerden, yapraklarından sebze olarak yararlanılan bir bitki ve bu bitkinin ","Spinacia oleracea olarak tanımlanan,yapraklarından sebze olarak yararlanıla | Spinacia oleracea olarak tanımla"
+171,K1,9537,Yenilebilen bir bitki,ENGİNAR,EN__N__,MADIMAK,1,"(bitki bilimi, halk ağzı) İlkbaharda kırlarda yetişen, ufak yeşil yapraklı, yenilebilen bir kır bitkisi","İç Anadolu’nun çeşitli yörelerinde, özellikle Tokat, Sivas ve çevresinde ka | İlkbaharda kırlarda yetişen, ufa"
+172,K1,9538,Çok tehlikeli,VAHİM,V___M,TEHLİ,0,-,-
+173,K1,9548,Bingöl ilçesi,KİĞI,K__I,ADLI,0,"erkek adı / ... adını taşıyan, isimli","Ünlü, tanınmış kişi"
+174,K1,9548,Bingöl ilçesi,KİĞI,K__I,GENÇ,0,"Yaşı ilerlememiş olan, ihtiyar karşıtı. / Çocukluktan çıkmış yetişkin kimse.",-
+175,K1,9558,Sanal,FARAZİ,_A_A__,HAYALİ,1,"Gerçekte var olmayan, gerçek olmayan; fantastik, ütopik / (meslekler) karagözcü",-
+176,K1,9565,Irmak yük teknesi,LİMBO,L__B_,KAYIK,0,(deniz taşıtları) Kürek veya yelkenle yürütülen ufak tekne. / Bir yana kaymış.,"Tekirdağ yöresine özgü, 'gacal' da denilen bir tür patlıcan yemeği | Kürekle hareket ettirilen, küçük su aracı"
+177,K1,9565,Irmak yük teknesi,LİMBO,L__B_,MAVNA,1,"(deniz taşıtları) Gemilere ve yakın kıyılara yük taşıyan ve batık gemilerin çıkartılmasında kullanılan, güvert","Büyük, üç köşe yelkenli yük gemisi | Motorsuz büyük tekne | Limanlarda"
+178,K1,9567,"Koruyan, saklayan",TAKİ,T__İ,ASIM,0,asma işi / Masum olan er kişi anlamında bir erkek ismi,"Günahtan Sakınan | Günahkâr, suçlu, kabahatli | Kendisini günahlardan men'edip pâk ve ismetli tutan"
+179,K1,9567,"Koruyan, saklayan",TAKİ,T__İ,HAMI,0,-,-
+180,K1,9567,"Koruyan, saklayan",TAKİ,T__İ,HAMİ,1,"koruyucu / himaye eden, koruyan, koruyucu, kayırıcı.","Gözeten, koruyan, koruyucu (kimse) | Gözeten, Koruyan | Gevşeklik"
+181,K1,9579,Büyü,EFSUN,_FS__,SİHİR,1,(mitoloji) büyü,"Büyü | Bir takım gizli kuvvetlerle bağlantı kurmak, iş görmek"
+182,K1,9613,Çok parlak,BER,__R,ALA,0,"(alabalıkgiller, balıklar) alabalığın kısaltılmış adı, alabalık / kekliğin boynundaki siyah halka","Karışık renkli | Kekliğin boynundaki siyah halka | İyi, pek iyi"
+183,K1,9613,Çok parlak,BER,__R,MAT,0,"(satranç) satranç oyununda taraflardan birinin yenilgisi / parlak olmayan, donuk","Satrançta yenilgi | Donuk renkli | Parlak olmayan, donuk"
+184,K1,9613,Çok parlak,BER,__R,NUR,0,"ışık / (din, mitoloji) İlahi bir güç tarafından gönderildiğine inanılan parlaklık.","“... Fettahoğlu” (Aktris) | Işık, ziya | Aydınlık, ışık, parıltı, ziya"
+185,K1,9613,Çok parlak,BER,__R,PAR,0,-,Bozulmaya başlayan sulu yiyeceklerin üzerinde oluşan köpük | Bozulmaya başlamış sıvı yiyeceklerin üzerinde olu
+186,K1,9644,Vücuda konulan eczalı bez,YAKI,__KI,LAPA,0,"(köyler) Giresun ili Merkez ilçesine bağlı bir köy. / nişastalı tanelerin, su ile kaynatılarak bulamaç kıvamın","Nişastalı tanelerin, su ile kaynatılarak bulamaç kıvamına getirilmiş durumu | Nişastalı tanelerin, suyla kayna"
+187,K1,9652,Basit yapılı bir hayvan,POLİP,__Lİ_,HİDRA,1,"Hidralar takımından, 1 cm uzunluğundaki, vücudu torba biçiminde, ağız çevresinde 6-10 dokunacı olan, tatlı su ","Bir santimetre uzunluğunda, vücudu torba biçiminde, ağız çevresinde 610 dok | Bir santimetre uzunluğunda,vücud"
+188,K1,9673,Halk dilinde ceylan,CEREN,___EN,GAZAL,0,ceren / kız adı,Ceylan
+189,K1,9673,Halk dilinde ceylan,CEREN,___EN,GEYİK,0,"(geyikgiller) Geyikgillerden, erkeklerinin başında uzun ve çatallı boynuzları olan memeli hayvan . / (argo, ev",Argoda karısının veya bir kadının ihanetine uğramış erkek | Boynuzları olan memeli hayvan | Uzun ve çatallı bo
+190,K1,9673,Halk dilinde ceylan,CEREN,___EN,MARAL,0,(geyikgiller) dişi geyik,Dişi geyik
+191,K1,9678,En yüksek askeri rütbe,MAREŞAL,__R_ŞA_,GENERAL,0,(askeriye) Kara ve hava kuvvetlerinde albaylıktan sonra gelen ve mareşalliğe kadar olan yüksek rütbeli subayla,-
+192,K1,9679,Bir çocuk oyunu,SEKSEK,_E__E_,KÖREBE,1,"(oyun) Gözleri bağlı olan ebenin, oyuna katılan öteki çocukları yakalamaya çalıştığı çocuk oyunu","Bütün dünyada yaygın bir şekilde oyananan bir çocuk oyunu | Ömer Kavur’un, 1985'te Kültür Bakanlığı Sinema Baş"
+193,K1,9679,Bir çocuk oyunu,SEKSEK,_E__E_,SAKLAM,0,-,-
+194,K1,9679,Bir çocuk oyunu,SEKSEK,_E__E_,SAKLAN,0,-,-
+195,K1,9704,Avrupada nehir,TUNA,_UN_,ARNO,1,-,-
+196,K1,9704,Avrupada nehir,TUNA,_UN_,ODER,1,-,Avrupa'nın kuzey kesiminde bir ırmak
+197,K1,9713,Bir balık türü,TRANÇA,_R___A,LEVREK,1,"(levreksiler) Levrekgillerden, eti beyaz, üzeri pullu iri bir balık.","Eti beyaz, üzeri pullu iri bir balık, eti lezzetli balık | Eti beyaz, üzeri pullu iri bir balık | Genelde tava"
+198,K1,9713,Bir balık türü,TRANÇA,_R___A,SARGAN,1,"(balıklar, halk ağzı) Bir çeşit balık.",Çorak yerlerde biten bir ot
+199,K1,9713,Bir balık türü,TRANÇA,_R___A,ÇİPURA,1,"(balıklar) Karagöz balığına benzer, eti beyaz bir Akdeniz balığı .",Karagöz balığına benzer bir Akdeniz balığı | Alyanak da denen bir Ege ve Akdeniz balığı | Balık çiftliklerinde
+200,K1,9722,"Haykıran, çağıran",NADİ,N__İ,NARA,0,"Haykırma, bağırma / nara atmak","Haykırma, bağırma | Külhanbeyi bağırtısı | Külhanbeyi bağırması"
+201,K1,9722,"Haykıran, çağıran",NADİ,N__İ,NİDA,0,"çağırma, bağırma, seslenme / (dil bilimi) ünlem",Ünlem | Şair Ahmet Telli’nin bir kitabı | Divan edebiyatımızda bir sanat türü
+202,K1,9722,"Haykıran, çağıran",NADİ,N__İ,ÇAĞR,0,-,-
+203,K1,9750,İstanbul ilçesi,KADIKÖY,K__I__Y,ESENLER,1,(ilçeler) İstanbul ilinin bir ilçesi. / (köyler) Adana ili Yüreğir ilçesine bağlı bir köy.,İstanbul'un bir ilçesi | İstanbul ilçesi
+204,K1,9750,İstanbul ilçesi,KADIKÖY,K__I__Y,SARIYER,1,(ilçeler) İstanbul ilinin bir ilçesi / (köyler) Giresun ili Şebinkarahisar ilçesine bağlı bir köy,-
+205,K1,9750,İstanbul ilçesi,KADIKÖY,K__I__Y,ÜSKÜDAR,1,(ilçeler) İstanbul ilinin bir ilçesi,-
+206,K1,9753,Öne doğru eğilme,RÜKU,_ÜK_,EĞİL,0,(ilçeler) Diyarbakır iline bağlı ilçelerden biri.,-
+207,K1,9782,Bir kümes hayvanı,HİNDİ,_İN__,BABAÇ,0,(halk ağzı) erkek kümes hayvanlarının en iri ve yaşlı olanı,Erkek kümes hayvanlarının en iri ve yaşlı olanı | Kümes hayvanlarının en yaşlı ve iri olanı | Halk dilinde yaş
+208,K1,9782,Bir kümes hayvanı,HİNDİ,_İN__,TAVUK,1,"(kuşlar, sülüngiller, tavuksular, evcil hayvanlar) sülüngillerden, eti ve yumurtası için üretilen kümes hayvan","“Bayan ...” (Oya Tatlıbal’ın çocuk kitabı) | Zoolojide, gallus olarak tanımlanan, sülüngillerden, eti ve yumur"
+209,K1,9818,Amerika Birleşik Devletleri plakası,USA,U__,ABD,0,"(eskimiş, tarih) kul, köle / (bilim) ana bilim dalı, Ana Bilim Dalı",Amerika Birleşik Devletleri (Kısa yazılışı) | Amerika birleşik devletleri (kısaltması)
+210,K1,9844,"Karı, eş",AVRAT,_V__T,HANIM,1,"(ünvanlar) Kız ve kadınlara verilen ünvan / (aile, kadın) Eşlerden kadın olanı.","Soylu kadın, bayan | Kadın için söylenen genel bir unvan | Karı, eş, bayan"
+211,K1,9844,"Karı, eş",AVRAT,_V__T,HAREM,0,"(mimarlık, toplum bilimi) saray ve konaklarda kadınlara ayrılan bölüm, selamlık karşıtı / bu bölümde oturan ka",İslami toprak vergisi | Eskiden saray ve konaklarda yalnız kadınlara ayrılan bölüm | Osmanlı saraylarında erke
+212,K1,9844,"Karı, eş",AVRAT,_V__T,HATUN,1,(kadın) kadın / hanım,Erzincan’ın Tercan ilçesinde kendi adını taşıyan kümbetiyle de tanınmış Sal MAMA | Büyük Kayik | Eski dilde eş
+213,K1,9844,"Karı, eş",AVRAT,_V__T,ZEVCE,1,(aile) karı,-
+214,K1,9872,Bir işi üstlenme,TAAHHÜT,___HHÜ_,DERUHTE,1,üstlenme,"Üzerine alma, üstlenme"
+215,K1,9879,"Bıkma, usanma",GINA,GI__,SIKI,0,"dar / iyice sıkıştırılmış, doldurulmuş, gevşek olmayan.",-
+216,K1,9879,"Bıkma, usanma",GINA,GI__,USAN,0,-,Alacakaranlık tanrısı
+217,K1,9911,Basketbolda hücum oyuncusu,PİVOT,_İ__T,STEPS,0,-,Basketbolda hatalı yürümeye verilen ad | Basketbolda hücum oyuncusu | Basketbolde hatalı yürümeye verilen ad
+218,K1,9914,Etüt,MÜTALAA,M__AL__,ÇALIŞMA,1,"çalışmak işi, faaliyet / bir yapı elemanının yük altında biçim değiştirmesi, az veya çok zorlanması","Ahşabın nem alarak veya nemini atarak boyut veya şekil değiştirmsi | Emek harcama, iş yapma | İş yapma, emek h"
+219,K1,9930,Antlaşma,PAKT,P_K_,AHİT,1,Kendi kendine söz vererek bir işi üzerine alma. / antlaşma,"Kendi kendine söz vererek bir işi üzerine alma | Antlaşma | Devir, zaman"
+220,K1,9941,Eski dilde merhametli,RAİF,_Aİ_,RAFİ,0,"yükseltici. hâmil. sâhib. kaldırıcı, kaldıran. * esma-i ilâhiyedendir",-
+221,K1,9941,Eski dilde merhametli,RAİF,_Aİ_,RAUF,1,erkek adı,"Esirgeyici, merhametli | Mehmet ..., ilk psikolojik roman olan Eylül'ün yazarı | Mehmet ...., Eylül romanının "
+222,K1,9951,Küçük,MASARA,__S__A,KAPÇIK,0,(mahalleler) Van ili Gürpınar ilçesine bağlı bir mahalle. / (kaplar) Küçük kap.,Küçük Kap | Tahıl tanelerinde kabuk
+223,K1,9951,Küçük,MASARA,__S__A,UFACIK,1,(mahalleler) Gaziantep ili Şahinbey ilçesine bağlı bir mahalle. / (mahalleler) Konya ili Seydişehir ilçesine b,-
+224,K1,9962,Antalya ilçesi,FİNİKE,_İ___E,ELMALI,1,(beldeler) Çankırı ili Orta ilçesine bağlı bir belde. / (beldeler) Niğde ili Merkez ilçesine bağlı bir belde.,Antalya ilçesi
+225,K1,9962,Antalya ilçesi,FİNİKE,_İ___E,MANAVG,0,-,-
+226,K1,9979,Bir soyluluk unvanı,DÜK,_Ü_,BEY,1,erkek isimlerinden sonra kullanılan saygı ifadesi / erkek özel isimlerinin yerine kullanılan bir kelime,"Erkek adlarından sonra kullanılan bir saygı sözü | Bir malı diğer bir mal ile değiştirmek | Satma, satış"
+227,K1,9979,Bir soyluluk unvanı,DÜK,_Ü_,DOM,1,-,Portekiz’de soylulara verilen ünvan | Taş ya da duvara delik açmak için kullanılan demir küskü | Yuvarsı kemer
+228,K1,9979,Bir soyluluk unvanı,DÜK,_Ü_,HAN,1,"Doğu ülkelerinde yerli beyler ve Kırım girayları için kullanılan ünvan. / (monarşi, tarih) Osmanlı padişahları",Eskişehir’in bir ilçesi | İşyeri olarak kullanılan birkaç katlı yapı | Nehir tanrısı
+229,K1,9979,Bir soyluluk unvanı,DÜK,_Ü_,SİR,1,Bir ağda türü,"Bir mala konulan fiyat | Tunceli yöresine özgü, “sac sırımı” da denilen bir tür hamur yemeği | Çinliler'le ipe"
+230,K1,10029,Eski dilde mühür,HATEM,__T_M,KALIB,0,(halk ağzı) mühür / (halk ağzı) resim,-
+231,K1,10029,Eski dilde mühür,HATEM,__T_M,MÜHÜR,0,"Bir kimsenin, bir kuruluşun adının veya ünvanının tersine kazılı bulunduğu, metal, lastik vb.nden yapılmış ara",İmza yerine kullanılan mekanik işaret | Atların küçük nişaneleri | Damga
+232,K1,10043,Bir tavuk ırkı,LEGORN,_EG___,BRAHMA,1,"Iri yapılı, bacakları tüylü, paçalı bir tavuk ırkı","Bir hint tanrıçası | Hint mitolojisine göre, tüm evrenin yaratıcısı | Hint mitolojisinde yaratıcı tanrı"
+233,K1,10102,İspanyanın başkenti,MADRİD,M____D,MADRİT,1,-,-
+234,K1,10112,Argoda yakın arkadaş,KANKA,__NK_,REFİK,0,erkek adı erkek ad / (köyler) Sivas ili İmranlı ilçesine bağlı köy,Arkadaş
+235,K1,10112,Argoda yakın arkadaş,KANKA,__NK_,ŞERİK,0,(toplum bilimi) ortak / arkadaş,"Ortak, hissedar"
+236,K1,10131,Gelişigüzel,RASTGELE,_A_T__L_,AFŞARSIZ,0,(halk ağzı) Gelişigüzel,-
+237,K1,10140,Öldürme,İTLAF,_T__F,KATİL,0,"(cinayet) İnsan öldüren kimse. / Öldürücü, ölüme neden olan.","Cana kıyan, cani | Cana kıyan kimse"
+238,K1,10140,Öldürme,İTLAF,_T__F,KITAL,0,"(eskimiş, cinayet) Vuruşma, birbirini öldürme. / (eskimiş, askeriye) Savaş.","Vuruşma, savaş, çatışma | Vuruşma, savaş | Yemiş toplamaya yarayan ucu torbalı çatal değnek"
+239,K1,10140,Öldürme,İTLAF,_T__F,İNFAZ,0,"(ceza hukuku) Bir kararı, bir yargıyı yerine getirme, uygulama, yargı sonunda verilen kararın uygulanması. / (",Birine sözünü geçirme
+240,K1,10175,İçe dert olan şey,UKDE,U__E,SIRR,0,-,Gizli Hakikat | Şiddetli ateş veya soğuk
+241,K1,10175,İçe dert olan şey,UKDE,U__E,YARA,0,(tıp) keskin bir şeyle veya bir vuruşla vücutta oluşan derin kesik. / bir şeyin iç veya dış yüzünde herhangi b,Keskin bir şeyle veya bir vuruşla vücutta oluşan derin kesik | Cerahat | Ceriha
+242,K1,10204,Bir şeyin içindeki öz,EVİN,_Vİ_,CEVH,0,ulaşmak,-
+243,K1,10204,Bir şeyin içindeki öz,EVİN,_Vİ_,ESAS,0,"bir şeyin özünü oluşturan ana öge, yapı taşı, asliye / bir iş veya sözde doğru biçim","Temel, ana | Bir şeyin özünü oluşturan ana öğe, temel | Bir şeyin özünü oluşturan ana öge, temel"
+244,K1,10204,Bir şeyin içindeki öz,EVİN,_Vİ_,ÖZET,0,"bir yazı veya sözün anlamını daha kısa ve özlü biçimde veren yazı veya söz, hülasa, fezleke, ekspoze. / (akade","Hulâsa, fezleke | Hülasa | Tamamını okumak istemeyene hazırlanan kısa metin"
+245,K1,10212,Eski dilde mürettebat,TAİFE,_Aİ__,TAYFA,0,"(denizcilik) gemide bulunan, türlü işlerde çalıştırılan sefer işçileri. / Aynı işi yapan topluluk.","Bir adamın yanında bulunan yardakçılar, koşuntu | Gemide türlü işlerde çalıştırılan işçi | Gemide çalışan işçi"
+246,K1,10220,Zeka,ANLAK,A__A_,FİKİR,0,düşün / düşünce,-
+247,K1,10220,Zeka,ANLAK,A__A_,ZEKAA,0,-,-
+248,K1,10220,Zeka,ANLAK,A__A_,İDRAK,0,"anlama kabiliyeti / erişme, ulaşma",Anlama Yeteneği | Algıcılık | Algı
+249,K1,10221,Üflemeli bir çalgı,KAVAL,K_V__,NAYLA,0,-,-
+250,K1,10221,Üflemeli bir çalgı,KAVAL,K_V__,ZURNA,1,"Adıyaman ili Samsat ilçesine bağlı Bayırlı köyünün eski adı. / (müzik aletleri) Ağaçtan yapılan, iki karış boy",Keskin bir ses çıkaran ve çoğu zaman davulla veya dümbelekle birlikte çalınan nefesli çalgı. Üflemeli bir çalg
+251,K1,10233,Kosovanın başkenti,PRİSTİNA,PR__T___,PRİŞTİNE,1,"(şehirler, başkentler) Kosova'nın başkenti.","Kosova'nın Başkenti | Kosova'nın, eskiden Osmanlı toprağı olan başkenti"
+252,K1,10241,Harmanda ürün kalıntısı,AFARA,__AR_,KAVAL,0,"(müzik aletleri) Genellikle kamıştan yapılan, daha çok çobanların çaldığı, yumuşak sesli, üflemeli bir çalgı.",Çoban Çalgısı | Saçma atan av tüfeği | Çoban düdüğü
+253,K1,10241,Harmanda ürün kalıntısı,AFARA,__AR_,SAMAN,1,"(bitki anatomisi) ekinlerin harmanda dövülüp taneleri ayrıldıktan sonra kalan, hayvanlara yedirilen ufalanmış ",Ekin saplarının harmanda parçalanmışı | Çiçektozlarına karşı alerjiden ileri gelen nezle | Öğütülmüş ekin sapı
+254,K1,10241,Harmanda ürün kalıntısı,AFARA,__AR_,TARAŞ,1,"Tarla, bağ, bahçe gibi yerlerden toplanan üründen arta kalanlar","Harman yerinde ekin kalıntısı | Tarla, bağ, bahçe gibi yerlerden toplanan üründen artakalanlar | Tarla, bahçe,"
+255,K1,10241,Harmanda ürün kalıntısı,AFARA,__AR_,ÇAPAK,0,(mahalleler) İzmir ili Torbalı ilçesine bağlı bir mahalle. / (köyler) Tokat ili Zile ilçesine bağlı bir köy.,"Göz pınarında ve kirpiklerde birikerek pıhtılaşan veya kuruyan akıntı | Madenler dövülürken sıçrayan ince, ufa"
+256,K1,10247,Balıkesir ilçesi,MARMARA,M__MA__,BİGADİÇ,1,(ilçeler) Balıkesir'in bir ilçesi.,Balıkesir iline bağlı ilçelerden biri
+257,K1,10247,Balıkesir ilçesi,MARMARA,M__MA__,EDREMİT,1,(ilçeler) Balıkesir'in bir ilçesi / (ilçeler) Van ilinin bir ilçesi,Balıkesir’in bir ilçesi | Balıkesir'in bir ilçesi
+258,K1,10279,Afyon ilçesi,ŞUHUT,_UH__,DİNAR,1,(ilçeler) Afyonkarahisar ilinin bir ilçesi. / Yaklaşık olarak altın liranın dörtte biri değerinde olan eski bi,Afyonkarahisar’ın bir ilçesi | Kuveyt’in para birimi | Bahreyn para birimi
+259,K1,10282,"Eski dilde soluk, nefes",DEM,_E_,NEF,0,-,Kiliselerde ana kapıdan koroya değin uzanan bölüm | Kral sofralarında kullanılan ve yemeklerin zehirli olup ol
+260,K1,10291,Kendinden geçme,MEST,ME__,BAYI,0,-,-
+261,K1,10291,Kendinden geçme,MEST,ME__,GAŞY,1,-,"Bayılma, kendinden geçme | Bayılma | kendinden geçme"
+262,K1,10291,Kendinden geçme,MEST,ME__,VECD,1,-,"Sevgi veya heyecandan doğan coşkunluk, kendinden geçme"
+263,K1,10293,İzmir ilçesi,ALİAĞA,A____A,DİKİLİ,1,(ilçeler) İzmir ilinin bir ilçesi / (mahalleler) Erzurum ili Hınıs ilçesine bağlı bir mahalle.,İzmir'in bir ilçesi | İzmir’in bir ilçesi
+264,K1,10293,İzmir ilçesi,ALİAĞA,A____A,SELÇUK,1,(ilçeler) İzmir iline bağlı ilçelerden biri / (mahalleler) Tekirdağ ili Merkez ilçesine bağlı bir mahalle.,-
+265,K1,10295,Bağımsızlık,İSTİKLAL,İST_____,ASİMETRİ,0,"(matematik) herhangi bir simetri tipine sahip olmama durumu, bakışımsızlık",Bakışımsızlık | Bir eksenin iki yanında denklik olmaması
+266,K1,10295,Bağımsızlık,İSTİKLAL,İST_____,BAĞIMSIZ,0,"herhangi bir kuruluşa, partiye bağlı olmayan kimse / (politika) bağımsız milletvekili",-
+267,K1,10295,Bağımsızlık,İSTİKLAL,İST_____,EGEMENLİ,0,-,-
+268,K1,10301,Bir yola giren,SALİK,S__İ_,SAPIK,0,"Tavır ve davranışları normal olmayan veya geleneklerden, törelerden ayrılan, anormal kimse / anormal",Meczup
+269,K1,10301,Bir yola giren,SALİK,S__İ_,YOLCU,0,Yolculuğa çıkmış kimse. / Yolculuğa çıkmaya hazırlanan kimse.,-
+270,K1,10316,Herhangi bir şeyden etkilenme,İNFİAL,İ____L,ALINMA,0,alınmak işi,-
+271,K1,10316,Herhangi bir şeyden etkilenme,İNFİAL,İ____L,ETKİLİ,0,"etkisi olan, tesirli, müessir, patetik",-
+272,K1,10316,Herhangi bir şeyden etkilenme,İNFİAL,İ____L,YARDIM,0,"Kendi gücünü ve imkânlarını başka birinin iyiliği için kullanma; iane, muavenet. / Bir ülkeye veya birine bağı","İyilik | Bağış | Birine sağlanan maddi veya manevi destek, bağış"
+273,K1,10341,Gerçekliği kesinleşmiş,MUHAKKAK,_U_A_K__,FARAZİYE,0,"Gerçekliği deneyle kesinleşmemiş var sayılan fikir / hipotez, varsayım",Varsayım
+274,K1,10341,Gerçekliği kesinleşmiş,MUHAKKAK,_U_A_K__,MÜSELLEM,1,"İnkâr edilemeyen, karşı çıkılamayan, söz götürmez",Yeniçeri ocağının kurulmasından önce osmanlı ordusunda atlı asker
+275,K1,10341,Gerçekliği kesinleşmiş,MUHAKKAK,_U_A_K__,TAHKİKLİ,0,-,-
+276,K1,10342,Argoda peşin para,TİKO,__KO,AKÇE,0,"(tarih, nümismatik, para) küçük gümüş para, akça",Küçük gümüş para | Nakit | Osmanlı'da kullanılan gümüş para
+277,K1,10342,Argoda peşin para,TİKO,__KO,KAŞE,0,"damga, mühür / Belirlenmiş sürelerde çalışanlara ödenen ücret.","Mühür, damga | Bir tür yünlü kumaş | Damga, mühür"
+278,K1,10348,Bir tür ardıç ağacı,ANDIZ,A___Z,ŞAHİN,0,"soyadı, Şahin]] / (köyler) Bartın ili Merkez ilçesine bağlı bir köy.",Yırtıcı bir kuş | “... Çokbilir” (“İnsan” ve “Çepni Ezgileri” adlı albümlerin sanatçısı) | “Vural ...” (“Dilen
+279,K1,10376,"İnce, sık bir tür yün",KAŞMİR,__Ş_İ_,MERİNİ,0,-,-
+280,K1,10382,Tedbirli davranma,TEMKİN,__M_İ_,TEDBİR,0,hazırlık / önlem,-
+281,K1,10397,Çok iri bir hayvan,FİL,_İ_,DEV,0,masallarda anlatılan boyu çok uzun insana benzer yaratık / normal büyüklüğün üstünde olan insan veya hayvan,"Olağanüstü irilikte olan | Korkunç, çok iri ve olağanüstü güçlü masal yaratığı | Çok iri"
+282,K1,10421,"Değer, kıymet, itibar",KADİR,___İR,DEĞER,0,"Bir şeyin önemini belirlemeye yarayan soyut ölçü, bir şeyin değdiği karşılık; fehamet, kadir. kıymet. / (para)",-
+283,K1,10421,"Değer, kıymet, itibar",KADİR,___İR,KIYME,0,-,-
+284,K1,10421,"Değer, kıymet, itibar",KADİR,___İR,REVAÇ,0,geçerlik / sürüm,"Geçerli ve değerli olma, sürüm"
+285,K1,10430,Koleksiyon,DERLEM,__RL__,KOLEKS,0,-,-
+286,K1,10438,Eski dilde dördüncü,RABİA,___İA,SALİS,0,üçüncü,-
+287,K1,10444,"Güç, takat",TÜVAN,___AN,MECAL,1,"güç, takat, derman / mecal kalmamak",Takat
+288,K1,10477,Ötücü bir kuş,KANARYA,K__A__A,ÖTLEĞEN,1,"(ötleğengiller, kuşlar) ötleğengillerden, kızıla çalan sarı, boz renkli ötücü kuş, akgerdanlı ötleğen",Çalı bülbülü | Çalıbülbülü
+289,K1,10477,Ötücü bir kuş,KANARYA,K__A__A,İSPİNOZ,1,"(kuşlar) ispinozgiller familyasının Fringilla cinsinden kuş türlerinin ortak adı / (hayvan bilimi, kuşlar) isp","Güzel sesli bir kuş | Serçe iriliğinde ötücü bir kuş | Güzel sesli, çok renkli bir kuş"
+290,K1,10515,Eleştiri,TENKİT,__N__T,KRİTİK,1,eleştiri / nazik,"Tehlike, endişe veren durum | Eleştiri | Sanatta bir esere, sanatçıya yapılan eleştiri"
+291,K1,10518,Uçucu bir böcek,KELEBEK,__LE_E_,KARİNCA,0,-,-
+292,K1,10518,Uçucu bir böcek,KELEBEK,__LE_E_,ÇEKİRGE,1,"(düz kanatlılar, böcekler) düz kanatlılardan (Orthoptera), uzun olan arka bacaklarıyla uzağa sıçrayabilen, bir",Bursa kentinin ünlü kaplıcası
+293,K1,10545,Yanağın ağız boşluğu,AVURT,AV___,LOCAL,0,-,-
+294,K1,10552,Eski dilde tarak,ŞANE,Ş__E,MEŞT,0,-,Baş Tarama
+295,K1,10552,Eski dilde tarak,ŞANE,Ş__E,MÜŞT,0,-,-
+296,K1,10575,Avustralyanın başkenti,CANBERRA,C__B_R__,KANBERRA,1,-,-
+297,K1,10584,İzmir ilçesi,DİKİLİ,D____İ,SELÇUK,1,(ilçeler) İzmir iline bağlı ilçelerden biri / (mahalleler) Tekirdağ ili Merkez ilçesine bağlı bir mahalle.,-
+298,K1,10584,İzmir ilçesi,DİKİLİ,D____İ,ÖDEMİŞ,1,(ilçeler) İzmir ilinin bir ilçesi / (köyler) Çankırı ili Ilgaz ilçesine bağlı bir köy,İzmir’e bağlı bir ilçe | İzmir ilimizin bir ilçesi
+299,K1,10597,"Korkusuz,gözü pek",BIÇKIN,__Ç__N,YÜREKL,0,-,-
+300,K1,10624,"Asma, yukarı kaldırma",TALİK,___İK,ASMAK,0,bir şeyi aşağıya sarkacak biçimde bir yere iliştirip sarkıtmak / (idam) bir kimseyi boğazından ip geçirip sark,-
+301,K1,10624,"Asma, yukarı kaldırma",TALİK,___İK,İDRAK,0,"anlama kabiliyeti / erişme, ulaşma",Anlama Yeteneği | Algıcılık | Algı
+302,K1,10644,"Eski dilde kapı önü, eşik",ASİTAN,AS____,ASTANA,0,"(şehirler, başkentler) Kazakistan'ın başkenti.",Kazakistan’ın başkenti | Kazakistan'ın başkenti Nursultan'ın eski adı | Kazakistan'ın başkentinin eski adı
+303,K1,10644,"Eski dilde kapı önü, eşik",ASİTAN,AS____,ATABEĞ,0,-,-
+304,K1,10666,Kesici araç kabı,KİN,_İ_,KAP,0,"(kaplar) İçi gaz, sıvı veya katı herhangi bir maddeyi alabilen oyuk nesne. / kap kacak","Aşık kemiği | İçi gaz, sıvı veya katı herhangi bir maddeyi alabilen oyuk nesne | İçi oyuk nesne"
+305,K1,10667,Kararından dönmeme,SEBAT,SE___,KARAR,0,Bir iş veya sorun hakkında düşünülerek verilen kesin yargı / (hukuk) Herhangi bir durum için tartışılarak veri,Hava için değişmez olma | Bir iş ya da sorun hakkında düşünülerek verilen kesin yargı | Bir iş veya mesele hak
+306,K1,10667,Kararından dönmeme,SEBAT,SE___,RİCAT,0,Vazgeçme,"Çekilme, kaçma, geri çekilme | Gerileme, geri çekilme | Geri dönme"
+307,K1,10667,Kararından dönmeme,SEBAT,SE___,İSRAR,0,-,-
+308,K1,10668,Orta uç oyuncu,SANTRFOR,_A_T_F__,FORVETİM,0,-,-
+309,K1,10668,Orta uç oyuncu,SANTRFOR,_A_T_F__,ORTASAHA,0,"(futbol, spor) Futbol, hentbol vb. oyunlarda topun oynandığı sahanın orta bölümü.",-
+310,K1,10693,Çok zayıf,KADİT,__Dİ_,CILIZ,1,"güçsüz bir biçimde / çok zayıf ve güçsüz, eneze, nahif",-
+311,K1,10693,Çok zayıf,KADİT,__Dİ_,ZAYIF,0,"(eğitim) başarısızlığı gösteren not / enerjisi, etkisi, yoğunluğu az olan","(İnsan, hayvan için) Sıska, cılız, arık | Cılız"
+312,K1,10707,Bir et yemeği,SOTE,S_T_,PATE,1,-,"Bir tür et yemeği | Et, balık ya da sebzeden oluşan ve hamura sarılarak fırında pişirilen bir tür et yemeği. P"
+313,K1,10707,Bir et yemeği,SOTE,S_T_,TAVA,1,"(mutfak eşyaları, kaplar) Yağ kızdırma, yiyecek kızartma vb. işlere yarayan, uzun saplı yayvan kap / (yiyecekl",Borda iskelelerinin altında ve üstünde durulacak yer | Fide yetiştirmek için ayrılmış toprak bölümü | Fide yet
+314,K1,10713,Askeri bir birlik,TABUR,__BU_,MANGA,1,On kişilik asker birliği / Savaş gemilerinde deniz erlerinin yattığı koğuş,"Bir askeri birlik | Gemi personelinin oturduğu, yemek yediği ve yattığı güverte alt bölümleri | On kişilik ask"
+315,K1,10717,Argoda para cüzdanı,ÇARIK,Ç__I_,KÜLÜK,0,erkek adı,Anaç Tavuk | Anaç Tavuk bulmaca cevabı
+316,K1,10717,Argoda para cüzdanı,ÇARIK,Ç__I_,PULCU,0,Pul satan kimse,-
+317,K1,10717,Argoda para cüzdanı,ÇARIK,Ç__I_,ÇANTA,0,"(beldeler) İstanbul ili Silivri ilçesine bağlı bir belde. / (giyim) kösele meşin, kumaş gibi hafif gereçlerden",-
+318,K1,10720,Argoda vurgun,VOLİ,V_L_,KAZA,0,"İstem dışı veya ihmal, tedbirsizlik ve dikkatsizlik dolayısıyla bir kimsenin, bir nesnenin veya bir aracın zar","İlçe | İlçe, kaymakamlık | Çocukların başını traş edip, bazı yerlerinde kısım kısım saç bırakmak"
+319,K1,10720,Argoda vurgun,VOLİ,V_L_,OLTA,0,"(balıkçılık) Genellikle, bir olta takımının ava hazır bütünü. / (balıkçılık) Balık avlamada kullanılan, ucuna ",Bir balık tutma aracı | Bir balık avlama aracı
+320,K1,10720,Argoda vurgun,VOLİ,V_L_,TUFA,1,"(argo, suç) Özellikle geceleri yapılan silahlı hırsızlık, soygun. / (argo) Hırsızlık yoluyla elde edilen mal v",Argo'da silahla yapılan hırsızlık | Argo'da vurgun anlamında sözcük | Silahla yapılan hırsızlık
+321,K1,10726,Baharlı bir bitki,RADİKA,_A__K_,ANASON,1,"(maydanozgiller) Maydanozgillerden, kokulu tohumu hamur işlerinde ve rakı yapımında kullanılan bir bitki, .",Maydanozgillerden bir bitki | Kokulu tohumu hamur işlerinde ve rakıcılıkta kullanılan bir bitki | Maydanozgill
+322,K1,10726,Baharlı bir bitki,RADİKA,_A__K_,KAKULE,1,"(bitkiler) Zencefilgillerden, sıcak iklimlerde yetişen güzel kokulu bir bitki . / (baharatlar) Bu bitkinin bah",Hindistan’da kendiliğinden yetişen bir bitkinin tohumlarından elde edilen h | Hindistan’da kendiliğinden yetiş
+323,K1,10726,Baharlı bir bitki,RADİKA,_A__K_,NERGİS,0,"(bitki bilimi) Nergisgillerden, çiçekleri ayrı veya bir kök sap üzerinde şemsiye durumunda, açılmadan önce bir","Beyaz, sarı renkte soğanlı bir süs bitkisi | Şahle | Güzelin gözü"
+324,K1,10726,Baharlı bir bitki,RADİKA,_A__K_,REYHAN,1,(çiçekler) Fesleğen / kız adı,"Fesleğen | Fesleğen'de denilen, yaprakları güzel kokulu bir süs bitkisi | Fesleğen” de denilen güzel kokulu bi"
+325,K1,10726,Baharlı bir bitki,RADİKA,_A__K_,REZENE,1,"Maydanozgillerden, 1-1,5 m yüksekliğinde, sarı çiçekli, yaprakları iplik biçiminde parçalı hoş kokulu, baharlı","Gaz söktürücü bir bitki, hoş kokulu ve baharlı meyveleri anason gibi yemeklerde ve içkilerde tat verici olarak"
+326,K1,10730,Bir balık türü,KELER,KE___,KEFAL,1,"(balıklar) Kefalgillerden, orta büyüklükte, çok pullu, küt başlı, gümüş renginde, beyaz etli bir balık, .","Orta büyüklükte, çok pullu, küt başlı, gümüş renkte, beyaz etli bir balık | Çok parlak | Zoolojide, Mugil ceph"
+327,K1,10730,Bir balık türü,KELER,KE___,LEVRE,0,-,-
+328,K1,10730,Bir balık türü,KELER,KE___,LÜFER,1,"(balıklar) Eti ve karnı beyaz, sırtı koyu, hafif pullu, kemikli bir balık (Pomatomus saltatrix).",Sarıkanadın Büyüğü | Balık türleri | Sürüler halinde dolaşan bir deniz canlısı
+329,K1,10730,Bir balık türü,KELER,KE___,RİNGA,1,"(hamsigiller) Kemikli balıklardan, ılık denizlerde büyük sürüler hâlinde dolaşan ve tütsü ile kurutulmuşu sıkç",Sürü halinde dolaşan kemikli balık | Uskumru iriliğinde bir balık | Bir balık türü
+330,K1,10738,Voleybol,UÇANTOP,_ÇA___P,FİLENİN,0,-,-
+331,K1,10738,Voleybol,UÇANTOP,_ÇA___P,FİLETOP,0,-,-
+332,K1,10738,Voleybol,UÇANTOP,_ÇA___P,VOLEYBO,0,-,-
+333,K1,10747,Bir fal türü,TAROT,T___T,REMİL,1,(eskimiş) Kumda birtakım çizgiler çizerek fala bakma. / (eskimiş) Bu biçimde bakılan fal.,Kum falı | Bir fal türü.Özellikle kum falı
+334,K1,10774,Aydın ilçesi,ÇİNE,Çİ__,KARA,0,"(coğrafya, jeoloji) yeryüzünün denizle örtülü olmayan bölümü. / (renkler) En koyu renk.","Yeryüzünün denizle örtülü olmayan bölümü, toprak | En koyu renk, siyah | Ak karşıtı"
+335,K1,10774,Aydın ilçesi,ÇİNE,Çİ__,SÖKE,1,(ilçeler) Aydın'ın bir ilçesi.,Aydın’a bağlı bir ilçe | Aydın’ın bir ilçesi
+336,K1,10791,Halk dilinde merdiven,BASAK,B_S__,BASAM,0,-,-
+337,K1,10792,Eski dilde hastalık,MARAZ,_A__Z,İLLET,1,(patoloji) hastalık / (mecaz) hastalık derecesine varan alışkanlık,"Bozukluk, yanlışlık, hastalık, dert | Hastalık derecesine varan alışkanlık | Hastalık Örnek: Ben şarlatan deği"
+338,K1,10794,Venüs gezegeni,ÇOLPAN,__LP__,NAHİDE,1,kız adı,Venüs gezegeni
+339,K1,10794,Venüs gezegeni,ÇOLPAN,__LP__,VENÜSÜ,0,-,-
+340,K1,10794,Venüs gezegeni,ÇOLPAN,__LP__,ÇOBANY,0,-,-
+341,K1,10818,"Çirkin, kaba",SAKİL,S_K__,KABAK,0,"(kabakgiller, meyveler) kabakgillerden, sürüngen gövdeli, sarı çiçekli, birçok türü olan bir bitki (Cucurbita)",(Taşıt lâstikleri için) Tırtılları aşınarak yüzeyi düzleşmiş olan | Esrarkeşlerin kullandığı bir çeşit nargile
+342,K1,10818,"Çirkin, kaba",SAKİL,S_K__,ÇİPAR,1,"(halk ağzı) Çirkin. / (halk ağzı) Çopur, çiçek bozuğu.",-
+343,K1,10831,Bir tür mersin balığı türü,ŞİP,Ş__,HAS,0,özgü. / saf.,"Katışıksız, en iyi cinsten, saf | İyi nitelikleri kendinde toplamış olan (kişi) | Osmanlı toprak düzeninde yıl"
+344,K1,10831,Bir tür mersin balığı türü,ŞİP,Ş__,ÇİP,0,"(bilişim) Milimetrik yüzeyler üzerinde on binlerce devre elemanından oluşan, karmaşık elektronik devrelerin ye",-
+345,K1,10832,Köşk,KASIR,_AS__,KONAK,1,"(iskân) büyük ve gösterişli ev. / (kamu yönetimi) vali, kaymakam gibi önemli devlet görevlilerinin resmi konut",İzmir ilimizin ilçelerinden biri | Büyük ve gösterişli ev | Bir asalağın üzerinde yaşadığı ve enfekte ettiği b
+346,K1,10836,Kızıl tüylü bir kuş,TOY,_O_,ARA,0,"İki şeyi birbirinden ayıran uzaklık; çatlak, mesafe. / (zaman) İki olguyu, iki olayı birbirinden ayıran zaman;","Fasıla | Mesafe, uzaklık | Bir oyunda, bir filmde izleme sırasında dinlenmek üzere verilen kısa süre, antrakt"
+347,K1,10836,Kızıl tüylü bir kuş,TOY,_O_,KUŞ,0,"(kuşlar, yiyecekler) Yumurtlayan omurgalılardan, akciğerli, sıcakkanlı, vücudu tüylerle örtülü, gagalı, iki ay",-
+348,K1,10836,Kızıl tüylü bir kuş,TOY,_O_,SÜL,0,soyadı,-
+349,K1,10845,Eski dilde bülbül,ANDELİB,__DE_İ_,ANDELİP,1,-,-
+350,K1,10845,Eski dilde bülbül,ANDELİB,__DE_İ_,HEZARAN,0,-,Bambu saplarından yapılmış mobilya yapılan bambu türü | Bambu saplarından yapılmış
+351,K1,10854,Gaziantep ilçesi,İSLAHİYE,İS_A____,KARKAMIŞ,1,(ilçeler) Gaziantep ilinin bir ilçesi.,-
+352,K1,10854,Gaziantep ilçesi,İSLAHİYE,İS_A____,ŞAHİNBEY,1,(ilçeler) Gaziantep ilinin bir ilçesi / (köyler) Gaziantep ili Şahinbey ilçesine bağlı bir köy,-
+353,K1,10857,"Keza, defa, sefer",POSTA,PO___,KERRE,1,-,Bir Defa
+354,K1,10865,Efsanevi hekim,LOKMAN,___M_N,DOKTOR,0,"(eğitim, meslekler, akademik dereceler) bir fakülteyi veya bir yüksekokulu bitirdikten sonra belli bir bilim d","Tabip, hekim | Hekim | Tıp öğrenimi görerek diploma aldıktan sonra, hastalıklara tanı koyarak tedavi yetkisi o"
+355,K1,10894,Herkesçe tanınan,POPÜLER,__PÜ_E_,MALUMAT,0,"bilgi, bili",-
+356,K1,10899,Burdur ilçesi,TEFENNİ,TE____İ,AĞLASUN,1,(ilçeler) Burdur'un bir ilçesi.,-
+357,K1,10910,İngiliz para birimi,POUND,P__N_,PAUND,0,-,-
+358,K1,10910,İngiliz para birimi,POUND,P__N_,ŞİLİN,0,"Avusturya para birimi / Tanzanya, Kenya, Somali ve Uganda para birimi",Avusturya para birimi | Avusturya'nın para birimi | Tanzanya para birimi
+359,K1,10937,Mirasa konma,TEVARÜS,_E_A_Ü_,İNTİKAL,0,"bir yerden başka bir yere geçme, geçiş / anlama, kavrama","Anlama, kavrama, kavrayış | Geçme"
+360,K1,10941,Yerine koyma,TELAFİ,T___F_,YERİNE,0,(edebiyat) alegori / bir şeyin veya bir kimsenin yerini almak üzere,-
+361,K1,10954,"Argoda yüz, surat",FAÇA,F__A,SİMA,0,(anatomi) yüz,"Yüz, çehre, surat | Yüz, çehre | Sial tabakasının altında olan yoğun yer katmanı"
+362,K1,10954,"Argoda yüz, surat",FAÇA,F__A,YÜZÜ,0,-,-
+363,K1,10974,"Yiğit, kabadayı",KOSTAK,K____K,EFELİK,0,Efe olma durumu,-
+364,K1,10980,Halk dilinde klarnet,GIRNATA,G_R__T_,GIRTLAK,0,"(ses bilgisi, anatomi) Boynun ön soluk borusunun üst kısmında yer alan bir solunum ve ses organı, ümük, imik, ","Hançere | Ümük | Nefes borusunun üst kısmı, ümük"
+365,K1,10984,Yunanistan'da şehir,KAVALA,K___L_,KORİNT,1,(şehirler) Yunanistan'da bir şehir.,Yunan mimarisindeki üç biçimden biri
+366,K1,10984,Yunanistan'da şehir,KAVALA,K___L_,LARİSA,1,-,İzmir’in Menemen ilçesinde antik bir kent | İzmir'in menderes ilçesindeki antik bir kent
+367,K1,10984,Yunanistan'da şehir,KAVALA,K___L_,PATRAS,1,-,-
+368,K1,10995,Halk dilinde lodos,KABAYEL,K___YE_,KARAYEL,0,"(meteoroloji) Kuzeybatıdan esen, genellikle soğuk, bazen fırtına niteliğinde rüzgâr. / (halk ağzı) Kuzeyden gü","Keşişleme karşıtı rüzgar, sert kuzey rüzgarı | Keşişleme karşıtı rüzgar | Kuzeybatıdan esen, genellikle soğuk,"
+369,K1,10995,Halk dilinde lodos,KABAYEL,K___YE_,LODOSLU,0,"Lodosu olan, lodosa sahip veya lodosa maruz kalan",-
+370,K1,11004,Üzüntü,DERT,D_R_,ELEM,1,"(fizyoloji) acı, dert / (ruh bilimi) keder, üzüntü","Acı, üzüntü, keder | Acı, üzüntü, dert, keder | Üzüntü, keder"
+371,K1,11004,Üzüntü,DERT,D_R_,ESEF,1,"Üzüntü, kaygı, tasa","Acınma, yerinme | Acınma, yerime | Üzüntü"
+372,K1,11004,Üzüntü,DERT,D_R_,HÜZN,0,-,-
+373,K1,11021,Argoda görgüsüz kimse,KIRO,K__O,KABA,0,"Özensiz, gelişigüzel yapılmış, zevksiz olan,. / Taneleri iri.",Görgüsüz | Cübbe | Taneleri iri
+374,K1,11048,"Eski dilde gayri, başka",SİVA,_İV_,AYRI,0,"tek başına, yalnız / başka, başka türlü","Çalı ya da başak demetlerini toplamak, kaldırmak için yapılmış çatal ağaç"
+375,K1,11048,"Eski dilde gayri, başka",SİVA,_İV_,SAİR,1,"başka, öteki, diğer",-
+376,K1,11052,Bahadır,BATUR,__TU_,MİDRE,1,-,"Bahadır, Kahraman | Bahadır | kahraman"
+377,K1,11052,Bahadır,BATUR,__TU_,YİĞİT,1,"delikanlı, genç erkek / güçlü ve yürekli, alp, mert","Güçlü, Cesur | Alp | .... kirazcı, aşk tesadüfleri sever'in kerem'i"
+378,K1,11060,Sinop’un bir ilçesi,GERZE,__RZ_,BOYAB,0,-,-
+379,K1,11069,İstanbul ilçesi,ŞİLE,_İL_,EYÜP,1,erkek ismi / (ilçeler) İstanbul ilinin bir ilçesi,İstanbul ilçesi
+380,K1,11072,Bir tür küçük zurna,ARAKIYE,A_A__Y_,ZURNACI,0,"Adıyaman ili Besni ilçesine bağlı Akdere köyünün eski adı. / (meslekler, müzik) Zurna çalan kimse; zurnazen.",-
+381,K1,11102,Bir balık türü,ISKARMOZ,__K__MO_,AKLEVREK,1,"(hayvan bilimi, balıklar) Tatlı su levreği / balık",Tatlı su levreği
+382,K1,11102,Bir balık türü,ISKARMOZ,__K__MO_,KALKANLI,0,(köyler) Bingöl ili Yayladere ilçesine bağlı bir köy. / (köyler) Bitlis ili Hizan ilçesine bağlı bir köy.,-
+383,K1,11102,Bir balık türü,ISKARMOZ,__K__MO_,İSKORPİT,1,"(balıklar) İskorpitgillerden, iri başlı, yüzgeçlerinde yakıcı dikenleri bulunan, eti beğenilen bir balık, .","Yüzgeçlerinde zehirli dikenleri bulunan, eti beyaz ve lezzetli bir balık"
+384,K1,11103,Tahıl ölçeği,ŞİNİK,_İ__K,MEKİK,0,"(dokuma) el veya otomatik dokuma tezgâhılarında atkı veya argaç denilen ve enine olan iplikleri, uzunlamasına ",Balıkçıların ağ yapmak ve tamir etmek için kullandıkları bir alet | El veya otomatik dokuma tezgahlarında atkı
+385,K1,11114,Bir deri hastalığı,TEMRE,__MR_,EGZAM,0,-,-
+386,K1,11114,Bir deri hastalığı,TEMRE,__MR_,LİKEN,1,(likenler) bir mantarla bir su yosununun ortak yaşamasıyla ortaya çıkan bitkilerin genel adı / kaşındırıcı bir,Bir mantarla bir suyosununun ortak yaşamasıyla ortaya çıkan bitkilerin gene | Bir mantarla bir suyosununun ort
+387,K1,11114,Bir deri hastalığı,TEMRE,__MR_,SEDEF,1,"(mineraloji) midye ve istiridye gibi deniz hayvanlarının kabuğunda bulunan sedefçilikte kullanılan, pırıltılı,",Cilt hücrelerinde pul pul dökülmeler ve kırmızı plaklar şeklinde kendini gösteren bir hastalık | Midye ve isti
+388,K1,11118,Bir ilimiz,HAKKARİ,HA__A__,KARAMAN,1,(şehirler) Türkiye'nin İç Anadolu Bölgesi'nde yer alan illerinden biri. / erkek adı,"Bir koyun cinsi | Bir ilimiz | Civatalrı yerlerine yerleştirmek ve oturtmak için kullanılan, demirden bir çeşi"
+389,K1,11118,Bir ilimiz,HAKKARİ,HA__A__,KAYSERİ,1,(şehirler) Türkiye'nin İç Anadolu Bölgesi'nde yer alan illerinden biri.,Bir ilimiz
+390,K1,11118,Bir ilimiz,HAKKARİ,HA__A__,MALATYA,1,"(şehirler) Doğu Anadolu Bölgesi'nde yer alan, (2000 Genel Nüfus Sayımı sonuçlarına göre) Türkiye'nin 14. büyük",Bir ilimiz
+391,K1,11120,Bir tür kumaş,KAPİTONE,K__İT___,GABARDİN,1,(dokuma) sık dokunmuş bir tür ince yünlü veya pamuklu kumaş / gabardin kumaştan yapılmış,Dimi örgüyle dokunmuş ama çözgüsü veya atkısı normalden çok daha sık olan yünlü veya pamuklu kumaş | Sık dokun
+392,K1,11120,Bir tür kumaş,KAPİTONE,K__İT___,KETENLİK,0,(köyler) Bilecik ili Bozüyük ilçesine bağlı bir köy. / (köyler) Uşak ili Sivaslı ilçesine bağlı bir köy.,-
+393,K1,11120,Bir tür kumaş,KAPİTONE,K__İT___,SİLEZYEN,1,-,"Hem astar hem de şemsiye yapımında kullanılan yarı ipekli, yarı yünlü kumaş cinsi | Bir tür kumaş"
+394,K1,11144,Yöresel bir yemek,MANTI,_A__I,HAŞLA,0,-,-
+395,K1,11144,Yöresel bir yemek,MANTI,_A__I,MIKLA,1,(yiyecekler) bir yemek adı.,"Domates, yumurta ve soğanla yapılan bir çeşit yemek | Yağda pişirilmiş yumurta yemeği"
+396,K1,11144,Yöresel bir yemek,MANTI,_A__I,SIRON,1,-,-
+397,K1,11157,Eski dilde gevşeklik,NERMİ,_E_M_,FÜTUR,1,"bezginlik, umutsuzluk, usanç","Bezginlik | Bezeme, süsleme"
+398,K1,11165,Siirt ilçesi,KURTALAN,_URT____,BAYKANLI,0,-,-
+399,K1,11175,Bir sebze,BAMYA,__MY_,HAVUÇ,1,"(maydanozgiller, sebzeler) maydanozgillerden, koni biçimindeki etli kökü için sebze olarak yetiştirilen iki yı",-
+400,K1,11175,Bir sebze,BAMYA,__MY_,KABAK,1,"(kabakgiller, meyveler) kabakgillerden, sürüngen gövdeli, sarı çiçekli, birçok türü olan bir bitki (Cucurbita)",(Taşıt lâstikleri için) Tırtılları aşınarak yüzeyi düzleşmiş olan | Esrarkeşlerin kullandığı bir çeşit nargile
+401,K1,11175,Bir sebze,BAMYA,__MY_,SOĞAN,1,"(sebzeler, soğangiller) yemeklere tat vermek için yumrusu ve yeşil yaprakları kullanılan güzel kokulu bitki, s","İki yıllık yumrusu kokulu bir sebze | Çocuklara yön öğretilirken sol, bu sebzeyle anılır | Bu sebzeyi pembeleş"
+402,K1,11186,Halk dilinde katarakt,AKBASMA,__BAS__,KATARAK,0,-,-
+403,K1,11190,Konya ilçesi,AKÖREN,_K_R__,BOZKIR,1,(ilçeler) Konyanın bir ilçesi / (köyler) Çankırı ili Merkez ilçesine bağlı bir köy,-
+404,K1,11190,Konya ilçesi,AKÖREN,_K_R__,EREĞLİ,1,(ilçeler) Konya ilinin bir ilçesi. / (ilçeler) Zonguldak ilinin bir ilçesi.,-
+405,K1,11190,Konya ilçesi,AKÖREN,_K_R__,ÇELTİK,1,(ilçeler) Konyanın bir ilçesi / (köyler) Çanakkale ili Biga ilçesine bağlı bir köy,Kabuğu ayıklanmamış pirinç | Kabuklu pirinç | Konya'nın bir ilçesi
+406,K1,11194,Yazgıcı,FATALİST,_AT_L___,KADERİNE,0,-,-
+407,K1,11194,Yazgıcı,FATALİST,_AT_L___,MÜNECCİM,0,(astroloji) astrolog / müneccimbaşı,-
+408,K1,11208,Lüks daire,REZİDANS,__Zİ___S,APARTMAN,0,(iskân) Üç veya daha fazla konut birimi bulunan ikâmete ayrılmış çok katlı bina,Birkaç katlı ve her katında bir veya birkaç daire bulunan bina
+409,K1,11208,Lüks daire,REZİDANS,__Zİ___S,HERGİMAT,0,-,Dirgen
+410,K1,11212,Konak hizmetçisi,AYVAZ,_Y_A_,KAHYA,1,"(meslekler) Konak, çiftlik vb. yerlerde türlü işleri yapmakla görevli kimse / (meslekler) değnekçi.",Başkasının işine karışan kimse | Büyük konaklarda ev işlerini idare eden kimselerle san'at ve ticaret sahipler
+411,K1,11212,Konak hizmetçisi,AYVAZ,_Y_A_,KALFA,1,(mahalleler) Balıkesir ili Manyas ilçesine bağlı bir mahalle. / (köyler) Uşak ili Merkez ilçesine bağlı bir kö,Aşaması çırakla usta arasında bulunan zanaatçı | Çırak ile usta arasındaki mertebe | Eczacının yardımcısı
+412,K1,11219,Kütahya ilçesi,HİSARCIK,___A__IK,ASLANAPA,1,(ilçeler) Kütahya'nın bir ilçesi.,Kütahya ilçesi
+413,K1,11219,Kütahya ilçesi,HİSARCIK,___A__IK,PAZARLAR,1,(ilçeler) Kütahya'nın bir ilçesi.,Kütahya da bir ilçe | Kütahya'nın bir ilçesi | Kütahya ilçesi
+414,K1,11219,Kütahya ilçesi,HİSARCIK,___A__IK,TAVŞANLI,1,(ilçeler) Kütahya'nın bir ilçesi. / (köyler) Karaman ili Merkez ilçesine bağlı bir köy,-
+415,K1,11248,Yol sulama aracı,ARAZÖZ,__A__Z,SULAMA,0,sulamak işi / arklar veya savaklar yardımı ile su akıtarak herhangi bir toprak bölgesini kuraklıktan kurtarma,"Şeker, yağ ve hamurdan yapılan yemek | Kurak toprağı çeşitli düzeneklerle besleme | Tarlalara yapılan yapay ya"
+416,K1,11276,Şili plakası,RCH,__H,CHL,0,-,-
+417,K1,11301,Sembol,SİMGE,S___E,REMİZ,1,"(sembol adları) sembol, rumuz / mahlas","Simge, rumuz, sembol | Simge"
+418,K1,11302,Eski dilde cömertlik,SEMAHAT,S____AT,SEHAVET,1,-,-
+419,K1,11309,Seçkin,MÜMTAZ,____AZ,GÜZİDE,1,"Seçkin, seçilmiş, seçme / kız adı","Seçkin, seçilmiş, seçme | Benzerlerine kıyasla daha üstün, seçkin | Kurt Seyit ve Şura dizisinde Elçin Sangu'n"
+420,K1,11309,Seçkin,MÜMTAZ,____AZ,SEÇKİN,0,"erkek adı seçkin. / Benzerleri arasında niteliklerinin yüksekliğiyle göze çarpan, üstün, mümtaz, güzide, muten","Seçilmiş Olan | Üstün, mümtaz, güzide | Benzerleri arasında daha nitelikli, üstün"
+421,K1,11311,Pusudaki avcı,ÖNEZE,Ö_E__,KAMİN,1,-,-
+422,K1,11311,Pusudaki avcı,ÖNEZE,Ö_E__,ŞAHİN,0,"soyadı, Şahin]] / (köyler) Bartın ili Merkez ilçesine bağlı bir köy.",Yırtıcı bir kuş | “... Çokbilir” (“İnsan” ve “Çepni Ezgileri” adlı albümlerin sanatçısı) | “Vural ...” (“Dilen
+423,K2,8444,Bir cins börülce,MAŞ,M__,MİN,0,(diller) Çin'in bazı bölgelerinde takrîben 70 milyon insanın konuştuğu Çin dili.,"Erkek bereket tanrısı | Erkekliği güçlü, çok eski bir Mısır tanrısı | Erkeklik ve üreme tanrısı"
+424,K2,8447,Bir mantık oyunu,DAMA,__MA,LAMA,0,"dilmek, kazımak, kesmek, tıraş etmek için kullanılan bir aletin madenî kısmı / (devegiller) geviş getirenlerde","Amerikan devesi | Güney Amerika’ya özgü bir hayvan | Güney Amerika’nın dağlık bölgelerinde yaşayan, yük taşıma"
+425,K2,8456,Güreşte bir oyun,ELENSE,E_E___,ELENME,0,Elenmek işi. / (spor) Yenilen oyuncu veya takımın yarışmalardan çıkması.,-
+426,K2,8470,Bir süs bitkisi,NERGİS,N___İ_,NERGİZ,1,kız adı,Sarı ya da beyaz çiçekler açan bir süs bitkisi
+427,K2,8510,Yivaçar,PAFTA,__FT_,SİFTA,0,-,-
+428,K2,8539,Eski dilde giysi,RUBA,_U_A,ÇUHA,0,"(kumaş) tüysüz, ince, sık dokunmuş yün kumaş / çuha çiçeği.",Mora Yarımadası’nın güneyinde bulunan ve günümüzde Yunanistan sınırları içe | Sık dokunmuş yünlü bir kumaş tür
+429,K2,8541,Halk dilinde yumruk,SUMSUK,S__S__,SÜKSÜN,0,"(beldeler) Kayseri ili İncesu ilçesine bağlı bir belde. / (halk ağzı, anatomi) Ense ile başın birleştiği çukur",Çene
+430,K2,8593,Bir kalenin teslimi,VERE,__RE,SURE,0,(İslam) Kur'an'ın yüz on dört bölümünden her biri.,-
+431,K2,8651,"Mal, mallar",EMTİA,_M__A,EMTEA,0,-,-
+432,K2,8681,Halk dilinde ilmek,DİN,__N,İLN,0,-,-
+433,K2,8705,Belarus plakası,BL,_L,IL,0,-,İsrail'in plaka işareti | Ayakkabı bağlarının ayağı rahatsız etmemesini sağlayan ve bağ altına rastlayan saya 
+434,K2,8741,Hoşgörü,MÜSAMAHA,_ÜS__A__,TÜSAMAHA,0,-,-
+435,K2,8744,"Eski dilde rüzgar, esinti",RİH,R__,RÜZ,0,-,-
+436,K2,8765,Bir cins güvercin,PAL,__L,BAL,0,(arıcılık) Bal arılarının bitki ve çiçeklerden topladıkları bal özünden yapıp kovanlarındaki petek gözlerine d,Tatlı bir besin maddesi | Bir gıda maddesi | Tatlı bir gıda maddesi
+437,K2,8765,Bir cins güvercin,PAL,__L,GÜL,0,"(gülgiller) Gülgillerin örnek bitkisi, . / (çiçekler) Bu bitkinin katmerli, genellikle kokulu olan çiçeği.",Botanikte (Rosa) olarak tanımlanan bir süs bitkisi ve aynı adı taşıyan çiçeği | Özellikle gotik üslupta yapılm
+438,K2,8765,Bir cins güvercin,PAL,__L,KEL,0,saçsız olan kimse / saçsız olan yer,Saçı olmayan | Saçı dökülmüş olan | Saçsız
+439,K2,8813,Eski dilde belediye,URAY,U__Y,UMRY,0,-,-
+440,K2,8818,Bir izolasyon malzemesi,SİLİKON,SİL____,SİLİSLİ,0,Yapısında veya birleşiminde silis bulunan,-
+441,K2,8842,Bir ruh hastalığı,PARANOYA,___AN__A,PARANOİA,0,-,-
+442,K2,8909,Hukuk,TÜZE,TÜ__,TÜRE,1,(hukuk) adalet / kız adı,"Hak ve hukuka uygunluk,adalet | Yasal hakların herkes tarafından kullanılması"
+443,K2,8950,Türk müziğinde bir oyun havası,SİRTO,_İ_T_,SİMTE,0,-,-
+444,K2,9179,Ağzı geniş su kabı,KANATA,KA____,KALYON,0,Adıyaman ili Kahta ilçesine bağlı Güzelçay köyünün eski adı. / (deniz taşıtları) İngilizler tarafından 16. yüz,"Eskiden kullanılan, yelkenle ve kürekle yol alan en büyük savaş gemisi | Yelken veya kürekle giden en büyük sa"
+445,K2,9179,Ağzı geniş su kabı,KANATA,KA____,KAZANI,0,-,-
+446,K2,9182,Zevk düşkünü,HARABATİ,_AR__A__,KARAMAŞA,0,"Zayıf, esmer, ufak tefek kadın",-
+447,K2,9218,Eski dilde öğrenci,ŞAKİRT,Ş__İ__,ŞAKİRD,1,-,Sarayın harem dairesine yeni alınan cariyelere verilen ad | Talebe | çırak
+448,K2,9226,"Mamur, şen",ABADAN,__AD__,ALADAĞ,0,(ilçeler) Adana'nın ilçesi / (köyler) Çanakkale ili Ezine ilçesine bağlı köy,-
+449,K2,9234,Bir tür baykuş,KUKUMAV,KU____V,KUKULAV,0,-,-
+450,K2,9237,Argoda gizli yer,SOTA,_O_A,KOLA,0,"(giyim, kimya) gömlek, örtü vb. şeyleri kolalamakta kullanılan özel nişasta. / (kâğıt) kâğıt veya bez yapıştır",Çekirdekleri kahveden daha uyarıcı olan bir bitki | Kağıt veya bez yapıştırmakta kullanılan kaynatılmış nişast
+451,K2,9237,Argoda gizli yer,SOTA,_O_A,KOVA,0,(gök bilimi) Güneşin 21 Ocak - 18 Şubat tarihleri arasında gökyüzünde aldığı pozisyon. / (gök bilimi) Bu tarih,"Bir burç | Bataklıklarda yetişen bir çeşit saz, hasır otu | Üstten kulplu su kabı"
+452,K2,9271,Lanetleme,TELİN,T___N,TALİN,0,-,-
+453,K2,9271,Lanetleme,TELİN,T___N,TELAN,0,-,-
+454,K2,9287,Ortadoğuda göl,URMİYE,__Mİ__,HAMİDİ,0,-,-
+455,K2,9374,Fransada bir kent,LYON,L__N,LAİN,0,"Lanetlenmiş, melun","Melun, lanetlenmiş | Lanetlenmiş | Lanetli"
+456,K2,9388,Ulus,MİLLET,___LE_,DEVLET,0,"(hukuk, politika, toplum) toprak bütünlüğüne bağlı olarak siyasî bakımdan örgütlenmiş millet veya milletler to",Bütün Ulus
+457,K2,9418,Argoda şapşal,İBİŞ,İ_İ_,İBİK,0,"(köyler) Çorum ili İskilip ilçesine bağlı bir köy. / (anatomi) Horoz, hindi vb.nin tepesinde bulunan kırmızı d","Horoz, hindi vb.nin tepesinde bulunan kırmızı deri uzantısı | Çaydanlık,demlik,ibrik gibi kapların içi delik u"
+458,K2,9418,Argoda şapşal,İBİŞ,İ_İ_,İÇİN,0,"Amacıyla, maksadıyla. / Neden ve sonuç belirten bir söz.",-
+459,K2,9496,Eski dilde vazife,RATİBE,_A_İ__,FARİZA,0,"(din) Tanrı buyruğu / (din) İslami açıdan yapılması zorunlu olan şey, farz olan şey",Şeriata uygun bir biçimde mirasçılara düşen pay | Tanrı buyruğu
+460,K2,9496,Eski dilde vazife,RATİBE,_A_İ__,LAHİKA,0,-,"Eski dilde ek | Dilekçe eki | Ek, ilave"
+461,K2,9496,Eski dilde vazife,RATİBE,_A_İ__,VAZİFE,0,"görev / günlük ücret, yevmiye","Görev | İnsanın yerine getirmesi gereken görev | Görev, yapılacak iş anlamındaki söz"
+462,K2,9515,Döneç,ROTOR,___OR,TAVOR,0,-,-
+463,K2,9527,İleri gelenler,ERKAN,E___N,ELHAN,0,"(köyler) Afyonkarahisar ili Emirdağ ilçesine bağlı bir köy. / Nağmeler, sesler, ezgiler.","Ezgiler, Nağmeler | Lâhnlar | nağmeler"
+464,K2,9548,Bingöl ilçesi,KİĞI,K__I,KARI,0,"(aile, kadın) Bir erkeğin evlenmiş olduğu kadın. / (kaba konuşma) kadın",-
+465,K2,9558,Sanal,FARAZİ,_A_A__,HAYALİ,1,"Gerçekte var olmayan, gerçek olmayan; fantastik, ütopik / (meslekler) karagözcü",-
+466,K2,9565,Irmak yük teknesi,LİMBO,L__B_,LAMBA,0,(ışık kaynakları) Petrol gibi yanıcı bir madde yakarak veya elektrik akımıyla içindeki teller akkor durumuna g,"Kapı, pencere ya da kapak kenarlarına açılan dik açılı girinti | Kapı, pencere ya da kapak kenarlarına açılan,"
+467,K2,9565,Irmak yük teknesi,LİMBO,L__B_,LİMBA,0,-,Afrika’da yetişen ve odunu marangozlukta kullanılan bir ağaç
+468,K2,9567,"Koruyan, saklayan",TAKİ,T__İ,TUTİ,0,-,Bir papağan türü | Eski dilde papağan | Papağan türleri
+469,K2,9579,Büyü,EFSUN,_FS__,AFSUN,1,(mitoloji) büyü,-
+470,K2,9613,Çok parlak,BER,__R,GÜR,0,"bol ve güçlü olarak çıkan veya fışkıran / bol, verimli, feyyaz",Bol ve güçlü olarak çıkan ya da fışkıran
+471,K2,9613,Çok parlak,BER,__R,NUR,0,"ışık / (din, mitoloji) İlahi bir güç tarafından gönderildiğine inanılan parlaklık.","“... Fettahoğlu” (Aktris) | Işık, ziya | Aydınlık, ışık, parıltı, ziya"
+472,K2,9613,Çok parlak,BER,__R,PAR,0,-,Bozulmaya başlayan sulu yiyeceklerin üzerinde oluşan köpük | Bozulmaya başlamış sıvı yiyeceklerin üzerinde olu
+473,K2,9613,Çok parlak,BER,__R,UBR,0,-,Sedir ağacından su kenarlarında biten ağaç | Çok | Su kenarlarında biten ağaç
+474,K2,9673,Halk dilinde ceylan,CEREN,___EN,YAVEN,0,-,-
+475,K2,9679,Bir çocuk oyunu,SEKSEK,_E__E_,SERSEK,0,-,Kaydırak da denilen bir çocuk oyunu
+476,K2,9704,Avrupada nehir,TUNA,_UN_,DUNA,0,-,-
+477,K2,9722,"Haykıran, çağıran",NADİ,N__İ,NARİ,0,-,Bakırcı Çekici | Bakırcıların kullandığı bir araç | Nariyye
+478,K2,9738,"Takım, çeşit",MAKULE,_A__L_,KAFİLE,0,Birlikte hareket eden topluluk. / Aynı yöne giden taşıt veya yolcu topluluğu; konvoy,"Birlikte yolculuk eden topluluk | Aynı yöne giden taşıt veya yolcu topluluğu, konvoy | Birlikte kullanıldığı t"
+479,K2,9758,"Asalak bir böcek, kehle",BİT,__T,KUT,0,"(Eski Türkler, tarih) Eski Türklerde tanrı tarafından hanlara verildiğine inanılan yönetme yetkisi sayesinde d",Boynuzu olmayan keçi
+480,K2,9782,Bir kümes hayvanı,HİNDİ,_İN__,ÇİNTE,0,serçe kuşu / köylü erkek ve kadınların giydikleri gömlek,İspinozu andıran küçük bir kuş türü | Kiraz kuşu da denilen bir kuş | Kiraz kuşu da denilen bir kuş İspinozu A
+481,K2,9803,Aksaray ilçesi,AĞAÇÖREN,_Ğ__Ö__N,EĞRİÖZÜN,0,-,-
+482,K2,9844,"Karı, eş",AVRAT,_V__T,AVRET,0,(üreme organları) edep yeri,"Ut yeri, mahrem yer"
+483,K2,9844,"Karı, eş",AVRAT,_V__T,EVLAT,0,"(primatlar, aile) kişinin oğlu veya kızı, çocuk / soy, döl","Bir kimsenin oğlu veya kızı, çocuk | Bir kimsenin çocuğu"
+484,K2,9879,"Bıkma, usanma",GINA,GI__,GIPT,0,-,-
+485,K2,9941,Eski dilde merhametli,RAİF,_Aİ_,RAİK,0,-,-
+486,K2,9941,Eski dilde merhametli,RAİF,_Aİ_,RAİM,0,-,-
+487,K2,9951,Küçük,MASARA,__S__A,KISACA,0,"kısa olarak, özetle, hülasa, hülasaten / oldukça kısa, biraz kısa",-
+488,K2,9979,Bir soyluluk unvanı,DÜK,_Ü_,KÜL,0,(kimyasal süreçler) Yanan şeylerden artakalan toz madde. / (eskimiş) bütün.,Yanan şeylerden artakalan toz madde | Yanan şeylerden arta kalan toz madde | Yanan şeyden kalan
+489,K2,9984,Kötü bir durumdan kurtuluş,ONUM,O_U_,OKUL,0,"(eğitim, binalar) Her türlü eğitim ve öğretimin toplu olarak yapıldığı yer. / Bu eğitim ve öğretim yerindeki ö",Mektep | Her türlü eğitim ve öğretimin toplu olarak yapıldığı yer | Mektep kelimesinin eş anlamlısı
+490,K2,9984,Kötü bir durumdan kurtuluş,ONUM,O_U_,ONUR,0,İnsanın kendine karşı duyduğu saygı. / şeref.,"Şeref, haysiyet | Haysiyet | “Ünlü” soyadlı ünlü yönetmenimizin adı"
+491,K2,10204,Bir şeyin içindeki öz,EVİN,_Vİ_,EVİÇ,0,Alaturka müzikte bir bileşik makam,Alaturka müzikte bir bileşik makam
+492,K2,10212,Eski dilde mürettebat,TAİFE,_Aİ__,TAİFA,0,-,-
+493,K2,10220,Zeka,ANLAK,A__A_,AKLAK,0,-,-
+494,K2,10220,Zeka,ANLAK,A__A_,AKRAN,0,"(toplum bilimi) yaş, meslek, toplumsal durum vb. bakımından birbirine eşit olanlardan her biri, boydaş, taydaş","Yaşıt | Yaşça denk olan, yaşıt | Yaşça yakın, boydaş, yaşıt"
+495,K2,10233,Kosovanın başkenti,PRİSTİNA,PR__T___,PRİŞTİNE,1,"(şehirler, başkentler) Kosova'nın başkenti.","Kosova'nın Başkenti | Kosova'nın, eskiden Osmanlı toprağı olan başkenti"
+496,K2,10291,Kendinden geçme,MEST,ME__,MEYZ,0,-,Bir yerden bir yere geçmek
+497,K2,10295,Bağımsızlık,İSTİKLAL,İST_____,İSTİHALE,0,"(eskimiş) Biçim değiştirme. / (eskimiş, biyoloji) başkalaşma.","Başkalaşma | Biçim değiştirme | Canlının biçim değiştirmesi, metamorfoz"
+498,K2,10301,Bir yola giren,SALİK,S__İ_,SAPİK,0,-,-
+499,K2,10316,Herhangi bir şeyden etkilenme,İNFİAL,İ____L,İŞTİAL,0,"tutuşma, parlama, alevlenme","Tutuşma, parlama, alevlenme"
+500,K2,10341,Gerçekliği kesinleşmiş,MUHAKKAK,_U_A_K__,MUVAKKAT,0,"geçici, mahdut müddetli","Eğreti | Geçici | Eski dilde, kalıcı bir niteliği olmayan, geçici"
+501,K2,10342,Argoda peşin para,TİKO,__KO,KAKO,0,-,-
+502,K2,10342,Argoda peşin para,TİKO,__KO,PEKO,0,-,-
+503,K2,10376,"İnce, sık bir tür yün",KAŞMİR,__Ş_İ_,KEŞMİR,0,-,"Asya'da tarihi bölge | Hindistan yarımadasının kuzeybatı kesiminde, üzerinde Hindistan ve Pakistan | Adı bir k"
+504,K2,10444,"Güç, takat",TÜVAN,___AN,YAMAN,0,"güç, etki veya beceri bakımından alışılmışın üzerinde olan (kişi) / kötü, korkulan (kişi)","Argoda çok hoşa giden | Çok hoşa giden | Can ...., Erkenci Kuş, Bay Yanlış dizilerinde oynadı"
+505,K2,10624,"Asma, yukarı kaldırma",TALİK,___İK,ASKİK,0,-,-
+506,K2,10644,"Eski dilde kapı önü, eşik",ASİTAN,AS____,ASTANA,0,"(şehirler, başkentler) Kazakistan'ın başkenti.",Kazakistan’ın başkenti | Kazakistan'ın başkenti Nursultan'ın eski adı | Kazakistan'ın başkentinin eski adı
+507,K2,10668,Orta uç oyuncu,SANTRFOR,_A_T_F__,SAĞTEFER,0,-,-
+508,K2,10693,Çok zayıf,KADİT,__Dİ_,CADİD,0,-,-
+509,K2,10717,Argoda para cüzdanı,ÇARIK,Ç__I_,ÇAPIC,0,-,-
+510,K2,10717,Argoda para cüzdanı,ÇARIK,Ç__I_,ÇITIK,0,-,-
+511,K2,10720,Argoda vurgun,VOLİ,V_L_,VOLA,0,-,-
+512,K2,10720,Argoda vurgun,VOLİ,V_L_,VOLE,0,"Havadan gelen topa, futbolda sıçrayarak ayağın üstüyle, teniste raket ile vurma / ""Nefis bir vole Hacettepe ka","Futbolda top yere değmeden yapılan vuruş | Havadan gelen topa, sıçrayıp ayağın üstüyle vurma | Futbolda topun "
+513,K2,10730,Bir balık türü,KELER,KE___,KEFAL,1,"(balıklar) Kefalgillerden, orta büyüklükte, çok pullu, küt başlı, gümüş renginde, beyaz etli bir balık, .","Orta büyüklükte, çok pullu, küt başlı, gümüş renkte, beyaz etli bir balık | Çok parlak | Zoolojide, Mugil ceph"
+514,K2,10791,Halk dilinde merdiven,BASAK,B_S__,BASAN,0,-,Ölü gömüldükten sonra yenilen yemek
+515,K2,10792,Eski dilde hastalık,MARAZ,_A__Z,HALAZ,0,-,-
+516,K2,10794,Venüs gezegeni,ÇOLPAN,__LP__,YELPİK,0,(halk ağzı) Nefes darlığı,"Balgamlı öksürükle ortaya çıkan süreğen göğüs hastalığı, nefes darlığı | Nefes darlığı"
+517,K2,10818,"Çirkin, kaba",SAKİL,S_K__,SAKAT,0,"vücudunda hasta veya eksik bir yanı olan, engelli, özürlü / bozuk veya eksik","Bir ya da birden çok organını kullanamaz durumda olan kimse , özürlü, engelli | Kabuk bağlamış yara | Eksik"
+518,K2,10831,Bir tür mersin balığı türü,ŞİP,Ş__,ŞAN,0,"gösteriş, gösterişlilik / nam, san, şöhret, ün",İnsan gırtlağından makamla çıkan ve perde ayrımlarıyla çeşitli duyumlar uyandıran ses dizisi | İnsan sesiyle e
+519,K2,10836,Kızıl tüylü bir kuş,TOY,_O_,KOP,0,-,"Dağlarda büyük kayaların içindeki boşluk, doğal mağara | Bayburt'ta bir dağ | Doğu Anadolu’da bir dağ ve geçit"
+520,K2,10836,Kızıl tüylü bir kuş,TOY,_O_,KOR,0,tamamen yanarak ateş durumuna gelmiş odun ya da kömür / (mecaz) büyük acı,İşçi haklarını koruma komitesi | İyice yanmış odun kömür parçası | Ateş
+521,K2,10845,Eski dilde bülbül,ANDELİB,__DE_İ_,ANDELİP,1,-,-
+522,K2,10857,"Keza, defa, sefer",POSTA,PO___,POFUR,0,-,-
+523,K2,10857,"Keza, defa, sefer",POSTA,PO___,POYRA,0,(köyler) Bilecik ili Bozüyük ilçesine bağlı bir köy. / (otomotiv) Tekerleğin ortasındaki parmakların ve dingil,"At arabalarına, develerin kuyruğuna, davar ya da köpeklerin boynuna takılan | Tekerleğin ortasında, prmakların"
+524,K2,10910,İngiliz para birimi,POUND,P__N_,PENNY,1,-,-
+525,K2,10932,Bir haber ajansı,AA,A_,AP,1,(politika) Adalet Partisi / Avrupa Parlamentosu,Bir basın ajansı | ABD Haber ajansı
+526,K2,10941,Yerine koyma,TELAFİ,T___F_,TELEFİ,0,-,-
+527,K2,10954,"Argoda yüz, surat",FAÇA,F__A,FAKA,0,"fakirlik, yoksulluk, ihtiyar",“... basmak” (Deyim) | Yoksulluk (Eski dil)
+528,K2,10954,"Argoda yüz, surat",FAÇA,F__A,FİNA,0,-,Uluslararası Amatör yüzücüler Birliği
+529,K2,10974,"Yiğit, kabadayı",KOSTAK,K____K,KALTAK,0,"(binicilik) Üzeri meşin, halı vb. şeylerle kaplanmamış olan eyerin tahta bölümü. / Kuskunsuz eyer.","Üzeri meşin, halı gibi şeylerle kaplanmamış olan eyerin bölümü | Üzeri meşin, halı vb. şeylerle kaplanmamış ol"
+530,K2,10984,Yunanistan'da şehir,KAVALA,K___L_,KERALA,0,-,Hindistan'da bir eyalet
+531,K2,10995,Halk dilinde lodos,KABAYEL,K___YE_,KARAYEL,0,"(meteoroloji) Kuzeybatıdan esen, genellikle soğuk, bazen fırtına niteliğinde rüzgâr. / (halk ağzı) Kuzeyden gü","Keşişleme karşıtı rüzgar, sert kuzey rüzgarı | Keşişleme karşıtı rüzgar | Kuzeybatıdan esen, genellikle soğuk,"
+532,K2,11021,Argoda görgüsüz kimse,KIRO,K__O,KAVO,0,-,-
+533,K2,11021,Argoda görgüsüz kimse,KIRO,K__O,KEKO,1,(argo) aptal. / (argo) Kent yaşamına alışamamış kişi.,-
+534,K2,11069,İstanbul ilçesi,ŞİLE,_İL_,FİLE,0,"yün, pamuk vb ipliklerden düğümlerle oluşmuş ağ / (ticaret) alışverişte öteberi taşımak için kullanılan, ilmek","Alışverişte kullanılan ilmeklerden oluşmuş ağ torba | Bilgisayar tarafından bir bütün olarak kabul edilen, bir"
+535,K2,11072,Bir tür küçük zurna,ARAKIYE,A_A__Y_,ABANAYI,0,-,-
+536,K2,11072,Bir tür küçük zurna,ARAKIYE,A_A__Y_,ARAZAYI,0,-,-
+537,K2,11072,Bir tür küçük zurna,ARAKIYE,A_A__Y_,AĞAÇAYI,0,-,-
+538,K2,11102,Bir balık türü,ISKARMOZ,__K__MO_,LİKYAMOZ,0,-,-
+539,K2,11103,Tahıl ölçeği,ŞİNİK,_İ__K,KİLİK,0,-,-
+540,K2,11157,Eski dilde gevşeklik,NERMİ,_E_M_,REHME,0,-,-
+541,K2,11302,Eski dilde cömertlik,SEMAHAT,S____AT,SAHAVAT,0,-,-
+542,K1,8384,"Tarz, stil",ÜSLUP,ÜS___,USLUP,0,-,-
+543,K1,8436,Ressamın eseri,TABLO,_A__O,TUVAL,1,"Ressamların kullandığı gerdirilmiş keten, kenevir veya pamuklu kaba kumaş üzerine yapılan resim / Yağlı boya resim yapmaya yarayan bez veya bu bez üzerine yapılmış tablo","Yağlıboya resim yapılan bez | Ressamların kullandığı gerdirilmiş keten, kenevir veya pamuklu kaba kumaş ü | Yağlı boya resim yapmaya yarayan bez ve bu bez üzerine yapılmış tablo | Yağlıboya resim yapm"
+544,K1,8456,Güreşte bir oyun,ELENSE,E_E___,TIRPAN,1,"(tarım, aletler) uzun bir sapın ucuna tutturulan, ot, ekin vb. biçmeye yarayan, hafifçe kıvrık, uzun çelik bıçak, kerenti, kosa, tırfan / (spor) güreşte devirmek amacıyla rakibin ayak bileklerine hızl",-
+545,K1,8468,Patlayıcı madde,BARUT,B__U_,MAYIN,0,"(silahlar) Toprak altına, üstüne veya suyun içine yerleştirilen, doğrudan doğruya çarpma veya basınç etkisiyle patlayarak zarara yol açan patlayıcı madde.",-
+546,K1,8561,Sevgili,CANAN,__N_N,HABİP,1,sevgili / erkek adı,-
+547,K1,8671,Bir kedi cinsi,TEKİR,T__İ_,VAŞAK,0,"(kedigiller) kedigillerden, kulakları sivri, dişleri ve tırnakları keskin, kürkünden yararlanılan çok yırtıcı hayvan","Kedigillerden, kürkünden yararlanılan çok yırtıcı hayvan | Derisinden kürk yapılan bir hayvan ve bunun postu | Kedigillerden kulakları sivri, yırtıcı bir hayvan | Sivri kulaklı, orta büyüklükte, vahşi"
+548,K1,8673,Eskiden lise düzeyinde okul,İDADİ,__A_İ,İDADI,0,-,-
+549,K1,8907,Asalak,EKTİ,_K_İ,ASAL,0,"esasla ilgili, asıl ve temel olanla ilgili, esasi","Başlıca, temel niteliğinde olan, esasi | Esasî | Esasla ilgili, asıl ve temel olanla ilgili, esasi | Esasi | Başlıca, esasi | Esasla ilgili, esasi | Bağırsak | Başlıca üyesi Fransız yazar Jules Romain"
+550,K1,8909,Hukuk,TÜZE,TÜ__,DAVA,0,"(hukuk) Korunmanın bir hüküm ile sağlanması için yargı organlarına yapılan başvuru / (hukuk) Yargı organınca hükme bağlanması gereken konu. / Duruşma / İddia / ""Erkekler, davalarını hanımlar kadar har",Çözümlenmesi gerekli olan konu | Ülkü
+551,K1,8926,Üflemeli bir çalgı,FAGOT,_AG__,KORNA,1,"(otomotiv, ses) Motorlu taşıtlarda, bisikletlerde sesle işaret vermek için kullanılan ve içinden hava geçirilerek çalınan boru.",Klakson | Üflemeli bir çalgı | Uyaraç | Klakson; Arabaların uyarı zili | Hastanelere yakın sokaklarda çalınması uygun olmayan ses
+552,K1,8934,Eski dilde giysi,LİBAS,Lİ___,ESVAP,1,"(eskimiş, giyim) giysi",Giysi
+553,K1,8934,Eski dilde giysi,LİBAS,Lİ___,LIBAS,0,-,-
+554,K1,8950,Türk müziğinde bir oyun havası,SİRTO,_İ_T_,LONGA,1,Türk müziğinde yörük özellik taşıyan oyun havası,Türk müziğinde ilk örnekleri 19. yüzyıl sonlarında görülen saz eseri türü | Türk müziğinde yörük özellik taşıyan oyun havası
+555,K1,8953,Ortadoğuda yarımada,SİNA,S__A,IRAN,0,-,"Mıh, çivi | Fars memleketi | Süngü | Komşu bir ülke | Ortadoğu'da bir ülke | Komşu bir devlet | Başkenti Tahran olan ülke | Bu ülkenin başkenti Tahran'dır | Gürbulak sınır kapısının diğer tarafındaki "
+556,K1,9014,Parafin,ALKAN,_L_A_,PARAF,0,Yalnız baş harflerle yazılan kısa imza,Kısa imza | Yalnız baş harflerle yazılan kısa imza
+557,K1,9182,Zevk düşkünü,HARABATİ,_AR__A__,EHLİKEYF,1,"Rahatına düşkün, keyif sahibi","Rahatına düşkün, keyif sahibi (kimse)"
+558,K1,9321,Yıllık zaman çizelgesi,TAKVİM,_AK___,TARİFE,0,Fiyat gösteren çizelge / Taşıtların gidiş geliş zamanlarını gösteren çizelge / Tanıtmalık,Taşıtların gidiş geliş zamanlarını gösteren çizelge | Fiyat zaman çizelgesi | Ulaşımda yazın ve kışın değişen sefer saatleri | Bir şeyi lâzım olduğu şekilde anlatıp bildiren yazı | Bir hizmetin fiyat 
+559,K1,9352,Parlak bir yıldız,SÜHEYL,____YL,SABİHA,0,kız adı,"Güzel, şirin, hoş"
+560,K1,9548,Bingöl ilçesi,KİĞI,K__I,KİĞİ,0,-,Bingöl ilinin ilçelerinden biri
+561,K1,9579,Büyü,EFSUN,_FS__,FÜSUN,1,"(eskimiş, mitoloji) büyü / kız adı","Sihirli, büyülü | Büyü, tılsım"
+562,K1,9613,Çok parlak,BER,__R,ÇİL,0,"(orman tavuğugiller, kuşlar) orman tavuğugillerden, eti için avlanan, ormanlarda yaşayan kuş, (Tetrastes bonasia), dağ tavuğu / (dermatoloji) çoğunlukla yüzde oluşan kahverengi küçük benekler / aynada","Dağ tavuğu | Bitki kökleri, şeker, misk, d övülmüş ceviz veya fındık içi ile yapılan bir tür şekerleme | Bitki kökleri, şeker, misk, dövülmüş ceviz veya fındık içi ile yapılan bir | Çoğunlukla yüzde o"
+563,K1,9644,Vücuda konulan eczalı bez,YAKI,__KI,TELA,0,Kumaşla astar arasına konularak giysinin dik durmasını sağlayan kolalı bez / Kumaşla astar arasına konularak giysinin dik durmasını sağlayan kolalı bez.,Kumaşla astar arasına konulan kolalı bez | Kolalı bez | Kolalı Bez | Kumaşla astar arasına konularak giysinin dik durmasını sağlayan kolalı bez | Sel yolu | Ondan sonra geldi | ardınca gitti (mânasınd
+564,K1,9679,Bir çocuk oyunu,SEKSEK,_E__E_,MİSKET,1,(alkollü içecekler) Mis üzümünden yapılan şarap. / (meyveler) misket üzümü. / (patlayıcılar) Bomba ve şarapnellerin içinde bulunan kurşun veya demir tanelerin adı. / (oyuncaklar) misket. / (halk dansı,"Ankara yöresine özgü bir halk oyunu | DANS.Ankara yöresine özgü bir halk oyunu | İzmir yöresinde yetiştirilen kokulu bir üzüm cinsi | Mis üzümünden yapılan şarap | Çocukların oynadığı, küçük, renkli c"
+565,K1,9713,Bir balık türü,TRANÇA,_R___A,MEZGİT,1,"(mezgitgiller, balıklar) Mezgitgillerden, Avrupa ve Türkiye denizlerinde yaşayan, uzun vücutlu, büyük ağızlı, eti lezzetli bir balık; tavuk balığı .","Eti lezzetli bir balık | Tavukbalığı | Tavuk balığı da denen balık türü | Morinaya benzeyen büyük ağızlı balık, tavuk balığı | Tavuk balığı | Etinden dolayı, ""Tavuk balığı"" denilen balık türü | Halk a"
+566,K1,9911,Basketbolda hücum oyuncusu,PİVOT,_İ__T,PIVOT,0,-,-
+567,K1,9951,Küçük,MASARA,__S__A,ÇENTİK,0,"bir şeyin kenarından kesilerek veya kırılarak açılan küçük kertik, tırtık / küçük oyuk / (ölçü birimleri) az bir miktar / (sinema) basım sırasında basım aletinin diyaframını belirli bir açıklığa getir",Ahşap üzerine yapılan kısa çizgi yada işaret | Eskişehir yöresine özgü bir tür kıymalı börek | Küçük kertik | Küçük oyuk | Kentçi kelimesinin anagramı
+568,K1,10112,Argoda yakın arkadaş,KANKA,__NK_,NEDİM,0,"arkadaş, yakın dost / Eskiden yüksek makamdaki kişileri hoş sözlerle, güzel fıkra, hikâye ve nüktelerle eğlendiren, sohbet arkadaşlığı yapan kimse. / erkek ismi","Büyük makamdaki kimseleri hoş sözlerle, fıkra ve öykülerle eğlendiren kimse | Eskiden büyük makamdaki kişileri hoş sözlerle, fıkra ve öykülerle eğlendire | Lale devrinin ünlü şairi | Yakın dost | ...."
+569,K1,10112,Argoda yakın arkadaş,KANKA,__NK_,YAKIN,0,"(zaman, yer) Az bir ara ile ayrılmış olan. / Küçük, önemsiz değişikliklerle birbirinden ayrılan. / Aralarında sıkı ilgi bulunan. / Benzeyen, andıran, yaklaşan. / (zaman) Erişmesi, olması zaman bakımın",-
+570,K1,10140,Öldürme,İTLAF,_T__F,İMATE,1,-,"Öldürme, yok etme | Öldürme, telef etme, yok etme | Öldürmek | Ölü hale getirmek | Fena etmek"
+571,K1,10221,Üflemeli bir çalgı,KAVAL,K_V__,KORNA,1,"(otomotiv, ses) Motorlu taşıtlarda, bisikletlerde sesle işaret vermek için kullanılan ve içinden hava geçirilerek çalınan boru.",Klakson | Üflemeli bir çalgı | Uyaraç | Klakson; Arabaların uyarı zili | Hastanelere yakın sokaklarda çalınması uygun olmayan ses
+572,K1,10247,Balıkesir ilçesi,MARMARA,M__MA__,AYVALIK,1,(ilçeler) Balıkesir'in bir ilçesi / (köyler) Adana ili Yumurtalık ilçesine bağlı bir köy / (köyler) Rize ili İkizdere ilçesine bağlı bir köy / (köyler) Şırnak ili Beytüşşebap ilçesine bağlı bir köy / ,Balıkesir’in bir ilçesi
+573,K1,10316,Herhangi bir şeyden etkilenme,İNFİAL,İ____L,TESİRE,0,etkiye,-
+574,K1,10352,Arapça el yazısı biçimi,RİKA,_İK_,RIKA,0,-,Arapça el yazısı biçimi | Arap harflerinin en çok kullanılan el yazısı biçimi | İlk olarak osmanlı devleti tarafından kullanılan yazı tipi | Arap el yazısı biçimi | Üzerine yazı yazılacak deri parçası
+575,K1,10584,İzmir ilçesi,DİKİLİ,D____İ,ALİAĞA,1,(ilçeler) İzmir ilinin bir ilçesi / (mahalleler) Balıkesir ili Merkez ilçesine bağlı bir mahalle. / (köyler) Kütahya ili Gediz ilçesine bağlı bir köy / (mahalleler) Mersin ili Tarsus ilçesine bağlı bi,İzmir’in bir ilçesi | İzmir'in ilçelerinden biri | İzmir ilçesi
+576,K1,10666,Kesici araç kabı,KİN,_İ_,KIN,0,"(silahlar) bıçak, kılıç gibi kesici araçı kabı / (bitki anatomisi) buğdaygillerde olduğu gibi, yapraklarda sapın bir bölümünü uzunlamasına saran, geniş dış bölüm","Kılıç, kama, bıçak gibi kesici araçların kabı | Kılıç, kama, bıçak gibi araçların kabı | Kesici araç kabı | Buğdaygillerde olduğu gibi yapraklarda sapın bir bölümünü uzunlamasına saran, geniş dış bölü"
+577,K1,10693,Çok zayıf,KADİT,__Dİ_,MUMYA,1,Özel ilaç ve teknikler kullanılarak bozulmayacak duruma getirilmiş olan ve kazılarla ortaya çıkarılan cansız vücut. / (mecaz) Zayıf ve sağlıksız kimse. / mumya gibi,"(Mecazi) Çok zayıf kimse | (Mecazi)Çok zayıf kimse | Birtakım özel ilaçlar kullanılarak sarılmış, bozulmayacak duruma getirilmiş olan ve bugün kazılarla ortaya çıkarılan ceset"
+578,K1,10726,Baharlı bir bitki,RADİKA,_A__K_,VASABİ,1,"(turpgiller, baharatlar) turpgiller familyasına üye bitki",-
+579,K1,10730,Bir balık türü,KELER,KE___,ORFOZ,1,"(levreksiler, balıklar) hanigillerden, Ege ve Akdeniz'de bulunan, eti beyaz ve lezzetli, on kilodan elli kiloya kadar ağırlığı olan balık türü (Epinepheles gigas)",Bir balık türü | Bir çeşit potasyum feldispat | Hanigiller familyasından bir balık türü | Hanigillerden bir balık türü
+580,K1,10747,Bir fal türü,TAROT,T___T,CİFİR,1,Geleceği okuma ilmi,"Bir fal türü | Sayılar, harfler ve semboller kullanılarak açılan bir çeşit fal | İşe yaramaz | Ebced"
+581,K1,10857,"Keza, defa, sefer",POSTA,PO___,SEFER,0,"(köyler) Kastamonu ili Şenpazar ilçesine bağlı bir köy. / yolculuk / kez. / (askeriye) Genellikle ülke dışına yapılan askerî harekât, savaş için yapılan yolculuk.","Kez, defa | Yolculuk, savaş hali"
+582,K1,10932,Bir haber ajansı,AA,A_,HA,0,"(askeriye, Türkiye) Harp Akademisi / istek uyandırmak için kullanılır / (ha:) şaşma anlatır / (ha:) dikkati çekmek, uyarmak için kullanılır / (ha:) bir şeyin birdenbire hatırlandığını veya kavrandığın",Hahniyum simgesi | Haber Ajansı (Kısa) | Hahnyum simgesi | Hektar | Hektar’ın kısaltması | Kabaca Evet | Nilsbohryum simgesi | Harp Akademisi (Kısaltma)
+583,K1,11048,"Eski dilde gayri, başka",SİVA,_İV_,SIVA,0,"(konstrüksiyon) Herhangi bir yapıdaki yüzeyleri düzgünleştirmek için kullanılan, yarı akışkan, kum, kireç, çimento karışımı veya toprak harç / Bir yapının duvarlarına sürülen ince harç tabakası","Evlerde salon | Gayrı, başka anlamında eski sözcük | Gayri, başka | Saat | Yüzeyleri düzgünleştirmek için kullanılan yarı akışkan karışım"
+584,K1,11072,Bir tür küçük zurna,ARAKIYE,A_A__Y_,ARAKİYE,0,"(giyim) Dervişlerin giydikleri, tiftikten yapılmış ince külah / (müzik aletleri) Bir tür küçük zurna. / Duvar örülürken üstüne çıkılan iskele.","Derviş takkasi | Dervişlerin giydikleri tiftikten yapılmış ince külah | Küçük zurna | Dervişlerin başlarına giydikleri, tiftikten yapılmış, ince ve hafif bir çeş | Dervişlerin başlarına giydikleri, ti"
+585,K1,11080,Osmaniye ilçesi,KADİRLİ,_A_İ_L_,KADIRLI,0,-,-
+586,K1,11102,Bir balık türü,ISKARMOZ,__K__MO_,ALABALIK,1,"(alabalıkgiller) Alabalıkgillerden, soğuk ve duru sularda yaşayan, eti turuncu ve lezzetli bir tatlı su balığı; ala (Trutta faris). / (köyler) Ardahan ili Posof ilçesine bağlı bir köy / (köyler) Artvi","Bir tatlı su balığı | Soğuk ve duru sularda yaşayan bir tatlısu balığı | Zoolojide (Trutta faris) olarak tanımlanan,soğuk ve duru sularda yaşayan,eti turuncu ve lezzetli,250 gr olan 2 kg’a kadar gelen"
+587,K1,11118,Bir ilimiz,HAKKARİ,HA__A__,TRABZON,1,"(iller, Türkiye) Batısında Giresun'a bağlı Eynesil ilçesi, güneyinde Gümüşhane'ye bağlı Torul ilçesi, doğusunda da Rize'ye bağlı İkizdere ve Kalkandere ilçeleri, kuzeyi Karadeniz ile çevrili Antik Çağ","Bir ilimiz | Akçaabat ve şebinkarahisar'da yetiştirilen büyük yapraklı ve sert içimli tütün çeşidi | Uzungöl ve Sümela Manastırı bu ildedir | Ekmeğiyle meşhur bir Karadeniz şehri | Hamsi, tereyağı ve "
+588,K1,11120,Bir tür kumaş,KAPİTONE,K__İT___,SELİMİYE,1,(mahalleler) Adana ili Ceyhan ilçesine bağlı bir mahalle. / (köyler) Afyonkarahisar ili İscehisar ilçesine bağlı bir köy. / (köyler) Amasya ili Merkez ilçesine bağlı bir köy. / (mahalleler) Antalya il,Bir çeşit kumaş | Muğla’nın Marmaris ilçesinde turistik bir köy | Edirne'nin simgesi olan cami | İstanbul'un Üsküdar ilçesinde bulunan ünlü kışla | Hisarönü Körfezi'nde bulunan ünlü bir turistik koy |
+589,K1,11208,Lüks daire,REZİDANS,__Zİ___S,TRİPLEKS,0,Üç katlı,"İçten merdivenli üç katlı ev | İçinden merdiven geçen üç katlı ev | Üç katlı, merdivenleri içeride olan ev | Üç katlı ev | Üç ayrı kattan oluşan tek apartman dairesi | Üç katlı villa"
+590,K2,8541,Halk dilinde yumruk,SUMSUK,S__S__,SÜMSÜK,0,"(deniz kuşları) sivri gagalı, kısa bacaklı deniz kuşu / aptal, miskin, mıymıntı, pısırık, sünepe, uyuşuk davranan","Miskin, aptal, mıymıntı | Yumruk | Açgözlü | Mavi ayaklı su kuşu; miskin"
+591,K2,8705,Belarus plakası,BL,_L,PL,0,-,Polonya’nın plaka işareti | Polonyanın plaka işareti | Polonya'nın plaka işareti | Polonya’nın plaka imi | Polonya alan adı | Polonya plaka kodu
+592,K2,8720,Kısa çizgi,TİRE,__RE,TIRE,0,-,-
+593,K2,8775,Osman Gazinin kayınpederi,EDEBALİ,__EB_L_,EDEBALI,0,erkek adı,-
+594,K2,8795,İngilizcede yağ,OİL,__L,OIL,0,-,-
+595,K2,9352,Parlak bir yıldız,SÜHEYL,____YL,SUHEYL,0,-,-
+596,K2,9418,Argoda şapşal,İBİŞ,İ_İ_,İLİT,0,(köyler) Giresun ili Güce ilçesine bağlı bir köy.,Halk dilinde ormandan açılmış tarla | Halk dilinde ormandan açılmış tarlaya verilen ad | Ormanda açılan tarla | Ormandan açılmış tarla
+597,K2,9548,Bingöl ilçesi,KİĞI,K__I,KIĞI,0,Kığ,-
+598,K2,9753,Öne doğru eğilme,RÜKU,_ÜK_,RÜKÜ,0,-,-
+599,K2,9782,Bir kümes hayvanı,HİNDİ,_İN__,PİNES,0,"(hayvan bilimi) Yumuşakçalardan, midye biçiminde, ondan daha büyük kabuklu bir deniz hayvanı / Pinna nobilis","Azman bir midye çeşidi | Midyeden daha büyük kavkılı bir deniz yumuşakçası | Yumuşakçalardan, midye biçiminde, ondan daha büyük kavkılı bir deniz hayvan | Yumuşakçalardan, midye biçiminde, ondan daha "
+600,K2,9951,Küçük,MASARA,__S__A,PUSULA,0,"(manyetizma, ölçü aletleri) Üzerinde kuzey güney doğrultusunu gösteren bir mıknatıs iğnesi bulunan ve yön tespit etmek için kullanılan kadranlı araç. / (yazı) küçük bir kâğıda yazılmış kısa mektup. / ",Küçük bir kâğıda sarılmış kısa mektup | Küçük bir kağıda yazılmış kısa mektup | Kuzey ve güneyi gösteren manyetik cihaz | Yönleri gösteren manyetik araç | Doğru yönü bulmamızı sağlayan araç | Yön tesp
+601,K2,10279,Afyon ilçesi,ŞUHUT,_UH__,SUHUT,0,-,-
+602,K2,10597,"Korkusuz,gözü pek",BIÇKIN,__Ç__N,BİÇKİN,0,-,-
+603,K2,10984,Yunanistan'da şehir,KAVALA,K___L_,KİBELE,0,-,Anadolu halklarının ana tanrıçası | Frig mitolojisindeki ana tanrıça | Anadolu kökenli ana toprak tanrıçası | Kıbrıs'ta manastırı bulunan Hitit tanrıçası | Anadolu kültürünün ünlü bereket tanrıçası | 
+604,K2,11072,Bir tür küçük zurna,ARAKIYE,A_A__Y_,ARAKİYE,0,"(giyim) Dervişlerin giydikleri, tiftikten yapılmış ince külah / (müzik aletleri) Bir tür küçük zurna. / Duvar örülürken üstüne çıkılan iskele.","Derviş takkasi | Dervişlerin giydikleri tiftikten yapılmış ince külah | Küçük zurna | Dervişlerin başlarına giydikleri, tiftikten yapılmış, ince ve hafif bir çeş | Dervişlerin başlarına giydikleri, ti"

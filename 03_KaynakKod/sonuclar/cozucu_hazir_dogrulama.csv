@@ -1,0 +1,15 @@
+kume,kosul,sistem,ilk1,ilk5,ilk1_ayni_ipucu,ilk1_cevap_goruldu,ilk1_gorulmemis,aday_kapsami
+dogrulama,K1,cozucu_hazir_tfidf,58.74,73.7,95.65,53.4,0.0,92.21
+dogrulama,K1,cozucu_hazir_gomme,55.77,68.18,94.78,49.01,0.0,92.21
+dogrulama,K1,cozucu_hazir_sozluk,38.76,52.8,37.39,39.79,36.24,92.21
+dogrulama,K1,cozucu_hazir_gomme+sozluk,38.64,52.41,48.99,41.09,0.0,92.21
+dogrulama,K1,cozucu_hazir_tum_temel,63.32,78.4,97.39,58.97,5.92,92.21
+dogrulama,K1,cozucu_hazir_tum,64.25,79.98,97.54,60.21,6.97,92.21
+dogrulama,K1,cozucu_hazir_tum_hgb,67.84,84.65,95.51,63.74,24.39,92.21
+dogrulama,K2,cozucu_hazir_tfidf,79.48,86.08,98.7,84.16,6.97,98.03
+dogrulama,K2,cozucu_hazir_gomme,76.59,85.69,98.7,79.52,6.97,98.03
+dogrulama,K2,cozucu_hazir_sozluk,67.61,78.98,61.3,69.37,72.82,98.03
+dogrulama,K2,cozucu_hazir_gomme+sozluk,68.45,81.99,70.58,73.64,34.15,98.03
+dogrulama,K2,cozucu_hazir_tum_temel,87.31,94.29,99.42,86.76,61.32,98.03
+dogrulama,K2,cozucu_hazir_tum,87.43,94.6,99.57,87.69,56.79,98.03
+dogrulama,K2,cozucu_hazir_tum_hgb,90.71,95.64,99.13,90.41,72.13,98.03

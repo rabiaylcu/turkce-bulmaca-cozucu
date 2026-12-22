@@ -1,0 +1,1 @@
+50 madde (25 Claude=geçerli, 25 değil; K1, tohum 42). Rabia '?' = 4. Değerlendirilen n=46, ham uyum=0.957, Cohen kappa=0.913.

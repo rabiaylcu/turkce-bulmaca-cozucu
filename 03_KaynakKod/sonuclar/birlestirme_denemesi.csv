@@ -1,0 +1,7 @@
+bdm,kosul,kendi_ilk1,birlesik_ilk1,yalniz_birlesik_dogru,yalniz_kendi_dogru,p_duzeltmesiz
+chatgpt,K1,68.33,66.33,24,30,0.4966
+gemini,K1,68.33,69.67,20,16,0.6177
+claude,K1,68.33,68.67,20,19,1.0
+chatgpt,K2,94.67,93.0,6,11,0.3323
+gemini,K2,94.67,92.0,4,12,0.0768
+claude,K2,94.67,91.67,3,12,0.0352

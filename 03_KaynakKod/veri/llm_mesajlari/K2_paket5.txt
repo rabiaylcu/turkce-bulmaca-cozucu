@@ -1,0 +1,70 @@
+Türkçe bir gazete bulmacasından 60 ipucu veriyorum. Her ipucunun yanında cevabın harf sayısı ve
+bulmacada kesişen kelimelerden bilinen harfler var (_ bilinmeyen harf).
+Her ipucu için harf sayısına ve bilinen harflere uyan tek bir cevap yaz.
+
+Kurallar:
+- Cevap Türkçe büyük harflerle, boşluksuz yazılsın (ör. KARIŞ, İNŞAAT).
+- Her satır şu biçimde olsun: numara. CEVAP
+- Açıklama, başlık veya başka bir metin yazma. Bilmediğin ipucunu da tahminle doldur, satır atlama.
+
+İpuçları:
+1. Bir süs bitkisi (6 harf): N _ _ _ İ _
+2. Sivas ilçesi (4 harf): _ L A _
+3. Yiğit, kabadayı (6 harf): K _ _ _ _ K
+4. Eski dilde dördüncü (5 harf): _ _ _ İ A
+5. Siirt ilçesi (8 harf): _ U R T _ _ _ _
+6. Asalak (4 harf): _ K _ İ
+7. Kur'anda 6. sûre (4 harf): E _ A _
+8. Avrupada Çin devlet memuru (8 harf): M _ N _ _ _ _ N
+9. Bir tür mersin balığı türü (3 harf): Ş _ _
+10. Fransiyumun simgesi (2 harf): _ R
+11. Tahıl ölçeği (5 harf): _ İ _ _ K
+12. Argoda peşin para (4 harf): _ _ K O
+13. Takım, çeşit (6 harf): _ A _ _ L _
+14. Prometyumun simgesi (2 harf): _ M
+15. Döneç (5 harf): _ _ _ O R
+16. Sıtma mikrobu yayan sivrisinek (6 harf): A _ _ _ _ L
+17. Halk dilinde merdiven (5 harf): B _ S _ _
+18. Eşi ölmüş kimse (3 harf): D _ _
+19. Merih, kızıl gezegen (4 harf): _ _ R S
+20. Eski dilde hastalık (5 harf): _ A _ _ Z
+21. Harmanda ürün kalıntısı (5 harf): _ _ A R _
+22. Halk dilinde ilmek (3 harf): _ _ N
+23. Mersin ilçesi (8 harf): _ _ _ _ S _ A R
+24. Amerika Birleşik Devletleri plakası (3 harf): U _ _
+25. Krem rengine yakın beyaz (4 harf): _ K R _
+26. Çirkin, kaba (5 harf): S _ K _ _
+27. Bir izolasyon malzemesi (7 harf): S İ L _ _ _ _
+28. Koleksiyon (6 harf): _ _ R L _ _
+29. Uçucu bir böcek (7 harf): _ _ L E _ E _
+30. Kötü bir durumdan kurtuluş (4 harf): O _ U _
+31. Argoda yakın arkadaş (5 harf): _ _ N K _
+32. Argoda şapşal (4 harf): İ _ İ _
+33. Antlaşma (4 harf): P _ K _
+34. Kuranda 20. sure (4 harf): T A _ _
+35. Güreşte bir oyun (6 harf): E _ E _ _ _
+36. Azerbaycanın başkenti (4 harf): _ A K _
+37. Aksiyon, devinim (7 harf): _ _ _ E K E _
+38. Halk dilinde katarakt (7 harf): _ _ B A S _ _
+39. Argoda alay, istihza (6 harf): _ A R _ _ _
+40. Balıkesir ilçesi (7 harf): M _ _ M A _ _
+41. Yavaş bir biçimde (4 harf): _ S _ L
+42. Eski dilde mürettebat (5 harf): _ A İ _ _
+43. Sevgili (5 harf): _ _ N _ N
+44. Bir yola giren (5 harf): S _ _ İ _
+45. Romanyanın başkenti (6 harf): _ Ü K _ _ _
+46. Bir mantık oyunu (4 harf): _ _ M A
+47. Satıcı (4 harf): _ _ Y İ
+48. Sanal (6 harf): _ A _ A _ _
+49. Büyü (5 harf): _ F S _ _
+50. Anahtarla açılır (5 harf): K _ _ İ _
+51. Kendinden geçme (4 harf): M E _ _
+52. Basketbolda hücum oyuncusu (5 harf): _ İ _ _ T
+53. Kararından dönmeme (5 harf): S E _ _ _
+54. Bir işi üstlenme (7 harf): _ _ _ H H Ü _
+55. Eski dilde giysi (5 harf): L İ _ _ _
+56. Avrupada nehir (4 harf): _ U N _
+57. Asma, yukarı kaldırma (5 harf): _ _ _ İ K
+58. Banka, postane aracılığıyla gönderilen para (6 harf): _ _ _ A L _
+59. Bir kedi cinsi (5 harf): T _ _ İ _
+60. Yol sulama aracı (6 harf): _ _ A _ _ Z

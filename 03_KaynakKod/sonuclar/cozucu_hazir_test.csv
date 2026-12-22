@@ -1,0 +1,15 @@
+kume,kosul,sistem,ilk1,ilk5,ilk1_ayni_ipucu,ilk1_cevap_goruldu,ilk1_gorulmemis,aday_kapsami
+test,K1,cozucu_hazir_tfidf,50.33,66.77,96.58,42.78,0.0,90.92
+test,K1,cozucu_hazir_gomme,47.92,60.72,96.31,38.94,0.0,90.92
+test,K1,cozucu_hazir_sozluk,37.08,54.42,43.03,35.82,31.86,90.92
+test,K1,cozucu_hazir_gomme+sozluk,37.5,52.46,57.79,37.75,0.0,90.92
+test,K1,cozucu_hazir_tum_temel,55.38,72.89,96.72,50.25,3.43,90.92
+test,K1,cozucu_hazir_tum,53.11,69.59,97.27,46.75,1.47,90.92
+test,K1,cozucu_hazir_tum_hgb,60.2,79.84,96.17,54.27,21.32,90.92
+test,K2,cozucu_hazir_tfidf,74.92,82.08,99.18,81.1,4.66,98.59
+test,K2,cozucu_hazir_gomme,71.17,80.91,98.91,75.04,4.66,98.59
+test,K2,cozucu_hazir_sozluk,73.31,84.07,71.04,73.4,76.96,98.59
+test,K2,cozucu_hazir_gomme+sozluk,72.31,83.97,79.1,77.93,35.78,98.59
+test,K2,cozucu_hazir_tum_temel,86.89,94.32,99.18,86.42,66.91,98.59
+test,K2,cozucu_hazir_tum,85.45,94.39,99.04,85.57,60.54,98.59
+test,K2,cozucu_hazir_tum_hgb,90.23,95.98,99.18,90.1,74.75,98.59

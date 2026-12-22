@@ -1,0 +1,15 @@
+kume,kosul,sistem,ilk1,ilk5,ilk1_ayni_ipucu,ilk1_cevap_goruldu,ilk1_gorulmemis,aday_kapsami
+dogrulama,K1,cozucu_ince_tfidf,58.74,73.7,95.65,53.4,0.0,94.33
+dogrulama,K1,cozucu_ince_gomme,62.55,75.86,94.78,59.9,0.0,94.33
+dogrulama,K1,cozucu_ince_sozluk,47.9,63.63,48.41,49.2,39.37,94.33
+dogrulama,K1,cozucu_ince_gomme+sozluk,65.29,80.06,90.72,66.03,0.0,94.33
+dogrulama,K1,cozucu_ince_tum_temel,68.26,84.27,94.35,67.88,7.67,94.33
+dogrulama,K1,cozucu_ince_tum,70.92,86.89,95.51,68.01,28.22,94.33
+dogrulama,K1,cozucu_ince_tum_hgb,72.62,88.43,94.78,70.3,32.4,94.33
+dogrulama,K2,cozucu_ince_tfidf,79.48,86.08,98.7,84.16,6.97,97.99
+dogrulama,K2,cozucu_ince_gomme,80.76,87.27,98.7,86.2,6.97,97.99
+dogrulama,K2,cozucu_ince_sozluk,74.16,82.38,67.1,76.61,77.35,97.99
+dogrulama,K2,cozucu_ince_gomme+sozluk,89.66,95.72,98.55,90.9,61.32,97.99
+dogrulama,K2,cozucu_ince_tum_temel,92.21,96.45,99.13,92.57,73.52,97.99
+dogrulama,K2,cozucu_ince_tum,92.83,96.53,99.57,93.01,75.61,97.99
+dogrulama,K2,cozucu_ince_tum_hgb,92.83,96.3,99.13,93.13,75.96,97.99

@@ -1,0 +1,319 @@
+veri       TAC ham satır                                              187.395  tr:✓ en:✓
+veri       harf dışı cevap                                                743  tr:✓ en:✓
+veri       birleştirilen tekrar                                        53.762  tr:✓ en:✓
+veri       temiz çift                                                 132.890  tr:✓ en:✓
+veri       farklı cevap                                                54.488  tr:✓ en:✓
+veri       Habertürk çift                                              11.317  tr:✓ en:✓
+veri       sözlük madde başı                                          105.690  tr:✓ en:✓
+veri       sözlük tanım                                               167.711  tr:✓ en:✓
+veri       Habertürk cevaplarının sözlükte olma oranı (%)                87,8  tr:✓ en:✓
+veri       egitim satır                                               127.352  tr:✓ en:✓
+veri       dogrulama satır                                              2.593  tr:✓ en:✓
+veri       test satır                                                   2.907  tr:✓ en:✓
+veri       doğrulama ayni_ipucu (%)                                      26,6  tr:✓ en:✓
+veri       doğrulama cevap_goruldu (%)                                   62,3  tr:✓ en:✓
+veri       doğrulama gorulmemis (%)                                      11,1  tr:✓ en:✓
+veri       test ayni_ipucu (%)                                           25,2  tr:✓ en:✓
+veri       test cevap_goruldu (%)                                        60,8  tr:✓ en:✓
+veri       test gorulmemis (%)                                           14,0  tr:✓ en:✓
+veri       BDM alt kümesi ayni_ipucu (%)                                 27,0  tr:✓ en:✓
+veri       BDM alt kümesi cevap_goruldu (%)                              58,3  tr:✓ en:✓
+veri       BDM alt kümesi gorulmemis (%)                                 14,7  tr:✓ en:✓
+veri       BDM alt kümesi                                                 300  tr:✓ en:✓
+veri       bölmeden sonra çıkarılan ipucu                                  38  tr:✓ en:✓
+veri       kümelerin toplamı                                          132.852  tr:✓ en:✓
+veri       tür kuralı doğruluğu (%)                                      94,0  tr:✓ en:✓
+veri       türü düzeltilen ipucu                                           18  tr:✓ en:✓
+veri       tür sayısı tanim                                                69  tr:✓ en:✓
+veri       tür sayısı es_anlam                                             59  tr:✓ en:✓
+veri       tür sayısı ozel_ad                                              57  tr:✓ en:✓
+veri       tür sayısı kategori                                             51  tr:✓ en:✓
+veri       tür sayısı eski_dil                                             30  tr:✓ en:✓
+veri       tür sayısı argo_halk                                            18  tr:✓ en:✓
+veri       tür sayısı kisaltma_simge                                       15  tr:✓ en:✓
+veri       tür sayısı yabanci_dil                                           1  tr:✓ en:✓
+yöntem     tek aşamalı sistem ince ayar çifti                          69.212  tr:✓ en:✓
+yöntem     ince ayar çifti                                            146.101  tr:✓ en:✓
+yöntem     ipucu-ipucu çifti                                           36.946  tr:✓ en:✓
+yöntem     ipucu-tanım çifti                                           32.266  tr:✓ en:✓
+yöntem     ipucu-kelime çifti                                          53.795  tr:✓ en:✓
+yöntem     ters-kelime çifti                                           23.094  tr:✓ en:✓
+yöntem     ters ipucu çifti (test)                                     26.158  tr:✓ en:✓
+yöntem     ters sözlük çifti (test)                                    50.273  tr:✓ en:✓
+yöntem     özellik sayısı 1                                                16  tr:✓ en:✓
+yöntem     özellik sayısı 2                                                19  tr:✓ en:✓
+yöntem     kontrol modeli soru sayısı                                  40.000  tr:✓ en:✓
+6          ters_42 parametre (milyon)                                     118  tr:✓ en:✓
+6          kontrol parametre (milyon)                                     111  tr:✓ en:✓
+yöntem     kör örneklem                                                    50  tr:✓ en:✓
+yöntem     kararsız madde                                                   4  tr:✓ en:✓
+yöntem     değerlendirilen n                                               46  tr:✓ en:✓
+yöntem     ham uyum (%)                                                  95,7  tr:✓ en:✓
+yöntem     Cohen kappa                                                   0,91  tr:✓ en:✓
+yöntem     sonradan etiketlenen kendi tahmin                               38  tr:✓ en:✓
+Tablo 2    siklik K1                                                      0,1  tr:✓ en:✓
+Tablo 2    siklik K1 görülmemiş                                           0,0  tr:✓ en:✓
+Tablo 2    siklik K2                                                     17,4  tr:✓ en:✓
+Tablo 2    siklik K2 görülmemiş                                           0,0  tr:✓ en:✓
+Tablo 2    ezber K1                                                      24,9  tr:✓ en:✓
+Tablo 2    ezber K1 görülmemiş                                            0,0  tr:✓ en:✓
+Tablo 2    ezber K2                                                      25,1  tr:✓ en:✓
+Tablo 2    ezber K2 görülmemiş                                            0,0  tr:✓ en:✓
+Tablo 2    cozucu_ince_tfidf K1                                          50,3  tr:✓ en:✓
+Tablo 2    cozucu_ince_tfidf K1 görülmemiş                                0,0  tr:✓ en:✓
+Tablo 2    cozucu_ince_tfidf K2                                          74,9  tr:✓ en:✓
+Tablo 2    cozucu_ince_tfidf K2 görülmemiş                                4,7  tr:✓ en:✓
+Tablo 2    cozucu_ince_gomme K1                                          56,4  tr:✓ en:✓
+Tablo 2    cozucu_ince_gomme K1 görülmemiş                                0,0  tr:✓ en:✓
+Tablo 2    cozucu_ince_gomme K2                                          75,8  tr:✓ en:✓
+Tablo 2    cozucu_ince_gomme K2 görülmemiş                                4,7  tr:✓ en:✓
+Tablo 2    cozucu_ince_sozluk K1                                         49,6  tr:✓ en:✓
+Tablo 2    cozucu_ince_sozluk K1 görülmemiş                              43,9  tr:✓ en:✓
+Tablo 2    cozucu_ince_sozluk K2                                         79,7  tr:✓ en:✓
+Tablo 2    cozucu_ince_sozluk K2 görülmemiş                              82,1  tr:✓ en:✓
+Tablo 2    cozucu_ince_gomme+sozluk K1                                   58,5  tr:✓ en:✓
+Tablo 2    cozucu_ince_gomme+sozluk K1 görülmemiş                         0,0  tr:✓ en:✓
+Tablo 2    cozucu_ince_gomme+sozluk K2                                   90,5  tr:✓ en:✓
+Tablo 2    cozucu_ince_gomme+sozluk K2 görülmemiş                        65,4  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum_temel K1                                      60,6  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum_temel K1 görülmemiş                            4,4  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum_temel K2                                      92,1  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum_temel K2 görülmemiş                           76,7  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum K1                                            63,5  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum K1 görülmemiş                                 26,7  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum K2                                            92,2  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum K2 görülmemiş                                 78,7  tr:✓ en:✓
+Tablo 2    cozucu_hazir_tum_hgb K1                                       60,2  tr:✓ en:✓
+Tablo 2    cozucu_hazir_tum_hgb K1 görülmemiş                            21,3  tr:✓ en:✓
+Tablo 2    cozucu_hazir_tum_hgb K2                                       90,2  tr:✓ en:✓
+Tablo 2    cozucu_hazir_tum_hgb K2 görülmemiş                            74,8  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum_hgb K1                                        66,8  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum_hgb K1 görülmemiş                             28,7  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum_hgb K2                                        92,7  tr:✓ en:✓
+Tablo 2    cozucu_ince_tum_hgb K2 görülmemiş                             80,9  tr:✓ en:✓
+Tablo 2    cozucu_ters_hgb K1                                            69,2  tr:✓ en:✓
+Tablo 2    cozucu_ters_hgb K1 görülmemiş                                 38,5  tr:✓ en:✓
+Tablo 2    cozucu_ters_hgb K2                                            93,4  tr:✓ en:✓
+Tablo 2    cozucu_ters_hgb K2 görülmemiş                                 82,4  tr:✓ en:✓
+Tablo 2    cozucu_iki_asama K1                                           75,2  tr:✓ en:✓
+Tablo 2    cozucu_iki_asama K1 görülmemiş                                52,5  tr:✓ en:✓
+Tablo 2    cozucu_iki_asama K2                                           94,3  tr:✓ en:✓
+Tablo 2    cozucu_iki_asama K2 görülmemiş                                84,8  tr:✓ en:✓
+5.1        HGB − LR (K1)                                                  3,3  tr:✓ en:✓
+5.1        HGB − LR (K2)                                                  0,6  tr:✓ en:✓
+5.1        ince ayar kazancı K1                                           6,6  tr:✓ en:✓
+5.1        ince ayar kazancı K2                                           2,5  tr:✓ en:✓
+5.1        kendi model K1 ilk-5                                          90,4  tr:✓ en:✓
+5.1        doğrulama K1                                                  78,8  tr:✓ en:✓
+Tablo 3    terssiz_ K1 genel ort.                                        71,8  tr:✓ en:✓
+Tablo 3    terssiz_ K1 genel en düşük                                    71,7  tr:✓ en:✓
+Tablo 3    terssiz_ K1 genel en yüksek                                   72,0  tr:✓ en:✓
+Tablo 3    terssiz_ K1 gorulmemis ort.                                   31,0  tr:✓ en:✓
+Tablo 3    terssiz_ K1 gorulmemis en düşük                               30,7  tr:✓ en:✓
+Tablo 3    terssiz_ K1 gorulmemis en yüksek                              31,4  tr:✓ en:✓
+Tablo 3    terssiz_ K2 genel ort.                                        92,7  tr:✓ en:✓
+Tablo 3    terssiz_ K2 genel en düşük                                    92,6  tr:✓ en:✓
+Tablo 3    terssiz_ K2 genel en yüksek                                   92,8  tr:✓ en:✓
+Tablo 3    terssiz_ K2 gorulmemis ort.                                   75,1  tr:✓ en:✓
+Tablo 3    terssiz_ K2 gorulmemis en düşük                               74,6  tr:✓ en:✓
+Tablo 3    terssiz_ K2 gorulmemis en yüksek                              76,0  tr:✓ en:✓
+Tablo 3    ters_ K1 genel ort.                                           73,4  tr:✓ en:✓
+Tablo 3    ters_ K1 genel en düşük                                       72,8  tr:✓ en:✓
+Tablo 3    ters_ K1 genel en yüksek                                      73,9  tr:✓ en:✓
+Tablo 3    ters_ K1 gorulmemis ort.                                      36,4  tr:✓ en:✓
+Tablo 3    ters_ K1 gorulmemis en düşük                                  35,2  tr:✓ en:✓
+Tablo 3    ters_ K1 gorulmemis en yüksek                                 37,3  tr:✓ en:✓
+Tablo 3    ters_ K2 genel ort.                                           92,9  tr:✓ en:✓
+Tablo 3    ters_ K2 genel en düşük                                       92,8  tr:✓ en:✓
+Tablo 3    ters_ K2 genel en yüksek                                      92,9  tr:✓ en:✓
+Tablo 3    ters_ K2 gorulmemis ort.                                      77,7  tr:✓ en:✓
+Tablo 3    ters_ K2 gorulmemis en düşük                                  77,7  tr:✓ en:✓
+Tablo 3    ters_ K2 gorulmemis en yüksek                                 77,7  tr:✓ en:✓
+Tablo 3    yalniz_kontrol K1 genel ort.                                  73,7  tr:✓ en:✓
+Tablo 3    yalniz_kontrol K1 gorulmemis ort.                             42,9  tr:✓ en:✓
+Tablo 3    yalniz_kontrol K2 genel ort.                                  80,6  tr:✓ en:✓
+Tablo 3    yalniz_kontrol K2 gorulmemis ort.                             64,5  tr:✓ en:✓
+Tablo 3    iki_asama_ K1 genel ort.                                      79,0  tr:✓ en:✓
+Tablo 3    iki_asama_ K1 genel en düşük                                  78,8  tr:✓ en:✓
+Tablo 3    iki_asama_ K1 genel en yüksek                                 79,1  tr:✓ en:✓
+Tablo 3    iki_asama_ K1 gorulmemis ort.                                 45,9  tr:✓ en:✓
+Tablo 3    iki_asama_ K1 gorulmemis en düşük                             45,3  tr:✓ en:✓
+Tablo 3    iki_asama_ K1 gorulmemis en yüksek                            46,3  tr:✓ en:✓
+Tablo 3    iki_asama_ K2 genel ort.                                      93,7  tr:✓ en:✓
+Tablo 3    iki_asama_ K2 genel en düşük                                  93,5  tr:✓ en:✓
+Tablo 3    iki_asama_ K2 genel en yüksek                                 93,8  tr:✓ en:✓
+Tablo 3    iki_asama_ K2 gorulmemis ort.                                 79,2  tr:✓ en:✓
+Tablo 3    iki_asama_ K2 gorulmemis en düşük                             79,1  tr:✓ en:✓
+Tablo 3    iki_asama_ K2 gorulmemis en yüksek                            79,4  tr:✓ en:✓
+Tablo 3    ters çift kazancı K1                                           1,6  tr:✓ en:✓
+Tablo 3    ters çift kazancı K1 görülmemiş                                5,3  tr:✓ en:✓
+5.1        Vikipedi: önce                                                72,9  tr:✓ en:✓
+5.1        Vikipedi: sonra                                               72,9  tr:✓ en:✓
+5.1        gizleme: önce                                                 71,8  tr:✓ en:✓
+5.1        gizleme: sonra                                                70,1  tr:✓ en:✓
+5.1        zincir p                                                      0,75  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K1 ilk-1                                     68,3  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K1 GA alt                                    63,0  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K1 GA üst                                    73,7  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K1 geniş                                     89,3  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K2 ilk-1                                     94,7  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K2 GA alt                                    92,0  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K2 GA üst                                    97,0  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K2 geniş                                     95,7  tr:✓ en:✓
+Tablo 4    cozucu_iki_asama K1 ilk-3                                     84,7  tr:✓ en:✓
+Tablo 4    llm_chatgpt K1 ilk-1                                          52,0  tr:✓ en:✓
+Tablo 4    llm_chatgpt K1 GA alt                                         46,3  tr:✓ en:✓
+Tablo 4    llm_chatgpt K1 GA üst                                         57,7  tr:✓ en:✓
+Tablo 4    llm_chatgpt K1 geniş                                          74,3  tr:✓ en:✓
+Tablo 4    llm_chatgpt K2 ilk-1                                          80,7  tr:✓ en:✓
+Tablo 4    llm_chatgpt K2 GA alt                                         76,0  tr:✓ en:✓
+Tablo 4    llm_chatgpt K2 GA üst                                         85,0  tr:✓ en:✓
+Tablo 4    llm_chatgpt K2 geniş                                          81,7  tr:✓ en:✓
+Tablo 4    llm_chatgpt K1 ilk-3                                          62,0  tr:✓ en:✓
+Tablo 4    llm_gemini K1 ilk-1                                           37,7  tr:✓ en:✓
+Tablo 4    llm_gemini K1 GA alt                                          32,0  tr:✓ en:✓
+Tablo 4    llm_gemini K1 GA üst                                          43,3  tr:✓ en:✓
+Tablo 4    llm_gemini K1 geniş                                           47,0  tr:✓ en:✓
+Tablo 4    llm_gemini K2 ilk-1                                           66,3  tr:✓ en:✓
+Tablo 4    llm_gemini K2 GA alt                                          61,0  tr:✓ en:✓
+Tablo 4    llm_gemini K2 GA üst                                          71,7  tr:✓ en:✓
+Tablo 4    llm_gemini K2 geniş                                           68,0  tr:✓ en:✓
+Tablo 4    llm_gemini K1 ilk-3                                           45,7  tr:✓ en:✓
+Tablo 4    llm_claude K1 ilk-1                                           33,7  tr:✓ en:✓
+Tablo 4    llm_claude K1 GA alt                                          28,3  tr:✓ en:✓
+Tablo 4    llm_claude K1 GA üst                                          39,0  tr:✓ en:✓
+Tablo 4    llm_claude K1 geniş                                           44,0  tr:✓ en:✓
+Tablo 4    llm_claude K2 ilk-1                                           52,3  tr:✓ en:✓
+Tablo 4    llm_claude K2 GA alt                                          46,7  tr:✓ en:✓
+Tablo 4    llm_claude K2 GA üst                                          58,0  tr:✓ en:✓
+Tablo 4    llm_claude K2 geniş                                           53,7  tr:✓ en:✓
+Tablo 4    llm_claude K1 ilk-3                                           45,7  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K1 ilk-1                                       53,3  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K1 GA alt                                      47,7  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K1 GA üst                                      59,0  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K1 geniş                                       76,7  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K2 ilk-1                                       80,7  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K2 GA alt                                      76,0  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K2 GA üst                                      85,0  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K2 geniş                                       81,7  tr:✓ en:✓
+Tablo 4    suzgec_chatgpt K1 ilk-3                                       62,0  tr:✓ en:✓
+Tablo 4    suzgec_gemini K1 ilk-1                                        40,3  tr:✓ en:✓
+Tablo 4    suzgec_gemini K1 GA alt                                       34,7  tr:✓ en:✓
+Tablo 4    suzgec_gemini K1 GA üst                                       46,0  tr:✓ en:✓
+Tablo 4    suzgec_gemini K1 geniş                                        53,7  tr:✓ en:✓
+Tablo 4    suzgec_gemini K2 ilk-1                                        66,3  tr:✓ en:✓
+Tablo 4    suzgec_gemini K2 GA alt                                       61,0  tr:✓ en:✓
+Tablo 4    suzgec_gemini K2 GA üst                                       71,7  tr:✓ en:✓
+Tablo 4    suzgec_gemini K2 geniş                                        68,0  tr:✓ en:✓
+Tablo 4    suzgec_gemini K1 ilk-3                                        45,7  tr:✓ en:✓
+Tablo 4    suzgec_claude K1 ilk-1                                        39,3  tr:✓ en:✓
+Tablo 4    suzgec_claude K1 GA alt                                       33,7  tr:✓ en:✓
+Tablo 4    suzgec_claude K1 GA üst                                       45,0  tr:✓ en:✓
+Tablo 4    suzgec_claude K1 geniş                                        55,7  tr:✓ en:✓
+Tablo 4    suzgec_claude K2 ilk-1                                        52,3  tr:✓ en:✓
+Tablo 4    suzgec_claude K2 GA alt                                       46,7  tr:✓ en:✓
+Tablo 4    suzgec_claude K2 GA üst                                       58,0  tr:✓ en:✓
+Tablo 4    suzgec_claude K2 geniş                                        53,7  tr:✓ en:✓
+Tablo 4    suzgec_claude K1 ilk-3                                        45,7  tr:✓ en:✓
+5.2        kendi − ChatGPT K1                                            16,3  tr:✓ en:✓
+5.1        ters kazancı K1                                                2,4  tr:✓ en:✓
+5.1        kontrol kazancı K1                                             6,1  tr:✓ en:✓
+5.2        kendi − ChatGPT K2                                            14,0  tr:✓ en:✓
+5.1        ters kazancı K2                                                0,7  tr:✓ en:✓
+5.1        kontrol kazancı K2                                             0,9  tr:✓ en:✓
+5.1        ters K2 p_holm                                                0,07  tr:✓ en:✓
+5.1        kontrol K2 p_holm                                            0,006  tr:✓ en:✓
+3          görülmemiş test ipucu                                          408  tr:✓ en:✓
+5.2        kendi − Gemini/Claude en küçük fark (>24)                       28  tr:✓ en:✓
+5.2        ChatGPT K1 geniş artış                                        22,3  tr:✓ en:✓
+5.2        kendi K1 geniş artış                                          21,0  tr:✓ en:✓
+5.2        süzgeç K1 kazancı en düşük (yuvarlanmış)                         1  tr:✓ en:✓
+5.2        süzgeç K1 kazancı en yüksek (yuvarlanmış)                        6  tr:✓ en:✓
+5.2        kendi − süzgeçli ChatGPT K1                                   15,0  tr:✓ en:✓
+5.2 tür    eski dil kendi K1                                               83  tr:✓ en:✓
+5.2 tür    eski dil BDM en düşük                                           23  tr:✓ en:✓
+5.2 tür    eski dil BDM en yüksek                                          47  tr:✓ en:✓
+5.2 tür    argo kendi K1                                                   72  tr:✓ en:✓
+5.2 tür    argo BDM en düşük                                                6  tr:✓ en:✓
+5.2 tür    argo BDM en yüksek                                              17  tr:✓ en:✓
+5.2 tür    kategori ChatGPT K1                                             45  tr:✓ en:✓
+5.2 tür    kategori kendi K1                                               41  tr:✓ en:✓
+5.2 tür    kategori kendi K2                                               88  tr:✓ en:✓
+5.2 tür    ozel_ad ChatGPT K1                                              61  tr:✓ en:✓
+5.2 tür    ozel_ad kendi K1                                                63  tr:✓ en:✓
+5.2 tür    ozel_ad kendi K2                                                93  tr:✓ en:✓
+5.2 tür    kısaltma en düşük (bildiri: %87 ve üzeri)                       87  tr:✓ en:✓
+Tablo 5    K1 cozucu_iki_asama dogru                                      205  tr:✓ en:✓
+Tablo 5    K1 cozucu_iki_asama gecerli_alt                                 63  tr:✓ en:✓
+Tablo 5    K1 cozucu_iki_asama yanlis                                      28  tr:✓ en:✓
+Tablo 5    K1 cozucu_iki_asama tr_karakter                                  4  tr:✓ en:✓
+Tablo 5    K1 cozucu_iki_asama uzunluk                                      0  tr:✓ en:✓
+Tablo 5    K1 llm_chatgpt dogru                                           156  tr:✓ en:✓
+Tablo 5    K1 llm_chatgpt gecerli_alt                                      67  tr:✓ en:✓
+Tablo 5    K1 llm_chatgpt yanlis                                           44  tr:✓ en:✓
+Tablo 5    K1 llm_chatgpt tr_karakter                                       3  tr:✓ en:✓
+Tablo 5    K1 llm_chatgpt uzunluk                                          30  tr:✓ en:✓
+Tablo 5    K1 llm_claude dogru                                            101  tr:✓ en:✓
+Tablo 5    K1 llm_claude gecerli_alt                                       31  tr:✓ en:✓
+Tablo 5    K1 llm_claude yanlis                                            64  tr:✓ en:✓
+Tablo 5    K1 llm_claude tr_karakter                                        2  tr:✓ en:✓
+Tablo 5    K1 llm_claude uzunluk                                          102  tr:✓ en:✓
+Tablo 5    K1 llm_gemini dogru                                            113  tr:✓ en:✓
+Tablo 5    K1 llm_gemini gecerli_alt                                       28  tr:✓ en:✓
+Tablo 5    K1 llm_gemini yanlis                                            55  tr:✓ en:✓
+Tablo 5    K1 llm_gemini tr_karakter                                        3  tr:✓ en:✓
+Tablo 5    K1 llm_gemini uzunluk                                          101  tr:✓ en:✓
+Tablo 5    K2 cozucu_iki_asama dogru                                      284  tr:✓ en:✓
+Tablo 5    K2 cozucu_iki_asama gecerli_alt                                  3  tr:✓ en:✓
+Tablo 5    K2 cozucu_iki_asama yanlis                                      12  tr:✓ en:✓
+Tablo 5    K2 cozucu_iki_asama tr_karakter                                  1  tr:✓ en:✓
+Tablo 5    K2 cozucu_iki_asama uzunluk                                      0  tr:✓ en:✓
+Tablo 5    K2 cozucu_iki_asama maske                                        0  tr:✓ en:✓
+Tablo 5    K2 llm_chatgpt dogru                                           242  tr:✓ en:✓
+Tablo 5    K2 llm_chatgpt gecerli_alt                                       3  tr:✓ en:✓
+Tablo 5    K2 llm_chatgpt yanlis                                           22  tr:✓ en:✓
+Tablo 5    K2 llm_chatgpt tr_karakter                                       4  tr:✓ en:✓
+Tablo 5    K2 llm_chatgpt uzunluk                                           4  tr:✓ en:✓
+Tablo 5    K2 llm_chatgpt maske                                            25  tr:✓ en:✓
+Tablo 5    K2 llm_claude dogru                                            157  tr:✓ en:✓
+Tablo 5    K2 llm_claude gecerli_alt                                        4  tr:✓ en:✓
+Tablo 5    K2 llm_claude yanlis                                            44  tr:✓ en:✓
+Tablo 5    K2 llm_claude tr_karakter                                        2  tr:✓ en:✓
+Tablo 5    K2 llm_claude uzunluk                                           53  tr:✓ en:✓
+Tablo 5    K2 llm_claude maske                                             40  tr:✓ en:✓
+Tablo 5    K2 llm_gemini dogru                                            199  tr:✓ en:✓
+Tablo 5    K2 llm_gemini gecerli_alt                                        5  tr:✓ en:✓
+Tablo 5    K2 llm_gemini yanlis                                            28  tr:✓ en:✓
+Tablo 5    K2 llm_gemini tr_karakter                                        6  tr:✓ en:✓
+Tablo 5    K2 llm_gemini uzunluk                                           45  tr:✓ en:✓
+Tablo 5    K2 llm_gemini maske                                             17  tr:✓ en:✓
+5.3        Claude K2 kısıt ihlali                                          93  tr:✓ en:✓
+5.3        ChatGPT K1 ihlal oranı (%)                                      10  tr:✓ en:✓
+5.3        Türkçe karakter en çok                                           6  tr:✓ en:✓
+5.3        Türkçe karakter en çok (%)                                       2  tr:✓ en:✓
+5.3        ChatGPT K1 ihlal: en kalabalık paket                            24  tr:✓ en:✓
+5.1        ağaç − LR K2 p_holm                                           0,18  tr:✓ en:✓
+5.4        görülmemiş kendi ↔ ChatGPT K1 p                               0,58  tr:✓ en:✓
+5.4        görülmemiş kendi ↔ ChatGPT K2 p                               0,73  tr:✓ en:✓
+5.4        kendi aynı ipucu K1                                           95,1  tr:✓ en:✓
+5.4        kendi aynı ipucu K2                                          100,0  tr:✓ en:✓
+5.4        kendi yalnız cevap K1                                         61,7  tr:✓ en:✓
+5.4        görülmemiş n                                                    44  tr:✓ en:✓
+5.4        kendi görülmemiş K1                                           45,5  tr:✓ en:✓
+5.4        ChatGPT görülmemiş K1                                         52,3  tr:✓ en:✓
+5.4        ChatGPT görülmemiş K2                                         90,9  tr:✓ en:✓
+5.4        kendi görülmemiş K2                                           86,4  tr:✓ en:✓
+5.4        tek aşamalı sistem görülmemiş K1                              20,5  tr:✓ en:✓
+5.4        tek aşamalı sistem görülmemiş K2                              77,3  tr:✓ en:✓
+5.4        ChatGPT K1 grup en düşük                                      48,6  tr:✓ en:✓
+5.4        ChatGPT K1 grup en yüksek                                     59,3  tr:✓ en:✓
+6          ChatGPT K1 geçerli alternatif                                   67  tr:✓ en:✓
+8          kendi − en iyi BDM K1 (yuvarlanmış)                             16  tr:✓ en:✓
+8          kendi − en iyi BDM K2 (yuvarlanmış)                             14  tr:✓ en:✓
+
+İddia sayısı: 312 · bulunamayan (dil başına): 0
+Tablo 6 örnekleri: ✓
+
+[tr] iddiayla eşleşmeyen sayılar (61): 7 8 9 04 11 13 20 21 26 27 35 48 60 95 1.1 1.2 1.3 1.4 141 2.1 2.2 2.3 2.4 2.5 2.6 3.1 3.2 3.3 3.4 3.5 3.6 3.7 4.0 4.1 4.2 4.3 470 5.5 600 7,6 0,05 1903 2.14 2012 2018 2019 2020 2021 2023 2024 0,001 1.9.1 3.188 10.000 43.786 180.000 20261201 01.12.2026 10.12.2026 22.12.2026
+
+[en] iddiayla eşleşmeyen sayılar (56): 7 8 9 04 11 13 20 21 26 27 35 48 60 95 1.1 1.2 1.3 1.4 141 2.1 2.2 2.3 2.6 3.1 3.2 3.4 3.5 3.6 3.7 4.0 4.1 4.2 4.3 470 5.5 600 7.6 0.05 1903 2.14 2012 2018 2019 2020 2021 2023 2024 2026 0.001 1.9.1 3,188 10,000 43,786 180,000 20261201
